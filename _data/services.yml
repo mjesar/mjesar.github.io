@@ -3,6 +3,15 @@
 # Service structured data and llms.txt. The card_* fields are the cards on /services/;
 # card_proof is Markdown. Optional: service_type (schema.org serviceType, defaults to
 # name) and plans (name of a _data file whose plans become Offers in the structured data).
+- slug: ai-automation
+  name: AI agents, automation and integration
+  for: business owners and managers, CTOs and product teams, companies hiring an AI engineer or forward deployed engineer, and agencies.
+  summary: AI agents and workflow automation that work on a business's real data, with approval for the actions that matter. Process mapping and a measured starting point, workflows in n8n or code with retries and failure alerts, MCP servers and clients, RAG, evals, AI integration into existing systems, and hand-over to the client's team, as a project or working inside the team like a forward deployed engineer.
+  card_headline: Hand repetitive work to AI that only does what you allow.
+  card_intro: I map how the work is done today, build AI agents and workflows that use your real data, and test them on real cases. Actions that matter wait for a person's approval.
+  card_tools: AI agents · Workflow automation (n8n or code) · MCP servers · RAG · Evals · Human approval
+  card_proof: "Working projects with MCP, RAG, tool calling and agent evals: [shop_mcp_server](/projects/shop_mcp_server/), [ai_shop_assistant](/projects/ai_shop_assistant/) and [product_geo_agent](/projects/product_geo_agent/), and [store_ai_crew](/projects/store_ai_crew/), an n8n and Shopify automation project in progress."
+  card_cta: Explore AI agents and automation
 - slug: ai-in-rails
   name: AI engineering and integration
   for: companies hiring an AI engineer with Rails, CTOs, CEOs and agencies.
