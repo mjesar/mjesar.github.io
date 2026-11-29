@@ -33,6 +33,7 @@ Terms: MCP (Model Context Protocol), RAG (retrieval-augmented generation), GEO (
 - [Medium](https://mjesar.medium.com)
 - [DEV](https://dev.to/mjesar)
 - [Hashnode](https://hashnode.com/@mjesar)
+- [Clutch](https://clutch.co/profile/mjesar)
 - Email: mohammadalijaisar@gmail.com
 
 ## Experience
