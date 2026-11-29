@@ -3,7 +3,7 @@ title: How to add a post (template, not published)
 description: One sentence that sums up the post. It shows in the list and in link previews.
 linkedin: https://www.linkedin.com/posts/your-post-link
 related_projects: [shop_mcp_server]
-related_services: [ai-in-rails]
+related_services: [ai-automation]
 ---
 
 Files in `_drafts/` are never published. To publish a post:

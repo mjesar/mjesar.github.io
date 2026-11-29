@@ -89,7 +89,7 @@ test("all five WebMCP tools register as read-only and return data", async () => 
   for (const tool of registered) {
     assert.equal(tool.annotations?.readOnlyHint, true, `${tool.name} is not read-only`);
     assert.ok(tool.description && tool.inputSchema, `${tool.name} needs a description and input schema`);
-    const input = tool.name === "get_service_details" ? { slug: "ai-in-rails" } : {};
+    const input = tool.name === "get_service_details" ? { slug: "ai-automation" } : {};
     const result = await tool.execute(input, {});
     assert.equal(result.error, undefined, `${tool.name} returned an error`);
     assert.doesNotThrow(() => JSON.stringify(result));

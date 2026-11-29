@@ -46,7 +46,7 @@ Startups and founders with an idea to turn into an MVP, CEOs and product teams w
 - **Maintenance and upgrades**: Rails and gem upgrades in small, tested steps.
 - **Data, tests and deployment**: PostgreSQL or MongoDB, RSpec tests with security checks on every push, and deploys to Heroku, AWS, Google Cloud or Docker.
 
-Want AI in the app as well? See [AI engineering](/services/ai-in-rails/).
+Want AI in the app as well? See [AI agents and automation](/services/ai-automation/).
 
 ## Evidence
 

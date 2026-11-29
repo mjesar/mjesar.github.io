@@ -64,7 +64,7 @@ Store owners (merchants) on Shopify or BigCommerce, Shopify app companies, and a
 - **Rebuilding retired Shopify Scripts** as Shopify Functions, tested against how your store behaved before.
 - **Shopify API version updates** for public and custom apps, including REST to GraphQL migrations.
 - **Shopify Catalog and agentic storefronts**: checking whether your store and products qualify to appear in ChatGPT and other AI channels, and fixing the product data that holds them back. See [AI discoverability](/services/ai-discoverability/).
-- **AI shopping features** on top of a store's catalog, see [AI engineering](/services/ai-in-rails/).
+- **AI shopping features** on top of a store's catalog, see [AI agents and automation](/services/ai-automation/).
 - **WebMCP for stores**: checking which tools your store offers to AI agents, and adding tools for features that Shopify's built-in ones do not cover, including on Hydrogen storefronts.
 
 ## Evidence

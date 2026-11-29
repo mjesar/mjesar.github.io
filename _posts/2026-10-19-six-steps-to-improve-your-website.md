@@ -3,7 +3,7 @@ title: "6 steps to improve your website: pricing, copy, SEO and AI search"
 seo_title: "6 steps to improve your website for buyers and AI"
 description: "Six steps with a checklist each: clear pricing, buyer-focused copy, tighter text, structured data, AI search readiness and a technical SEO check."
 ask_ai_question: "Read https://mjesar.github.io/writing/six-steps-to-improve-your-website/ and turn the six steps into a checklist for my website."
-related_services: [ai-discoverability, ai-in-rails]
+related_services: [ai-discoverability, ai-automation]
 ---
 A website has two kinds of visitors now: people, and the AI tools that read pages for them. Both need the same things: a clear price, plain words and facts they can find quickly.
 
@@ -132,4 +132,4 @@ A skill is a written playbook that an AI agent follows for one job, such as pric
 
 The skills make the checks fast and thorough. The decisions, such as the prices, what to keep and what is true about the business, still need a person.
 
-If you want these checks done on your store or website, see [AI discoverability](/services/ai-discoverability/) or [AI engineering and integration](/services/ai-in-rails/).
+If you want these checks done on your store or website, see [AI discoverability](/services/ai-discoverability/) or [AI agents, automation and integration](/services/ai-automation/).

@@ -8,7 +8,7 @@ description: A shopping chat built with Rails 8 where the AI decides when to sea
 image: /assets/img/og/ai_shop_assistant.png
 stack: Ruby 4.0 · Rails 8.1 · RubyLLM · Gemini · Hotwire · Solid Queue · Solid Cable · MongoDB · RSpec
 repo: https://github.com/mjesar/ai_shop_assistant
-services: [ai-in-rails, shopify-development]
+services: [ai-automation, shopify-development]
 jsonld:
   "@context": https://schema.org
   "@type": SoftwareSourceCode

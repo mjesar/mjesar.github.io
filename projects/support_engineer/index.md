@@ -8,7 +8,7 @@ description: A Rails AI support agent that investigates customer problems, check
 image: /assets/img/og/support_engineer.png
 stack: Ruby 4.0 · Rails 8.1 · PostgreSQL · RubyLLM · Groq · RSpec · VCR · MCP and pgvector (planned)
 repo: https://github.com/mjesar/support_engineer
-services: [ai-in-rails, rails-development]
+services: [ai-automation, rails-development]
 jsonld:
   "@context": https://schema.org
   "@type": SoftwareSourceCode
