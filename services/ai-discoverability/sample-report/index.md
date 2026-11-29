@@ -30,6 +30,8 @@ AI tools can reach the demo store, but they cannot read much of it. Two product 
 | Product attributes | Material, size and use stated in text | Material on 3 of 10, size on 4 of 10 | Cannot see |
 | FAQ and policy content | Shipping, returns and sizing answered in text | Returns policy is an image; no FAQ page | Cannot see |
 | Sitemap and URLs | A sitemap listing products, clean product URLs | Sitemap present; product URLs clean | Can see |
+| Google index | Key pages in Google's index and allowed to show a text preview, because Google's AI Overviews only quote pages like that | 7 of 10 checked product pages indexed; the FAQ page is not indexed | Partly |
+| Agent-ready check | AI agents can read the page structure, and the page stays still while it loads | Chrome's agent-ready check: home page 3 of 3 passed, product pages 2 of 3 (images push the page down while loading) | Partly |
 
 ## Prioritized fix list
 
@@ -40,6 +42,8 @@ AI tools can reach the demo store, but they cannot read much of it. Two product 
 | HIGH | Put the returns policy in text, and add an FAQ page | An image cannot be read as a policy |
 | MED | Add the missing `Product` structured data to two products, and `brand` to all | Gives AI tools clear, structured facts |
 | MED | Add `Organization` structured data with links to the store's profiles | Helps AI tools describe the brand consistently |
+| MED | Ask Google to index the 3 missing product pages and the FAQ page | Google's AI Overviews only quote pages Google has indexed |
+| LOW | Reserve space for product images so the page does not jump while loading | AI agents and shoppers click the wrong thing on a page that moves |
 | LOW | Write alt text for the main product images | Adds detail where descriptions are thin |
 
 ## Buyer questions tested

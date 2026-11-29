@@ -23,7 +23,7 @@ faq:
   - q: "Can you guarantee ChatGPT will recommend my store?"
     a: "No, and nobody honestly can. AI tools decide on their own, based on each platform's systems, the information available and the buyer's question. I fix what blocks them from finding and reading your store or brand, then show you a before and after check."
   - q: "Is this the same as SEO?"
-    a: "Not quite. SEO is about rankings on search engines. Generative engine optimization (GEO) and answer engine optimization (AEO) are about how AI tools read, understand and describe you. They overlap, and none of them guarantees a particular result."
+    a: "Not quite. SEO is about rankings on search engines. Generative engine optimization (GEO) and answer engine optimization (AEO) are about how AI tools read, understand and describe you. They overlap, and none of them guarantees a particular result. Google says its AI Overviews only quote pages it has indexed and can show a preview of, so a page Google cannot find will not appear there either."
   - q: "Do you only work with Shopify?"
     a: "No. I also work with BigCommerce, other online stores and brands."
   - q: "What do I get in the report?"
@@ -91,6 +91,8 @@ SEO helps people find your store on Google. GEO and AEO (generative and answer e
 - Whether your brand facts match across your website and profiles.
 - What ChatGPT, Perplexity and Google AI say today when buyers ask about products like yours.
 - Whether your business has a verified ChatGPT business profile, and what it says about you.
+- Whether Google has indexed the pages buyers need. [Google's AI Overviews only quote indexed pages](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality){:target="_blank" rel="noopener"}.
+- Whether AI agents can use your store, with Chrome's agent-ready check.
 
 <details markdown="1">
 <summary>Technical details</summary>
@@ -101,6 +103,8 @@ SEO helps people find your store on Google. GEO and AEO (generative and answer e
 - Image alt text and variant names
 - An `llms.txt` file
 - Agent search at `/.well-known/search` (Cloudflare Search for Agents, for domains on Cloudflare)
+- Google index coverage and the Generative AI report in Search Console
+- Lighthouse Agentic Browsing (Chrome's agent-ready check)
 
 </details>
 
@@ -144,7 +148,7 @@ Open source: I also fixed three bugs in [little_ghost](/projects/#open-source), 
 
 ## The same practices on this website
 
-This site uses the same approach: structured data for who I am and what I offer, the same facts on every profile, answer-first FAQs, and an `llms.txt` file for AI tools. I am re-testing how AI assistants describe me, and I will publish the before and after.
+This site uses the same approach: structured data for who I am and what I offer, the same facts on every profile, answer-first FAQs, and an `llms.txt` file for AI tools. I am re-testing how AI assistants describe me, and I will publish the before and after. On 2026-11-29 this site's home page passed Chrome's agent-ready check 3 of 3, on mobile and desktop.
 
 ## Not a fit if
 
