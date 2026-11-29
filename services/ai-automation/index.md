@@ -7,13 +7,13 @@ secondary_cta:
   label: See pricing
   url: "#pricing"
 title: "AI Agents, Workflow Automation and AI Integration"
-description: "AI agents and workflow automation on your real data, with approval for the actions that matter. n8n or code, MCP servers, RAG and evals, built into your systems."
+description: "AI agents and workflow automation on your real data, with approval for actions that matter. n8n or code, MCP servers, RAG and evals, built into your systems."
 image: /assets/img/og/ai-in-rails.png
 promise: Hand repetitive work to AI that uses your real data and only does what you allow. I map the process with you, build it, test it on real cases and hand it over to your team.
 contact_ask: which task you want AI to take over
 faq:
   - q: "Do I need n8n, Zapier or custom code?"
-    a: "It depends on the job. A tool like n8n fits when your team wants to see and change the steps themselves. Custom code fits when the rules are complex, the data is sensitive or the work needs automated tests. Many projects use both: n8n for triggers, schedules and alerts, and code for the AI work and business rules. I recommend one after mapping the process, not before."
+    a: "It depends on the job. A tool like n8n fits when your team wants to see and change the steps themselves. Custom code fits when the rules are complex, the data is sensitive or the work needs automated tests. Many projects use both: n8n for triggers, schedules and alerts, and code for the AI work and business rules. I recommend one after we map the process."
   - q: "What happens when the AI gets something wrong?"
     a: "Each AI step only gets the access it needs, and actions that change money, customers or records wait for a person's approval. Exact numbers, such as totals and scores, are calculated in code, not by the model. Before launch, the workflow runs against real cases with known correct answers, so we see where it fails while it is still safe to fix."
   - q: "Who runs it after the project ends?"
@@ -23,11 +23,11 @@ faq:
   - q: "Do you work with n8n?"
     a: "Yes. I build workflows in n8n and connect them to other systems through webhooks and APIs, using MCP where it fits, and keep complex business rules in code. My current project, store_ai_crew, runs on self-hosted n8n: Shopify webhooks with signature checks, no duplicate alerts, retries and Slack alerts when something fails."
   - q: "Our team already has AI work in Python or another stack. Can you still help?"
-    a: "Yes. I connect existing AI services to your apps and workflows through APIs, webhooks, background jobs and, where it fits the use case, MCP. The goal is to build on your existing AI work, not duplicate it."
+    a: "Yes. I connect existing AI services to your apps and workflows through APIs, webhooks, background jobs and, where it fits the use case, MCP. That way your existing AI work stays in use."
   - q: "Do we need a separate vector database for AI search?"
-    a: "Often not. If you run PostgreSQL, with the pgvector extension, PostgreSQL stores and searches vector embeddings alongside your application data. Depending on your scale and retrieval needs, this can keep your architecture simpler than running a separate vector database."
+    a: "Often not. If you run PostgreSQL, the pgvector extension stores and searches vector embeddings next to your application data. Depending on your scale and search needs, that is simpler to run than a separate vector database."
   - q: "Can you work inside our team, like a forward deployed engineer?"
-    a: "Yes. I can join your team or your customer's team remotely, learn how the work is done, build the agent or workflow into their systems and stay through the first weeks of real use, when most of the fixes happen. This works as a contract or a monthly part-time engagement."
+    a: "Yes. I can join your team or your customer's team remotely, learn how the work is done, build the agent or workflow into their systems and stay through the first weeks of real use, when real cases show what needs fixing. This works as a contract or a monthly part-time engagement."
   - q: "Which AI models and providers do you work with?"
     a: "I work with Claude, OpenAI and Gemini, and with Voyage AI for embeddings. The best choice depends on your task, your data, test results, cost and speed."
 ---
@@ -76,11 +76,11 @@ Business owners and managers whose team loses hours each week to repetitive work
 
 ## Built to keep running
 
-Real systems fail in ordinary ways, and a workflow has to handle them. A service that times out is retried. The same event arriving twice is processed once. A failure that needs a person sends an alert to Slack or email. These are the parts that decide whether an automation still works a month after launch.
+Every workflow I build plans for the usual failures. A service that times out is retried. The same event arriving twice is processed once. A failure that needs a person sends an alert to Slack or email.
 
 ## Evidence
 
-- **[store_ai_crew](/projects/store_ai_crew/)** (in progress): I am building an n8n and Shopify automation project on self-hosted n8n. Shopify webhooks are signature-checked, repeat deliveries are dropped, failures retry and alert on Slack, and the workflows can be rebuilt from the repo. AI agents that draft fixes for the owner to approve come next.
+- **[store_ai_crew](/projects/store_ai_crew/)** (in progress): I am building an n8n and Shopify automation project, with n8n self-hosted. Shopify webhooks are signature-checked, repeat deliveries are dropped, failures retry and alert on Slack, and the workflows can be rebuilt from the repo. AI agents that draft fixes for the owner to approve come next.
 - **[support_engineer](/projects/support_engineer/)** (in progress): an AI support agent built around human approval for refunds, returns and cancellations, with planted test cases that have known correct answers.
 - **[shop_mcp_server](/projects/shop_mcp_server/)**: an MCP server that gives Claude a store's products, orders and inventory. Six read-only tools, one write that needs approval, and search by meaning with pgvector. Tested with Claude as a live custom connector.
 - **[ai_shop_assistant](/projects/ai_shop_assistant/)**: a shopping chat where the model decides when to search Shopify's live catalog over MCP, so it answers with real products and prices.
