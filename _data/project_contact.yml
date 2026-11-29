@@ -1,5 +1,5 @@
 # Prefilled email for the project "Email me" buttons: /services/, the home page and the
-# Rails, AI engineering and Shopify service pages (see _includes/mailto.html). Nothing is
+# AI automation, Rails and Shopify service pages (see _includes/mailto.html). Nothing is
 # sent or stored by the site: the link only opens the visitor's own email app. On a
 # service page the subject uses `service_subject` with [service] replaced by its name.
 email: mohammadalijaisar@gmail.com

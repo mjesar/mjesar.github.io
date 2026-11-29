@@ -15,7 +15,7 @@ permalink: /webmcp.json
 {%- capture pricing_json -%}
 {
     "currency": "USD",
-    "applies_to": "Ruby on Rails, AI engineering and Shopify work. AI discoverability has its own plans.",
+    "applies_to": "AI agents and automation, Ruby on Rails and Shopify work. AI discoverability has its own plans.",
     "url": {{ "/services/#pricing" | absolute_url | jsonify }},
     "items": [
 {%- for r in site.data.pricing %}
