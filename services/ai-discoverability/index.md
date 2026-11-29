@@ -45,7 +45,7 @@ faq:
 ---
 ## How it works: Audit, Fix, Re-check
 
-1. **Audit.** I check what ChatGPT, Perplexity and Google AI can and cannot see on your store or about your brand. For a store, I start with the products that matter most, usually best sellers or one category.
+1. **Audit.** I check what ChatGPT, Perplexity and Google AI can and cannot see on your store or about your brand. For a store, I start with the products that matter most, usually best sellers or one category. Several AI checks run side by side, each on one area (technical setup, content, structured data, AI search and readiness for AI shopping agents), and my own agent scores each key product from 0 to 100.
 2. **Fix.** I fix what blocks them: store settings that keep AI tools out, missing product and brand facts, and pages that do not answer buyer questions. Every change is made with your approval.
 3. **Re-check.** I ask the same buyer questions again and show you the before and after.
 
