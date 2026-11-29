@@ -23,6 +23,7 @@ Terms: MCP (Model Context Protocol), RAG (retrieval-augmented generation), GEO (
 - [Projects](https://mjesar.github.io/projects/)
 - [GitHub](https://github.com/mjesar)
 - [GitLab](https://gitlab.com/mjesar) (mirrors of selected repositories)
+- [Stack Overflow](https://stackoverflow.com/users/4980746/mjesar)
 - [LinkedIn](https://www.linkedin.com/in/mjesar/)
 - [Fiverr](https://www.fiverr.com/mjesar)
 - [Wellfound](https://wellfound.com/u/mjesar)
