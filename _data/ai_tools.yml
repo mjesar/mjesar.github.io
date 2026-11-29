@@ -4,8 +4,11 @@
   name: Included in my price
   note: Tools I use in my own work. You pay nothing extra for them.
   tools:
-    - My own AI audit agent, product_geo_agent
+    - My own AI audit agent, product_geo_agent, which scores each product from 0 to 100
+    - A site audit where several AI agents each check one area, combined into one report
     - Crawlers and checkers that read your site the way AI bots do
+    - Before and after snapshots of your key pages, so you see exactly what changed
+    - Your Search Console, Bing Webmaster Tools and Google Analytics data, read-only, to see which searches already find you
     - Schema and structured data validators
     - ChatGPT, Gemini and Perplexity, to test your buyer questions
 - id: configured

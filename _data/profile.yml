@@ -31,6 +31,8 @@ profiles:
     url: https://github.com/mjesar
   - name: GitLab
     url: https://gitlab.com/mjesar
+  - name: Stack Overflow
+    url: https://stackoverflow.com/users/4980746/mjesar
   - name: LinkedIn
     url: https://www.linkedin.com/in/mjesar/
   - name: Fiverr
@@ -49,6 +51,8 @@ profiles:
     url: https://dev.to/mjesar
   - name: Hashnode
     url: https://hashnode.com/@mjesar
+  - name: Clutch
+    url: https://clutch.co/profile/mjesar
 # Work history, newest first. Short form for llms.txt and the WebMCP resume tool; the
 # longer version with bullet points is on /resume/. `where` is optional.
 work_history:

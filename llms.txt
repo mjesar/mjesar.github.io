@@ -23,6 +23,7 @@ Terms: MCP (Model Context Protocol), RAG (retrieval-augmented generation), GEO (
 - [Projects](https://mjesar.github.io/projects/)
 - [GitHub](https://github.com/mjesar)
 - [GitLab](https://gitlab.com/mjesar) (mirrors of selected repositories)
+- [Stack Overflow](https://stackoverflow.com/users/4980746/mjesar)
 - [LinkedIn](https://www.linkedin.com/in/mjesar/)
 - [Fiverr](https://www.fiverr.com/mjesar)
 - [Wellfound](https://wellfound.com/u/mjesar)
@@ -32,6 +33,7 @@ Terms: MCP (Model Context Protocol), RAG (retrieval-augmented generation), GEO (
 - [Medium](https://mjesar.medium.com)
 - [DEV](https://dev.to/mjesar)
 - [Hashnode](https://hashnode.com/@mjesar)
+- [Clutch](https://clutch.co/profile/mjesar)
 - Email: mohammadalijaisar@gmail.com
 
 ## Experience
@@ -48,7 +50,7 @@ Terms: MCP (Model Context Protocol), RAG (retrieval-augmented generation), GEO (
 - AI: agentic AI, workflow and business process automation (n8n or code), LLM integrations (Claude, OpenAI, Gemini, RubyLLM), MCP servers and an MCP client, WebMCP tools for browser AI agents, RAG with pgvector on PostgreSQL, AI agents with tool calling, evals.
 - Agents as a Service (AaaS), also called AI agents as a service: custom AI agents that do one business task end to end on the client's own data and tools, for example looking up orders and shipments for customer support, with limited permissions, evals and human approval for the actions that matter. Delivered as a project, or kept running and improved on a monthly part-time engagement. This is separate from Results as a Service, which describes how I work.
 - AI-assisted development: Claude Code, Cursor, GitHub Copilot, Claude and ChatGPT for coding, research, review and documentation, with my own review, tests and ownership of every change.
-- AI discoverability (GEO and AEO), as an independent senior AEO and GEO specialist: helping online stores and brands get found and described correctly by ChatGPT, Perplexity and Google AI. Audits of AI crawler access, product content, FAQ coverage and schema.org structured data for Shopify, BigCommerce and other online stores, and brand AI visibility (how AI assistants describe a brand, consistent brand facts, Organization structured data), with fixes and a before-and-after re-check of buyer questions.
+- AI discoverability (GEO and AEO), as an independent senior AEO and GEO specialist: helping online stores and brands get found and described correctly by ChatGPT, Perplexity and Google AI. Audits of AI crawler access, product content, FAQ coverage and schema.org structured data for Shopify, BigCommerce and other online stores, and brand AI visibility (how AI assistants describe a brand, consistent brand facts, Organization structured data), with fixes and a before-and-after re-check of buyer questions. For stores on Cloudflare, setup and testing of Cloudflare Search for Agents (agent search at /.well-known/search, beta).
 - Ways of working: agile teams with sprint planning, backlog grooming, scoping and task estimation; small, reviewable pull requests with tests.
 
 ## Services
