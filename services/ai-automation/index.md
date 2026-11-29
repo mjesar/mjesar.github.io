@@ -8,7 +8,8 @@ secondary_cta:
   url: "#pricing"
 title: "AI Agents, Workflow Automation and AI Integration"
 description: "AI agents and workflow automation on your real data, with approval for actions that matter. n8n or code, MCP servers, RAG and evals, built into your systems."
-image: /assets/img/og/ai-in-rails.png
+image: /assets/img/og/ai-automation.png
+image_alt: "Preview card: AI agents, automation and integration. Workflow automation, MCP servers, RAG and evals. Mohammad Ali Jesar, mjesar.github.io"
 promise: Hand repetitive work to AI that uses your real data and only does what you allow. I map the process with you, build it, test it on real cases and hand it over to your team.
 contact_ask: which task you want AI to take over
 faq:
