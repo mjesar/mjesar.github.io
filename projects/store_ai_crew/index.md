@@ -8,7 +8,7 @@ description: An AI team that finds where a Shopify store is quietly losing sales
 image: /assets/img/og/store_ai_crew.png
 stack: n8n (self-hosted) · Docker Compose · Shopify Admin API (GraphQL) and webhooks · Cloudflare Tunnel · Slack · Ruby on Rails agents (planned)
 repo: https://github.com/mjesar/store_ai_crew
-services: [ai-in-rails, shopify-development]
+services: [ai-automation, shopify-development]
 jsonld:
   "@context": https://schema.org
   "@type": SoftwareSourceCode

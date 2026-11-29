@@ -8,7 +8,7 @@ description: A Rails command-line AI agent that checks whether AI assistants can
 image: /assets/img/og/product_geo_agent.png
 stack: Ruby 4.0 · Rails 8.1 · little_ghost · Gemini · Shopify Storefront GraphQL API · PostgreSQL · RSpec
 repo: https://github.com/mjesar/product_geo_agent
-services: [ai-discoverability, ai-in-rails]
+services: [ai-discoverability, ai-automation]
 jsonld:
   "@context": https://schema.org
   "@type": SoftwareSourceCode

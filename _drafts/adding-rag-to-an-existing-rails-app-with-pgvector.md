@@ -2,7 +2,7 @@
 title: Adding RAG to an existing Rails app with pgvector
 description: How to add search by meaning to a Rails app that already runs on PostgreSQL, with pgvector and an embeddings API, and no separate vector database.
 related_projects: [shop_mcp_server]
-related_services: [ai-in-rails]
+related_services: [ai-automation]
 ---
 
 Draft outline, not published. To be written together. Facts come from shop_mcp_server.
