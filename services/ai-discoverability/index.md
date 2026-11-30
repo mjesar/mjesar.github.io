@@ -149,7 +149,7 @@ Open source: I also fixed three bugs in [little_ghost](/projects/#open-source), 
 
 ## The same practices on this website
 
-This site uses the same approach: structured data for who I am and what I offer, the same facts on every profile, answer-first FAQs, and an `llms.txt` file for AI tools. I am re-testing how AI assistants describe me, and I will publish the before and after. On 2026-11-29 this site's home page passed Chrome's agent-ready check 3 of 3, on mobile and desktop.
+This site uses the same approach: structured data for who I am and what I offer, the same facts on every profile, answer-first FAQs, and an `llms.txt` file for AI tools. I am re-testing how AI assistants describe me, and I will publish the before and after. On 2026-11-29 this site's home page passed Chrome's agent-ready check 4 of 4 on mobile and desktop, in a Chrome with WebMCP turned on, where AI agents can use its 5 WebMCP tools.
 
 ## Not a fit if
 

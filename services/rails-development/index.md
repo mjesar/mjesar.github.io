@@ -6,14 +6,14 @@ contact_template: project_contact
 secondary_cta:
   label: See pricing
   url: "#pricing"
-title: "Ruby on Rails Developer for Apps, APIs & MVPs"
-description: "Ruby on Rails developer helping startups launch MVPs, and building and maintaining APIs and production Rails apps for international clients."
+title: "Ruby on Rails Developer for Apps & APIs, Built in MVP Time"
+description: "Ruby on Rails developer: a full first version in the time an MVP used to take, plus APIs and production Rails apps for international clients."
 image: /assets/img/og/rails-development.png
-promise: I help startups launch MVPs on Rails, and add features and fixes to the Rails app you already run.
+promise: I help startups launch a full first version on Rails in the time an MVP used to take, and add features and fixes to the Rails app you already run.
 contact_ask: whether this is a new product or an app you already run
 faq:
   - q: "How do you plan an MVP?"
-    a: "We start with the main problem the product needs to solve and identify the smallest set of features that solves it. We agree on that scope before development begins, and leave additional features for later."
+    a: "With AI coding agents, a full first version now takes about the time an MVP used to. We still start with the main problem the product needs to solve and agree on the scope before development begins, but that scope can cover the whole first version, not only the smallest set of features."
   - q: "Should we use Hotwire or React for our Rails application?"
     a: "I generally use Hotwire when server-rendered interactions fit the application. React is a better choice for some highly interactive interfaces, or when your product and team already use it. The choice depends on the application, not a fixed preference."
   - q: "Do you write automated tests?"
@@ -23,7 +23,7 @@ faq:
 ---
 ## Who it is for
 
-Startups and founders with an idea to turn into an MVP, CEOs and product teams with a Rails app that needs to move faster, and agencies that need a senior Rails developer for a client project.
+Startups and founders with an idea to launch, CEOs and product teams with a Rails app that needs to move faster, and agencies that need a senior Rails developer for a client project.
 
 ## Problems I solve
 
@@ -37,7 +37,7 @@ Startups and founders with an idea to turn into an MVP, CEOs and product teams w
 
 ## What I build
 
-- **New Rails applications and MVPs** on current Rails (8.1 in my recent projects), from data model to deploy.
+- **New Rails applications**, built as a full first version on current Rails (8.1 in my recent projects), from data model to deploy.
 - **Features and fixes in existing apps**, on branches with pull requests your team can review.
 - **Frontends** with Hotwire (Turbo and Stimulus) or React, with JavaScript or TypeScript.
 - **APIs and integrations**: REST and GraphQL APIs, and connections to third-party services.

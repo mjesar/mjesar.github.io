@@ -41,7 +41,10 @@
   (function () {
     var saved = null;
     try { saved = localStorage.getItem("theme"); } catch (e) {}
-    if (saved === "light" || saved === "dark") document.documentElement.setAttribute("data-theme", saved);
+    if (saved === "light" || saved === "dark") {
+      document.documentElement.setAttribute("data-theme", saved);
+      document.querySelector('meta[name="color-scheme"]').content = saved;
+    }
     // Entrance motion: only when allowed, and never leave content hidden if motion.js does not run
     var root = document.documentElement;
     if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
