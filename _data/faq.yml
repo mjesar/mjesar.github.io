@@ -1,7 +1,7 @@
 # Services FAQ. Add entries as "- q:" / "a:" pairs; they render on /services/
 # and are included in the FAQPage structured data automatically.
 - q: "Can you build a new product or MVP from an idea?"
-  a: "Yes. I help turn an idea into a working MVP by defining the core problem, agreeing on the smallest useful feature set, and building it in small, tested steps."
+  a: "Yes. With AI coding agents, a full first version now takes about the time an MVP used to. I start by defining the core problem, agree the scope with you, and build it in small, tested steps."
 - q: "Can you work on a Rails app we already run in production?"
   a: "Yes. I start by understanding the existing codebase, tests and application behavior. Then I make small, tested changes through branches and pull requests so your team can review them."
 - q: "How do you keep AI features safe when they use real data?"
