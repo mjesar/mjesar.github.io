@@ -23,7 +23,7 @@ faq:
   - q: "Can you guarantee ChatGPT will recommend my store?"
     a: "No, and nobody honestly can. AI tools decide on their own, based on each platform's systems, the information available and the buyer's question. I fix what blocks them from finding and reading your store or brand, then show you a before and after check."
   - q: "Is this the same as SEO?"
-    a: "Not quite. SEO is about rankings on search engines. Generative engine optimization (GEO) and answer engine optimization (AEO) are about how AI tools read, understand and describe you. They overlap, and none of them guarantees a particular result. Google says its AI Overviews only quote pages it has indexed and can show a preview of, so a page Google cannot find will not appear there either."
+    a: "Partly. For Google's AI Overviews and AI Mode, Google says the work is SEO: they use its normal Search ranking and only quote pages it has indexed and can show a preview of. ChatGPT and Perplexity run their own search, so they need extra checks, such as their crawlers, Bing and your brand facts across the web. None of these guarantees a particular result."
   - q: "Do you only work with Shopify?"
     a: "No. I also work with BigCommerce, other online stores and brands."
   - q: "What do I get in the report?"
@@ -73,7 +73,7 @@ Shopify and BigCommerce stores, other online stores, and brands with or without 
 
 ## What is AI discoverability?
 
-SEO helps people find your store on Google. GEO and AEO (generative and answer engine optimization) help AI tools find it, understand it and mention it when buyers ask for a recommendation. I call this AI discoverability.
+GEO and AEO (generative and answer engine optimization) help AI tools find your store, understand it and mention it when buyers ask for a recommendation. For Google's AI answers this is the same work as SEO, because Google picks sources with its normal ranking. ChatGPT and Perplexity need a few extra checks. I call all of it AI discoverability.
 
 ## Problems I solve
 
@@ -87,11 +87,12 @@ SEO helps people find your store on Google. GEO and AEO (generative and answer e
 
 - Whether AI tools are allowed to read your store.
 - Whether your product pages answer the questions buyers ask.
+- Whether your pages say something only you can say, such as real specs, how the product is used or your own photos, instead of the manufacturer's copied text.
 - Whether your store gives AI tools clean product facts, like price, brand and availability.
 - Whether your brand facts match across your website and profiles.
 - What ChatGPT, Perplexity and Google AI say today when buyers ask about products like yours.
 - Whether your business has a verified ChatGPT business profile, and what it says about you.
-- Whether Google has indexed the pages buyers need. [Google's AI Overviews only quote indexed pages](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality){:target="_blank" rel="noopener"}.
+- Whether Google has indexed the pages buyers need, and whether your site is included in Google's AI features in Search Console. [Google's AI Overviews only quote indexed pages](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality){:target="_blank" rel="noopener"}.
 - Whether AI agents can use your store, with Chrome's agent-ready check.
 
 <details markdown="1">
@@ -101,9 +102,9 @@ SEO helps people find your store on Google. GEO and AEO (generative and answer e
 - `Product`, `Offer`, `FAQPage` and `Organization` structured data (schema.org, JSON-LD)
 - Product feed and catalog fields
 - Image alt text and variant names
-- An `llms.txt` file
+- An `llms.txt` file (read by some AI tools; Google Search ignores it)
 - Agent search at `/.well-known/search` (Cloudflare Search for Agents, for domains on Cloudflare)
-- Google index coverage and the Generative AI report in Search Console
+- Google index coverage, the Search generative AI setting and the Generative AI report in Search Console
 - Lighthouse Agentic Browsing (Chrome's agent-ready check)
 
 </details>
