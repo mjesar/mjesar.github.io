@@ -553,11 +553,17 @@ a, .btn, .theme-toggle, .consent-btn { transition: color 0.2s ease, background-c
 
   /* Hero: the text settles in line by line, then the network is stitched together */
   .motion .hero .wrap > * { animation: rise-in 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
-  .motion .hero .wrap > :nth-child(2) { animation-delay: 80ms; }
-  .motion .hero .wrap > :nth-child(3) { animation-delay: 160ms; }
-  .motion .hero .wrap > :nth-child(4) { animation-delay: 240ms; }
-  .motion .hero .wrap > :nth-child(5) { animation-delay: 320ms; }
-  .motion .hero .wrap > :nth-child(n+6) { animation-delay: 400ms; }
+  /* 80ms per line, capped at 400ms. sibling-index() where supported, :nth-child() otherwise */
+  @supports (animation-delay: calc(sibling-index() * 1ms)) {
+    .motion .hero .wrap > * { animation-delay: min(calc((sibling-index() - 1) * 80ms), 400ms); }
+  }
+  @supports not (animation-delay: calc(sibling-index() * 1ms)) {
+    .motion .hero .wrap > :nth-child(2) { animation-delay: 80ms; }
+    .motion .hero .wrap > :nth-child(3) { animation-delay: 160ms; }
+    .motion .hero .wrap > :nth-child(4) { animation-delay: 240ms; }
+    .motion .hero .wrap > :nth-child(5) { animation-delay: 320ms; }
+    .motion .hero .wrap > :nth-child(n+6) { animation-delay: 400ms; }
+  }
   .motion .hero-net .thread { animation: stitch 1.6s ease-out 0.3s both; }
   .motion .hero-net .node, .motion .hero-net .halo, .motion .hero-net .ring { transform-box: fill-box; transform-origin: center; animation: node-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
   .motion .hero-net :nth-child(n+6) { animation-delay: 0.6s; }
