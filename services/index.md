@@ -3,6 +3,7 @@ title: Hire a Ruby on Rails & AI Engineer
 ask_ai_question: "Read https://mjesar.github.io/services/ and tell me what services are offered, who they are for and how much they cost."
 description: "Hire a Ruby on Rails and AI engineer for apps, MVPs, AI integration and Shopify: $45 to $60 per hour, projects from $400, monthly from $3,000."
 image: /assets/img/og/services.png
+image_alt: "Preview card for Services: Hire a senior engineer for AI automation. AI automation, Rails apps, Shopify and AI discoverability. Mohammad Ali Jesar, mjesar.github.io"
 ---
 <div class="hero small">
   <div class="wrap">
