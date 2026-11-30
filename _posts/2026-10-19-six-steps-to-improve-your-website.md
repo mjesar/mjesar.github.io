@@ -44,6 +44,7 @@ Most website copy describes the seller. Good copy answers the buyer's questions:
 - Can you say each service in one or two short sentences?
 - Does every service page link to the price?
 - Would a competitor be able to use the same sentence? If yes, make it more specific.
+- Does the page include something only you know, such as a real result, a number or a story from your own work? Google names this as the biggest factor for its AI answers.
 - Does every claim have proof nearby: a project, a number, a result?
 
 **Common mistake:** long sentences that keep adding clauses. Split them. Two short sentences beat one long one.
@@ -66,7 +67,7 @@ Editing is not rewriting. The goal is to remove what gets in the way and keep wh
 
 Skill: [`schema`](https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema)
 
-Structured data is a hidden label in your page code that tells search engines and AI tools exactly what something is: a person, a service, a price, an article, an FAQ. Visitors do not see it.
+Structured data is a hidden label in your page code that tells search engines and AI tools exactly what something is: a person, a service, a price, an article, an FAQ. Visitors do not see it. Google says its AI answers do not need it, but it helps your pages show extra details in search results, such as prices or ratings.
 
 **Check:**
 - Your home page says who you are or what your business is.
@@ -89,7 +90,7 @@ ChatGPT, Perplexity and Google AI answer questions by reading websites. If they 
 - The main content is in the page itself, not loaded later by JavaScript.
 - Articles show the author's name. Named authors are trusted more.
 - Facts are the same everywhere: website, LinkedIn, directories, profiles.
-- An `llms.txt` file gives AI tools a short summary of who you are and what you offer.
+- An `llms.txt` file gives AI tools a short summary of who you are and what you offer. Some AI tools read it. Google Search does not, so treat it as optional.
 - Ask the assistants yourself. Write ten questions a buyer would ask, run each one a few times in ChatGPT, Perplexity and Gemini, and write down what they say. Repeat in a month.
 
 **Common mistake:** expecting results in days. AI tools pick up changes over weeks. Measure before you change anything, then measure again.
