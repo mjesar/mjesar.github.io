@@ -41,6 +41,7 @@
     button.addEventListener("click", function () {
       var next = isDark() ? "light" : "dark";
       root.setAttribute("data-theme", next);
+      document.querySelector('meta[name="color-scheme"]').content = next;
       try { localStorage.setItem("theme", next); } catch (e) {}
       sync();
     });
