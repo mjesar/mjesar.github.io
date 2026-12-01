@@ -1,12 +1,12 @@
 # mjesar.github.io
 
-Personal site of Mohammad Ali Jesar (mjesar), software engineer for Ruby on Rails, AI and automation. Live at https://mjesar.github.io
+Personal site of Mohammad Ali Jesar (mjesar), senior software engineer for AI automation and Ruby on Rails: AI agents, Shopify apps and AI discoverability (GEO and AEO). Live at https://mjesar.github.io
 
-A single static page served by GitHub Pages. It carries schema.org `Person` structured data that links my profiles (GitHub, LinkedIn, Fiverr) as one person, so search engines and AI assistants can tell me apart from others with the same name.
+A static site served by GitHub Pages: a homepage, service pages with prices (`/services/`), articles (`/writing/`), project write-ups (`/projects/`), a resume, and `/now/` and `/uses/` pages. It carries schema.org `Person` structured data that links my profiles (GitHub, LinkedIn, Clutch, Fiverr and others) as one person, plus `llms.txt` and an `/llm-info/` page, so search engines and AI assistants can tell me apart from others with the same name and describe my work correctly.
 
 ## How it is built
 
-Jekyll, built automatically by GitHub Pages on every push to `main`. Shared layout in `_layouts/` and `_includes/`, styles in `assets/css/style.css` (palette: Sanzo Wada combination 211), and the project list in `_data/projects.yml`.
+Jekyll, built automatically by GitHub Pages on every push to `master`. Shared layout in `_layouts/` and `_includes/`, styles in `assets/css/style.css` (palette: Sanzo Wada combination 211). Most repeated content lives in `_data/`: services and prices (`services.yml`, `pricing.yml`), projects (`projects.yml`) and the FAQ (`faq.yml`).
 
 To add a blog post, copy `_drafts/how-to-add-a-post.md` into `_posts/` as `YYYY-MM-DD-title.md` and follow the steps inside it.
 
