@@ -15,6 +15,7 @@
   deliverables:
     - A written report of what AI tools can and cannot see
     - A prioritized fix list
+    - "A starting point from Google Search Console: your impressions, clicks and click rate in AI Overviews and AI Mode"
     - A 30-minute call to walk through it
 - id: fix
   name: Fix
@@ -53,6 +54,6 @@
   summary: A monthly re-test, a short report and small fixes.
   deliverables:
     - A monthly re-test of your buyer questions
-    - A short monthly report
+    - "A short monthly report, with your Google Search Console numbers for AI Overviews and AI Mode next to the starting point"
     - "Small fixes: up to 5 hours of work a month, such as product details, FAQs or structured data"
   note: Unused hours do not roll over. Anything beyond 5 hours is charged at the hourly rate, after I check with you first.

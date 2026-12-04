@@ -15,4 +15,6 @@ description: "Verified facts about Mohammad Ali Jesar (mjesar): role, location, 
 
 {% include facts.md %}
 
+{% include faq.html items=site.data.llm_info.faq %}
+
 </main>

@@ -69,7 +69,7 @@ Store owners (merchants) on Shopify or BigCommerce, Shopify app companies, and a
 
 ## Evidence
 
-- **[Five apps on the Shopify App Store](/projects/#shopify-apps)**, three of them also on BigCommerce, which I contributed to as part of a team: structured data and SEO, real-time product, inventory and order sync between stores, country-based redirects, and fake email detection on orders.
+- **[Five published Shopify apps](/projects/#shopify-apps)**, three of them also on BigCommerce, which I contributed to as part of a team: structured data and SEO, real-time product, inventory and order sync between stores, country-based redirects, and fake email detection on orders. Three are still on the Shopify App Store.
 - **An Amazon import and sync system** on SP-API that keeps listings, variants and images in step between Amazon and e-commerce stores (client work, not public).
 - **4+ years building Shopify and BigCommerce apps** in Rails and React for US clients (MGLogics, 2021 to 2026).
 - **[ai_shop_assistant](/projects/ai_shop_assistant/)**: a shopping chat that answers from Shopify's live Catalog API over MCP, with real products, prices and links.

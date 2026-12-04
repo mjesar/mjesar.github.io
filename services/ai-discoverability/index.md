@@ -2,8 +2,8 @@
 layout: service
 ask_ai_question: "Read https://mjesar.github.io/services/ai-discoverability/ and tell me what the AI discoverability (GEO and AEO) plans include and what they cost."
 slug: ai-discoverability
-title: "AI Discoverability (GEO/AEO) for Stores and Brands"
-description: "Independent GEO/AEO specialist. I audit and fix what stops ChatGPT, Perplexity and Google AI from finding your store or brand. Plans from $200."
+title: "AI Discoverability (AI SEO, GEO, AEO) for Stores and Brands"
+description: "Independent AI SEO, GEO and AEO specialist. I audit and fix what stops ChatGPT, Perplexity and Google AI from finding your store or brand. Plans from $200."
 image: /assets/img/og/ai-discoverability.png
 role: Independent senior AEO and GEO specialist
 promise: "Can ChatGPT find your store? Does it describe your brand correctly? I help online stores and brands get found and described correctly by ChatGPT, Perplexity and Google AI."
@@ -23,7 +23,7 @@ faq:
   - q: "Can you guarantee ChatGPT will recommend my store?"
     a: "No, and nobody honestly can. AI tools decide on their own, based on each platform's systems, the information available and the buyer's question. I fix what blocks them from finding and reading your store or brand, then show you a before and after check."
   - q: "Is this the same as SEO?"
-    a: "Partly. For Google's AI Overviews and AI Mode, Google says the work is SEO: they use its normal Search ranking and only quote pages it has indexed and can show a preview of. ChatGPT and Perplexity run their own search, so they need extra checks, such as their crawlers, Bing and your brand facts across the web. None of these guarantees a particular result."
+    a: "Partly. For Google's AI Overviews and AI Mode, Google says the work is SEO ([its guide to generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)): they use its normal Search ranking and only quote pages it has indexed and can show a preview of. ChatGPT and Perplexity run their own search, so they need extra checks, such as their crawlers, Bing and your brand facts across the web. None of these guarantees a particular result."
   - q: "Do you only work with Shopify?"
     a: "No. I also work with BigCommerce, other online stores and brands."
   - q: "What do I get in the report?"
