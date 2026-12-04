@@ -166,7 +166,7 @@ dl.faq dd { margin: 4px 0 0; }
   main section { padding-top: 10px; }
   .resume h2 { border-color: #c96a32; }
   .card { border: none; padding: 0; background: none; }
-  body { font-size: 10pt; line-height: 1.4; }
+  body { font-size: 10pt; line-height: 1.35; }
   .hero h1, .hero.small h1 { font-size: 22pt; margin-bottom: 4px; }
   .hero .lede { font-size: 12pt; margin-bottom: 2px; }
   .hero .meta { font-size: 9.5pt; margin: 0; }
@@ -182,7 +182,7 @@ dl.faq dd { margin: 4px 0 0; }
   .resume li { margin-bottom: 1px; break-inside: avoid; }
   .resume p { margin: 2px 0; }
 }
-@page { size: A4; margin: 14mm 15mm; }
+@page { size: A4; margin: 12mm 15mm; }
 /* Shown only on paper and in the PDF, e.g. the site's own address on the resume */
 .print-only { display: none; }
 @media print { .print-only { display: inline; } }
