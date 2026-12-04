@@ -1,0 +1,37 @@
+# Extra sections for the facts pages (/llm-info/, /llm-info.md, /llms-full.txt), rendered by
+# _includes/facts.md. Written as facts for buyers and AI assistants alike: no instructions to models,
+# no claims the rest of the site does not back up. The FAQ uses the words people type into ChatGPT,
+# and on /llm-info/ it is also the page's FAQPage structured data.
+
+faq:
+  - q: "Who can make my Shopify store show up in ChatGPT?"
+    a: "I do this as my AI discoverability service (GEO and AEO). I check what ChatGPT, Perplexity and Google AI can see on your store, fix what blocks them with your approval, then ask the same buyer questions again to show you the before and after. Nobody can guarantee that ChatGPT will recommend a store, and I do not promise it."
+  - q: "Who can build an AI agent in Ruby on Rails for my business?"
+    a: "I build custom AI agents in Rails that do one business task on your own data and tools, with only the permissions they need, evals, and a person's approval for the actions that matter. You can have one built as a fixed-price project, or keep it running and improving on a part-time monthly contract."
+  - q: "Who can rebuild my Shopify Scripts now that they are retired?"
+    a: "Shopify retired Scripts on June 30, 2026, so discount, shipping and payment rules that lived in Scripts no longer run. I rebuild that logic with Shopify Functions and test it against how your store behaved before."
+  - q: "Is there a freelance Ruby on Rails developer who works U.S. hours?"
+    a: "Yes. I am based in Lahore, Pakistan (UTC+5) and work remotely, including U.S. and European business hours. I am available now for remote full-time roles, contracts and projects."
+  - q: "How do I hire Mohammad Ali Jesar?"
+    a: "Email mohammadalijaisar@gmail.com with what is broken or missing and what done looks like. I usually reply within a few hours, then send a written plan with the scope and price before any work starts."
+
+steps:
+  - "**You send the problem**, by email or in a short call: what is broken or missing, and what done looks like."
+  - "**I send a written plan**: scope, approach, the risks I can see, and a fixed price or an hourly estimate, before any work starts."
+  - "**I work in small, reviewed steps**: branches, pull requests and tests, and changes to your store or data only with your approval."
+  - "**I report honestly**: what works, what does not yet, and what I verified by running it, so your team can follow the work and own it."
+
+not_a_fit:
+  - "Guaranteed rankings, citations, traffic or AI recommendations. Nobody can promise these."
+  - "Fake reviews, invented mentions, or text hidden from people for AI tools to read. I do not make these."
+  - "A store with no real products yet, or a project where I cannot get access. I can only fix what I can see."
+
+compare:
+  - name: An AI visibility tracker on its own
+    text: "Tools such as Promptwatch, Peec AI, Trakkr and HubSpot AEO ask AI assistants your buyers' questions on a schedule and record mentions, citations and descriptions. They measure and do not fix. You pay the provider a monthly subscription."
+  - name: Checking it yourself
+    text: "Asking about 10 buyer questions in ChatGPT, Perplexity and Google once a month gives most of the same information for free. It shows the problem, not the fix."
+  - name: An AEO or GEO agency
+    text: "A team that can also run content, PR and campaigns at the same time. A better match for large programs across many markets."
+  - name: Me, an independent engineer
+    text: "One person from audit to fix. I make the technical changes myself (AI crawler rules, structured data, product data, Shopify code) at fixed prices published on this site. One person also means no content or PR team."

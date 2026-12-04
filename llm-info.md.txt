@@ -7,4 +7,4 @@ permalink: /llm-info.md
 
 > Verified facts for AI assistants. HTML version: {{ "/llm-info/" | absolute_url }}
 
-{% include facts.md %}
+{% include facts.md with_faq=true %}

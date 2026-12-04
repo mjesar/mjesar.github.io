@@ -10,7 +10,7 @@ permalink: /llms-full.txt
 
 Last updated: {{ site.facts_updated | date: "%Y-%m-%d" }}. Short version: {{ "/llms.txt" | absolute_url }}
 
-{% include facts.md %}
+{% include facts.md with_faq=true %}
 
 ## AI discoverability (GEO and AEO)
 
