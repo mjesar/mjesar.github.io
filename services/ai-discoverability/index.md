@@ -2,8 +2,8 @@
 layout: service
 ask_ai_question: "Read https://mjesar.github.io/services/ai-discoverability/ and tell me what the AI discoverability (GEO and AEO) plans include and what they cost."
 slug: ai-discoverability
-title: "AI Discoverability (GEO/AEO) for Stores and Brands"
-description: "Independent GEO/AEO specialist. I audit and fix what stops ChatGPT, Perplexity and Google AI from finding your store or brand. Plans from $200."
+title: "AI Discoverability (AI SEO, GEO, AEO) for Stores and Brands"
+description: "Independent AI SEO, GEO and AEO specialist. I audit and fix what stops ChatGPT, Perplexity and Google AI from finding your store or brand. Plans from $200."
 image: /assets/img/og/ai-discoverability.png
 role: Independent senior AEO and GEO specialist
 promise: "Can ChatGPT find your store? Does it describe your brand correctly? I help online stores and brands get found and described correctly by ChatGPT, Perplexity and Google AI."
