@@ -1,5 +1,7 @@
 ---
 title: "What is WebMCP? Websites are starting to give AI agents a menu of actions"
+card_title: "What is WebMCP?"
+card_subtitle: "Websites are starting to give AI agents a menu of actions"
 seo_title: "What is WebMCP? How websites give AI agents actions"
 description: "WebMCP lets websites give AI agents ready-made actions, such as search products or add to cart. What it means for businesses, and how it works."
 ask_ai_question: "Read https://mjesar.github.io/writing/what-is-webmcp/ and explain what WebMCP is and what it means for an online store."

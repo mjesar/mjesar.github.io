@@ -1,5 +1,7 @@
 ---
 title: "Why your Shopify store is not showing up in ChatGPT"
+card_title: "Why your Shopify store is not showing up in ChatGPT"
+card_subtitle: "What my audit agent found, and how to check yours"
 description: "Shopify store not showing up in ChatGPT? Often AI cannot read enough about your products. What my audit agent found on three, and how to check yours."
 ask_ai_question: "Read https://mjesar.github.io/writing/why-shopify-products-do-not-show-up-in-chatgpt/ and explain why my Shopify products may not show up in ChatGPT, and how I can check my store."
 related_projects: [product_geo_agent]

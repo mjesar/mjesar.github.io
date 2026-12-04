@@ -1,5 +1,7 @@
 ---
 title: "Rails 8.1.4.1 security update: what it fixes, and what it cannot"
+card_title: "Rails 8.1.4.1 security update"
+card_subtitle: "What it fixes, and what it cannot"
 seo_title: "Rails 8.1.4.1 and 8.0.5.2: what the security release fixes"
 description: "Ruby on Rails 8.1.4.1 and 8.0.5.2 fix 21 security issues, one critical in Active Storage. Who is affected, how to update, and what an update cannot fix."
 ask_ai_question: "Read https://mjesar.github.io/writing/rails-security-update-what-it-fixes-and-what-it-cannot/ and tell me what I should check in my Rails app."
