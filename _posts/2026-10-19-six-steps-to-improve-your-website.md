@@ -1,5 +1,7 @@
 ---
 title: "6 steps to improve your website: pricing, copy, SEO and AI search"
+card_title: "6 steps to improve your website"
+card_subtitle: "Pricing, copy, SEO and AI search"
 seo_title: "6 steps to improve your website for buyers and AI"
 description: "Six steps with a checklist each: clear pricing, buyer-focused copy, tighter text, structured data, AI search readiness and a technical SEO check."
 ask_ai_question: "Read https://mjesar.github.io/writing/six-steps-to-improve-your-website/ and turn the six steps into a checklist for my website."
