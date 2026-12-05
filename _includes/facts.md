@@ -12,6 +12,7 @@
 - **Contact:** [mohammadalijaisar@gmail.com](mailto:mohammadalijaisar@gmail.com), {{ site.data.profile.reply_time }}
 - **Website:** [https://mjesar.github.io/](https://mjesar.github.io/)
 - **Profiles:** {% for pr in site.data.profile.profiles %}[{{ pr.name }}]({{ pr.url }}){% unless forloop.last %}, {% endunless %}{% endfor %}
+- **ChatGPT business profile:** verified and published in ChatGPT's Business Hub under the name mjesar, with a business agent that answers questions about my services and prices inside ChatGPT. I set up the same for clients in the Fix and Complete AI discoverability plans.
 
 ## Services
 

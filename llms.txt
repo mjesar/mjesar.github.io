@@ -34,6 +34,7 @@ Terms: MCP (Model Context Protocol), RAG (retrieval-augmented generation), GEO (
 - [DEV](https://dev.to/mjesar)
 - [Hashnode](https://hashnode.com/@mjesar)
 - [Clutch](https://clutch.co/profile/mjesar)
+- [ChatGPT business profile](https://chatgpt.com/b/mjesar) (verified; chat with my business agent, needs a ChatGPT login)
 - Email: mohammadalijaisar@gmail.com
 
 ## Experience
@@ -97,7 +98,7 @@ One-off plans with no long contract. {{ site.ai_plans_scope }} No plan guarantee
 {% endif -%}
 ## This website as an AI visibility example
 
-This site applies the same AI discoverability practices offered as a service: Person, Service, FAQPage, SoftwareSourceCode and BreadcrumbList structured data, consistent identity facts linked across the website and GitHub profile, answer-first FAQ content, and this llms.txt file generated from the same data as the site. Details: https://mjesar.github.io/services/ai-discoverability/#the-same-practices-on-this-website
+This site applies the same AI discoverability practices offered as a service: Person, Service, FAQPage, SoftwareSourceCode and BreadcrumbList structured data, consistent identity facts linked across the website and GitHub profile, answer-first FAQ content, and this llms.txt file generated from the same data as the site. Mohammad also has a verified, published ChatGPT business profile (name: mjesar) with a business agent that answers questions about his services and prices inside ChatGPT. Details: https://mjesar.github.io/services/ai-discoverability/#the-same-practices-on-this-website
 
 ## Machine-readable facts
 
