@@ -59,6 +59,15 @@ Follow one real stock change from the first problem above. In the test store, th
 - **Failures are seen, not silent.** Outside calls retry, a GraphQL error is treated as a failure, and an error workflow posts every failed run to Slack.
 - **Rebuildable from the repo.** The workflows are exported to the repository with a restore script, and a fresh n8n has been rebuilt from them in a rehearsal.
 
+
+The real workflow in n8n. Run #36 on 20 November went from the Shopify webhook to the Slack alert in 2.7 seconds:
+
+<figure class="diagram"><img src="/assets/img/projects/store_ai_crew-n8n-run.webp" width="1406" height="533" loading="lazy" alt="Screenshot of the Low stock alert workflow in n8n, execution 36 on 20 November, succeeded in 2.692 seconds. The nodes run left to right: Shopify inventory webhook, Compute signature, Valid signature (a false branch goes to Reject bad signature), Skip repeat deliveries, Settings, Below threshold, Get Shopify token, Look up product, Product found (a false branch goes to Lookup failed) and Send low stock alert."></figure>
+
+The alerts as they arrived in Slack, each one linking to the product in Shopify admin:
+
+<figure class="diagram"><img src="/assets/img/projects/store_ai_crew-slack-alerts.webp" width="1105" height="400" loading="lazy" alt="Screenshot of five Store AI Crew messages in Slack between 20 and 26 November, each reading Low stock: The Collection Snowboard: Hydrogen, with 2 to 4 left, and an Open in Shopify link."></figure>
+
 Also done: a rehearsal on a hardened server, a local virtual machine reached only over a private network (Tailscale), with automatic security updates. After a reboot the whole stack came back with nobody touching it. Next is the same setup on a free Oracle Cloud machine, so alerts keep working with the laptop closed. Oracle has had no free capacity in its region so far, so a script keeps retrying, and phase 1 is being finished with a short demo clip in the meantime.
 
 ## Approach: key decisions
