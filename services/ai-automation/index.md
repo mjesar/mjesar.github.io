@@ -82,7 +82,7 @@ Every workflow I build plans for the usual failures. A service that times out is
 ## Evidence
 
 - **[store_ai_crew](/projects/store_ai_crew/)** (in progress): I am building an n8n and Shopify automation project, with n8n self-hosted. Shopify webhooks are signature-checked, repeat deliveries are dropped, failures retry and alert on Slack, and the workflows can be rebuilt from the repo. AI agents that draft fixes for the owner to approve come next.
-- **[support_engineer](/projects/support_engineer/)** (in progress): an AI support agent built around human approval for refunds, returns and cancellations, with planted test cases that have known correct answers.
+- **[support_engineer](/projects/support_engineer/)** (in progress): an AI support agent built around human approval for refunds, returns and cancellations, with planted test cases that have known correct answers. Its order tools already work in Claude through an MCP server.
 - **[shop_mcp_server](/projects/shop_mcp_server/)**: an MCP server that gives Claude a store's products, orders and inventory. Six read-only tools, one write that needs approval, and search by meaning with pgvector. Tested with Claude as a live custom connector.
 - **[ai_shop_assistant](/projects/ai_shop_assistant/)**: a shopping chat where the model decides when to search Shopify's live catalog over MCP, so it answers with real products and prices.
 - **[product_geo_agent](/projects/product_geo_agent/)**: an AI agent with five tools that it chooses between. The model judges and code computes the score, so the same facts always give the same number. It has evals and a live trace.

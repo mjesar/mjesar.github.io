@@ -54,7 +54,7 @@ Want AI in the app as well? See [AI agents and automation](/services/ai-automati
 - **MVP management tools for German clients** in real estate and furniture, built on Rails REST APIs (SimpleDeploy, 2019 to 2021).
 - **Shopify and BigCommerce apps in Rails and React** for US clients, with Sidekiq jobs for catalog and order sync (MGLogics, 2021 to 2026).
 - **[ai_shop_assistant](/projects/ai_shop_assistant/)**: a Rails 8.1 app built from scratch with Hotwire, Solid Queue, Solid Cable and MongoDB, with replies streamed to the browser.
-- **[support_engineer](/projects/support_engineer/)** (in progress): a Rails 8.1 app that imports a public dataset of about 99,000 orders into six tables, with planted test scenarios.
+- **[support_engineer](/projects/support_engineer/)** (in progress): a Rails 8.1 AI support agent over a public dataset of about 99,000 orders, with planted test scenarios and an MCP server that lets Claude use its order tools.
 - **[shop_mcp_server](/projects/shop_mcp_server/)**: a Rails 8.1 app with CI running RSpec, RuboCop, Brakeman and bundler-audit.
 
 ## How a project runs

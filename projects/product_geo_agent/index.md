@@ -31,13 +31,15 @@ jsonld:
 
 Shoppers now ask AI assistants what to buy, and a store owner has no easy way to know whether an assistant would recommend their product, or why not. Most "AI readiness" audits are SEO checklists with an AI label. This agent asks the question that is specific to AI discoverability: would an AI assistant actually recommend this product?
 
+Take The Complete Snowboard in a sandbox store. It has a full description and complete product schema, so it looks ready. Would an AI assistant recommend it?
+
 **GEO** (generative engine optimization) is about being understood, quoted and recommended by tools like ChatGPT, Gemini and Perplexity. **AEO** (answer engine optimization) is the same idea aimed at direct answers. Classic SEO is about ranking in a list of links. GEO and AEO are about being the answer.
 
 ## What I built
 
-An AI agent is a loop, not a single model call: **Context → Reason → Act → Observe → Repeat → Answer.** This one has five tools and decides which to call:
+An AI agent is a loop, not a single model call: **Context → Reason → Act → Observe → Repeat → Answer.** This one has five tools and decides which to call. For The Complete Snowboard it read the product data, found no FAQ page, fell back to the FAQ metafield and found none there either, then checked the structured data and asked an LLM for a recommendation. Ruby turned the findings into 70 out of 100: 15 points lost for no FAQ and 15 for no AI recommendation.
 
-<figure class="diagram"><picture><source media="(max-width: 560px)" srcset="/assets/img/projects/product_geo_agent-narrow.svg" width="420" height="624"><img src="/assets/img/projects/product_geo_agent.svg" width="820" height="312" loading="lazy" alt="Diagram of the product_geo_agent loop: 1. context, one Shopify product, goes into the agent loop, where Gemini 2. reasons and picks the next tool, 3. acts by calling one of five tools, 4. observes the tool result and 5. repeats until the checks are done. Then 6. it answers, with the score computed in Ruby, not by the model."></picture></figure>
+<figure class="diagram"><picture><source media="(max-width: 560px)" srcset="/assets/img/projects/product_geo_agent-narrow.svg" width="420" height="624"><img src="/assets/img/projects/product_geo_agent.svg" width="820" height="312" loading="lazy" alt="Diagram of the agent auditing The Complete Snowboard: 1. context, one Shopify product, goes into the agent loop, where Gemini 2. reasons and picks the next tool, 3. acts by calling one of five tools, 4. observes the tool result and 5. repeats until the checks are done. Then 6. it answers: Ruby, not the model, scores it 70 out of 100."></picture></figure>
 
 | Tool | What it checks |
 |---|---|
@@ -56,6 +58,21 @@ Three real audits on a sandbox store, one run each:
 | The Out of Stock Snowboard | 10 / 100 | Empty description, incomplete schema, no FAQ. |
 
 These are single runs. Across five eval runs the complete snowboard scored between 65 and 70.
+
+{% include demo-video.html slug="product_geo_agent" width="800" height="764" label="Terminal recording of product_geo_agent auditing three snowboards, calling its tools one at a time and printing scores of 70, 33 and 10 out of 100" %}
+
+<details markdown="1">
+<summary>Text version of the demo</summary>
+
+The demo runs `bin/audit` on the three products, one after another. For each one the agent calls one tool at a time: `get_product_data`, `check_faq_page` (no FAQ page found), `check_faq_metafield` (the fallback, no FAQ metafield found), `check_structured_data` and `check_ai_citation` (not mentioned as a recommendation). Then it prints a score and the points lost:
+
+1. `the-complete-snowboard`: Product schema yes, FAQ schema no. Score 70 / 100.
+2. `the-videographer-snowboard`: Product schema yes, FAQ schema no. Score 33 / 100.
+3. `the-out-of-stock-snowboard`: Product schema incomplete, FAQ schema no, empty description. Score 10 / 100.
+
+Tool calls are sped up; each explanation plays at normal speed.
+
+</details>
 
 ## What I verified
 

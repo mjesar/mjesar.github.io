@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 312" width="820" height="312" role="img">
-<title>shop_mcp_server request flow</title>
+<title>How Claude answers: What do you have for staying warm in winter?</title>
 <rect x="1" y="1" width="818" height="310" rx="14" fill="#fbf8f3" stroke="#e0d7c8" stroke-width="2"/>
-<text x="40" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#9a4413" letter-spacing="1">SHOP_MCP_SERVER REQUEST FLOW</text>
+<text x="40" y="38" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#051230">How Claude answers "What do you have for staying warm in winter?"</text>
 <rect x="40" y="64" width="210" height="76" rx="10" fill="#f2ece2" stroke="#051230" stroke-width="2"/>
 <text x="145.0" y="95" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#051230">1. MCP client</text>
 <text x="145.0" y="119" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#4a5470">Claude or MCP Inspector</text>
@@ -19,7 +19,7 @@
 <text x="410.0" y="251" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#4a5470">ActiveRecord and pgvector</text>
 <rect x="570" y="196" width="210" height="76" rx="10" fill="#f2ece2" stroke="#051230" stroke-width="2"/>
 <text x="675.0" y="227" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#051230">6. Answer</text>
-<text x="675.0" y="251" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#4a5470">from real store data</text>
+<text x="675.0" y="251" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#4a5470">jacket, scarf, beanie, mug</text>
 <line x1="250" y1="102.0" x2="295" y2="102.0" stroke="#051230" stroke-width="2"/>
 <path d="M304 102.0 L293 96.0 L293 108.0 z" fill="#051230"/>
 <line x1="515" y1="102.0" x2="560" y2="102.0" stroke="#051230" stroke-width="2"/>
