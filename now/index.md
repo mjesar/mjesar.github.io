@@ -1,7 +1,7 @@
 ---
 title: "Now: Open to Remote Rails and AI Work"
 description: "What Mohammad Ali Jesar is working on right now: open to remote Rails and AI roles and freelance projects, plus current open-source builds."
-updated: 2026-11-25
+updated: 2026-12-06
 ---
 <div class="hero small">
   <div class="wrap">
@@ -22,8 +22,8 @@ I am currently open to client projects, freelance work and remote full-time role
 
 ## Building
 
-- **[store_ai_crew](/projects/store_ai_crew/):** my main project. An AI team for a Shopify store that finds where it is losing sales, drafts the fix and waits for the owner's approval. Self-hosted n8n is the backbone and Rails agents do the AI work. Phase 1, the n8n workflow backbone (Shopify webhooks, signature checks, alerts on Slack, failure handling), is nearly done, and I am moving it to a server now.
-- **[support_engineer](/projects/support_engineer/):** a Rails AI support agent I am building from scratch and documenting across 14 lessons. Lessons 1 to 4 are complete, including a hand-written agent loop. It is paused while store_ai_crew comes first.
+- **[store_ai_crew](/projects/store_ai_crew/):** my main project. An AI team for a Shopify store that finds where it is losing sales, drafts the fix and waits for the owner's approval. Self-hosted n8n is the backbone and Rails agents do the AI work. Phase 1, the n8n workflow backbone (Shopify webhooks, signature checks, alerts on Slack, failure handling), is nearly done. It already ran on a hardened server in a rehearsal, the move to a free cloud machine is waiting for capacity, and I am recording the demo.
+- **[support_engineer](/projects/support_engineer/):** a Rails AI support agent I am building from scratch and documenting across 14 lessons. Lessons 1 to 5 are complete, including a hand-written agent loop and an MCP server that lets Claude use the agent's order tools. Lesson 6, search over policy documents, is next.
 
 ## Research and learning
 
