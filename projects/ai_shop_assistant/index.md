@@ -29,7 +29,7 @@ jsonld:
 
 ## The problem
 
-An AI model with no way to look things up will happily invent a product, a price or a link. For shopping that is a real problem: a made-up price is worse than no answer.
+An AI model with no way to look things up will happily invent a product, a price or a link. For shopping that is a real problem: a made-up price is worse than no answer. Ask it to "Find me a snowboard under $500" and it can only guess what exists and what it costs.
 
 ## What I built
 
@@ -39,13 +39,15 @@ It is the same tool calling pattern behind the shopping features in ChatGPT, Per
 
 ## How it works
 
-<figure class="diagram"><img src="/assets/img/projects/ai_shop_assistant.svg" width="820" height="312" loading="lazy" alt="Flow diagram of ai_shop_assistant in six steps: 1. the shopper sends a message in the browser, 2. the Rails controller saves it and enqueues a job, 3. a Solid Queue background job runs the model, 4. Gemini, through RubyLLM, decides whether to search, 5. the SearchProducts tool queries Shopify's live Catalog over MCP, 6. the reply streams back to the browser as a Turbo Stream through Solid Cable."></figure>
+<figure class="diagram"><img src="/assets/img/projects/ai_shop_assistant.svg" width="820" height="312" loading="lazy" alt="Flow diagram of how the assistant answers Find me a snowboard under $500, in six steps: 1. the shopper sends a message in the browser, 2. the Rails controller saves it and enqueues a job, 3. a Solid Queue background job runs the model, 4. Gemini, through RubyLLM, decides whether to search, 5. the SearchProducts tool queries Shopify's live Catalog over MCP, 6. the reply streams back to the browser as a Turbo Stream through Solid Cable."></figure>
 
 1. **Save and enqueue.** The controller saves the message and hands the slow model call to a background job, so the web request returns at once.
 2. **Run the model in a job.** `ChatResponseJob` on Solid Queue builds a RubyLLM chat with the `SearchProducts` tool attached.
 3. **Let the model decide.** If it asks for a search, the browser shows a "searching" status line.
 4. **Search the live catalog.** The tool gets an OAuth 2.0 client-credentials token and sends a JSON-RPC `tools/call` to Shopify's catalog MCP endpoint.
 5. **Stream the reply.** The saved message broadcasts itself to the browser with a Turbo Stream.
+
+A real run against the live catalog (2026-10-24, `gemini-3.5-flash-lite`): for "Find me a snowboard under $500", the model searched once for "snowboard" and got three boards back, at $279.95, $649.95 and $549.95. It answered with only the Salomon Pulse Snowboard at $279.95, dropping the two over budget on its own. The catalog changes, so the same question can return different products on another day.
 
 ## What I verified
 
