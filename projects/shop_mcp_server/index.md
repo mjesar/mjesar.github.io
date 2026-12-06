@@ -62,6 +62,22 @@ A normal chat reply is `Question → Answer`. With MCP it becomes `Question → 
 
 In a recorded chat in Claude.ai, with this server connected as a custom connector, "What do you have for staying warm in winter?" went to `semantic_search_products_tool`, and Claude listed the Fleece Zip-Up Jacket ($55), Merino Wool Scarf ($35), Cotton Knit Beanie ($15) and Insulated Travel Mug ($18). The follow-up "Order one Merino Wool Scarf" took the write path: Claude found the SKU, showed the order details and waited for approval before it ran `create_order_tool`.
 
+{% include demo-video.html slug="shop_mcp_server" width="800" height="720" label="Screen recording of Claude.ai using shop_mcp_server as a custom connector: the winter question, a low-stock check, a product the shop does not carry, and an order that waits for approval" %}
+
+<details markdown="1">
+<summary>Text version of the demo</summary>
+
+A real chat in Claude.ai, recorded on 2026-10-24, with the server running locally and connected through an ngrok tunnel. Waits are sped up.
+
+1. **"What do you have for staying warm in winter?"** Claude calls `semantic_search_products_tool` and lists the Fleece Zip-Up Jacket ($55), Merino Wool Scarf ($35), Cotton Knit Beanie ($15) and Insulated Travel Mug ($18).
+2. **"Is anything running low on stock?"** Claude calls `check_inventory_tool` with the default threshold of 5 and flags the Wireless Noise-Cancelling Headphones, with 3 left. Their stock was lowered by hand before recording so the check had something to find.
+3. **"Do you have a gaming keyboard?"** Semantic search and a title search both return nothing, and Claude says the shop does not carry one.
+4. **"Order one Merino Wool Scarf for Ali, ali@example.com"** Claude looks up the SKU, shows the order details and waits for approval before it runs `create_order_tool`. After approval it confirms order #3, pending, $35.00.
+
+The "Language note" under each answer comes from a personal Claude setting, not from this server.
+
+</details>
+
 ## What I verified
 
 - **RSpec**, including a spec that proves a failed order line rolls back the whole order, and one that guards the symbol keys of prompt arguments.

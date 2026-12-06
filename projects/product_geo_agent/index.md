@@ -59,6 +59,21 @@ Three real audits on a sandbox store, one run each:
 
 These are single runs. Across five eval runs the complete snowboard scored between 65 and 70.
 
+{% include demo-video.html slug="product_geo_agent" width="800" height="764" label="Terminal recording of product_geo_agent auditing three snowboards, calling its tools one at a time and printing scores of 70, 33 and 10 out of 100" %}
+
+<details markdown="1">
+<summary>Text version of the demo</summary>
+
+The demo runs `bin/audit` on the three products, one after another. For each one the agent calls one tool at a time: `get_product_data`, `check_faq_page` (no FAQ page found), `check_faq_metafield` (the fallback, no FAQ metafield found), `check_structured_data` and `check_ai_citation` (not mentioned as a recommendation). Then it prints a score and the points lost:
+
+1. `the-complete-snowboard`: Product schema yes, FAQ schema no. Score 70 / 100.
+2. `the-videographer-snowboard`: Product schema yes, FAQ schema no. Score 33 / 100.
+3. `the-out-of-stock-snowboard`: Product schema incomplete, FAQ schema no, empty description. Score 10 / 100.
+
+Tool calls are sped up; each explanation plays at normal speed.
+
+</details>
+
 ## What I verified
 
 - **RSpec** for the tools, the scoring and the agent wiring, run in CI with RuboCop, Brakeman and bundler-audit.

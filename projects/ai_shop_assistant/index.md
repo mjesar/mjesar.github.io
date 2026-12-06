@@ -49,6 +49,21 @@ It is the same tool calling pattern behind the shopping features in ChatGPT, Per
 
 A real run against the live catalog (2026-10-24, `gemini-3.5-flash-lite`): for "Find me a snowboard under $500", the model searched once for "snowboard" and got three boards back, at $279.95, $649.95 and $549.95. It answered with only the Salomon Pulse Snowboard at $279.95, dropping the two over budget on its own. The catalog changes, so the same question can return different products on another day.
 
+{% include demo-video.html slug="ai_shop_assistant" width="800" height="440" label="Screen recording of the ai_shop_assistant chat: a greeting, the snowboard under 500 dollars search with a searching status line, and an order question the assistant declines" %}
+
+<details markdown="1">
+<summary>Text version of the demo</summary>
+
+A real chat in the browser, recorded on 2026-10-24:
+
+1. **"Hi, what can you help me with?"** The assistant says it can search the product catalog, and that it cannot check orders, shipping, returns or store policies. No search runs.
+2. **"Find me a snowboard under $500"** A "Searching Shopify's catalog..." line appears while the search runs, then the reply lists the Salomon Pulse Snowboard Mens 2026 at $279.95, with a link to the store.
+3. **"Can you check my order #1042?"** The assistant says it cannot check orders and offers to search for products instead.
+
+Each reply appears without a page reload, sent to the browser as a Turbo Stream.
+
+</details>
+
 ## What I verified
 
 - **14 RSpec specs** with RubyLLM and HTTP stubbed, including the conversation-memory case ("My name is Alex", then "What is my name?").
