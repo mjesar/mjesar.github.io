@@ -47,6 +47,10 @@ Two parts share the work:
 
 Phase 1 builds the part every later agent depends on: receiving store events reliably.
 
+Follow one real stock change from the first problem above. In the test store, the stock of The Collection Snowboard: Hydrogen was set to 3, below the alert threshold of 5. Seconds later Slack showed "Low stock: The Collection Snowboard: Hydrogen. 3 left at this location, 3 in total. Open in Shopify", and tapping the link on the phone opened the product in Shopify admin. Each part on the way does one job:
+
+<figure class="diagram"><img src="/assets/img/projects/store_ai_crew.svg" width="820" height="424" loading="lazy" alt="Flow diagram of how one stock change reaches the store owner, using The Collection Snowboard: Hydrogen: 1. Shopify sends a stock webhook. 2. A Cloudflare Tunnel gives n8n a public HTTPS address. 3. n8n checks the HMAC signature. 4. n8n skips a delivery it has already seen. 5. Below the threshold, n8n looks up the product through the Admin API. 6. Slack shows the alert on the owner's phone. These six are built. 7. The owner approves a drafted fix, planned for phase 2."></figure>
+
 - **Self-hosted n8n** in Docker Compose, on the latest stable release, with secrets kept out of git.
 - **Shopify webhooks over a public HTTPS address**, through a Cloudflare Tunnel, so the same address works on a laptop, a test server and a cloud machine.
 - **Signature check.** Every webhook is verified against Shopify's HMAC signature, so a made-up request to the public address is rejected.
@@ -55,7 +59,7 @@ Phase 1 builds the part every later agent depends on: receiving store events rel
 - **Failures are seen, not silent.** Outside calls retry, a GraphQL error is treated as a failure, and an error workflow posts every failed run to Slack.
 - **Rebuildable from the repo.** The workflows are exported to the repository with a restore script, and a fresh n8n has been rebuilt from them in a rehearsal.
 
-Now in progress: running the stack on a hardened server reached only over a private network (Tailscale), then on a free cloud machine, so alerts keep working with the laptop closed.
+Also done: a rehearsal on a hardened server, a local virtual machine reached only over a private network (Tailscale), with automatic security updates. After a reboot the whole stack came back with nobody touching it. Next is the same setup on a free Oracle Cloud machine, so alerts keep working with the laptop closed. Oracle has had no free capacity in its region so far, so a script keeps retrying, and phase 1 is being finished with a short demo clip in the meantime.
 
 ## Approach: key decisions
 

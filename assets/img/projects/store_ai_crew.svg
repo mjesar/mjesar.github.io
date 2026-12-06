@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 424" width="820" height="424" role="img">
+<title>How one stock change reaches the store owner</title>
+<rect x="1" y="1" width="818" height="422" rx="14" fill="#fbf8f3" stroke="#e0d7c8" stroke-width="2"/>
+<text x="40" y="40" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#051230">How one stock change reaches the store owner</text>
+<text x="40" y="66" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-style="italic" fill="#4a5470">Example: The Collection Snowboard: Hydrogen set to 3, below the alert threshold of 5.</text>
+<rect x="40" y="118" width="164" height="100" rx="10" fill="#f2ece2" stroke="#051230" stroke-width="2"/>
+<text x="122.0" y="150" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#051230">1. Shopify</text>
+<text x="122.0" y="174" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">sends a stock</text>
+<text x="122.0" y="192" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">webhook</text>
+<rect x="232" y="118" width="164" height="100" rx="10" fill="#f2ece2" stroke="#051230" stroke-width="2"/>
+<text x="314.0" y="150" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#051230">2. Tunnel</text>
+<text x="314.0" y="174" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">Cloudflare gives n8n</text>
+<text x="314.0" y="192" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">a public HTTPS</text>
+<text x="314.0" y="210" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">address</text>
+<line x1="204" y1="168.0" x2="223" y2="168.0" stroke="#051230" stroke-width="2"/>
+<path d="M232 168.0 L221 162.0 L221 174.0 z" fill="#051230"/>
+<rect x="424" y="118" width="164" height="100" rx="10" fill="#f2ece2" stroke="#051230" stroke-width="2"/>
+<text x="506.0" y="150" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#051230">3. Signature</text>
+<text x="506.0" y="174" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">n8n checks the</text>
+<text x="506.0" y="192" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">HMAC, fakes are</text>
+<text x="506.0" y="210" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">rejected</text>
+<line x1="396" y1="168.0" x2="415" y2="168.0" stroke="#051230" stroke-width="2"/>
+<path d="M424 168.0 L413 162.0 L413 174.0 z" fill="#051230"/>
+<rect x="616" y="118" width="164" height="100" rx="10" fill="#f2ece2" stroke="#051230" stroke-width="2"/>
+<text x="698.0" y="150" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#051230">4. Duplicates</text>
+<text x="698.0" y="174" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">a delivery seen</text>
+<text x="698.0" y="192" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">before is skipped</text>
+<line x1="588" y1="168.0" x2="607" y2="168.0" stroke="#051230" stroke-width="2"/>
+<path d="M616 168.0 L605 162.0 L605 174.0 z" fill="#051230"/>
+<rect x="40" y="270" width="164" height="100" rx="10" fill="#f2ece2" stroke="#051230" stroke-width="2"/>
+<text x="122.0" y="302" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#051230">5. Look up</text>
+<text x="122.0" y="326" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">below 5? n8n asks</text>
+<text x="122.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">the Admin API</text>
+<text x="122.0" y="362" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">for the product</text>
+<rect x="232" y="270" width="164" height="100" rx="10" fill="#f2ece2" stroke="#051230" stroke-width="2"/>
+<text x="314.0" y="302" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#051230">6. Slack alert</text>
+<text x="314.0" y="326" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">&quot;3 left&quot; on the</text>
+<text x="314.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">owner&#x27;s phone</text>
+<line x1="204" y1="320.0" x2="223" y2="320.0" stroke="#051230" stroke-width="2"/>
+<path d="M232 320.0 L221 314.0 L221 326.0 z" fill="#051230"/>
+<rect x="424" y="270" width="164" height="100" rx="10" fill="#f2ece2" stroke="#9a4413" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="506.0" y="302" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#9a4413">7. Approve</text>
+<text x="506.0" y="326" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">an agent drafts</text>
+<text x="506.0" y="344" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">a fix, the owner</text>
+<text x="506.0" y="362" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">says yes (phase 2)</text>
+<line x1="396" y1="320.0" x2="415" y2="320.0" stroke="#051230" stroke-width="2"/>
+<path d="M424 320.0 L413 314.0 L413 326.0 z" fill="#051230"/>
+<path d="M698.0 218 V244 H122.0 V260" fill="none" stroke="#051230" stroke-width="2"/>
+<path d="M122.0 269 L116.0 258 L128.0 258 z" fill="#051230"/>
+<text x="40" y="408" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">Steps 1 to 6 run today. A failed run is posted to Slack too.</text>
+<rect x="626" y="290" width="34" height="18" rx="4" fill="#f2ece2" stroke="#051230" stroke-width="2"/>
+<text x="670" y="304" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#4a5470">built</text>
+<rect x="626" y="322" width="34" height="18" rx="4" fill="#f2ece2" stroke="#051230" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="670" y="336" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#4a5470">planned</text>
+</svg>
