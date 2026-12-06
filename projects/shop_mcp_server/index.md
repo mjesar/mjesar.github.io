@@ -29,7 +29,7 @@ jsonld:
 
 ## The problem
 
-An AI assistant can only talk. It cannot check your database, place an order or know what is really in stock. Left alone, it guesses, and a guess that sounds right is worse than no answer.
+An AI assistant can only talk. It cannot check your database, place an order or know what is really in stock. Left alone, it guesses, and a guess that sounds right is worse than no answer. Ask a store's assistant "What do you have for staying warm in winter?" and it can only make up a list.
 
 MCP (Model Context Protocol) fixes that by giving the assistant a toolbox. Each tool is one clearly labeled capability, and the assistant reads the labels and decides on its own when to use one.
 
@@ -45,12 +45,12 @@ A Rails app that is an MCP server for a small store. Counted from the code:
 
 - **Safe writes.** Six tools are read-only. `create_order_tool` is the only write, annotated `destructive_hint: true`, so Claude groups it apart and asks the user before running it.
 - **Transactions.** An order and all its stock decrements happen in one database transaction. If any line fails, everything rolls back, and a spec proves it.
-- **Semantic search (RAG).** Product text is embedded with Voyage AI (`voyage-3.5-lite`, 512 dimensions), stored in a pgvector column and searched by cosine similarity. A search for "something warm for winter" surfaced the scarf and the beanie, though neither word is in their descriptions (a hand check, not a benchmark).
+- **Semantic search (RAG).** Product text is embedded with Voyage AI (`voyage-3.5-lite`, 512 dimensions), stored in a pgvector column and searched by cosine similarity. A search for "something warm for winter" surfaced the scarf and the beanie, though neither word is in their descriptions (a hand check, not a benchmark). A keyword search for "warm" found nothing, because no product title contains the word.
 - **Tested at three levels.** RSpec, MCP Inspector, and Claude as a live custom connector. CI runs Brakeman, bundler-audit, RuboCop and the specs.
 
 ## How it works
 
-<figure class="diagram"><img src="/assets/img/projects/shop_mcp_server.svg" width="820" height="312" loading="lazy" alt="Flow diagram of shop_mcp_server in six steps: 1. an MCP client such as Claude or MCP Inspector sends a request, 2. to the /mcp endpoint over Streamable HTTP with JSON-RPC, 3. the MCP server built on the official Ruby SDK routes it, 4. to a tool call (six read-only tools and one write tool that needs approval), 5. the tool reads PostgreSQL through ActiveRecord and pgvector, 6. the model answers from real store data."></figure>
+<figure class="diagram"><img src="/assets/img/projects/shop_mcp_server.svg" width="820" height="312" loading="lazy" alt="Flow diagram of how Claude answers What do you have for staying warm in winter? in six steps: 1. an MCP client such as Claude or MCP Inspector sends a request, 2. to the /mcp endpoint over Streamable HTTP with JSON-RPC, 3. the MCP server built on the official Ruby SDK routes it, 4. to a tool call (six read-only tools and one write tool that needs approval), 5. the tool reads PostgreSQL through ActiveRecord and pgvector, 6. Claude answers with the jacket, scarf, beanie and mug from real store data."></figure>
 
 A normal chat reply is `Question → Answer`. With MCP it becomes `Question → pick a tool → real data → Answer`:
 
@@ -59,6 +59,8 @@ A normal chat reply is `Question → Answer`. With MCP it becomes `Question → 
 3. The client sends `tools/call` with arguments.
 4. Rails runs plain ActiveRecord code against PostgreSQL.
 5. The model writes its answer from the real numbers.
+
+In a recorded chat in Claude.ai, with this server connected as a custom connector, "What do you have for staying warm in winter?" went to `semantic_search_products_tool`, and Claude listed the Fleece Zip-Up Jacket ($55), Merino Wool Scarf ($35), Cotton Knit Beanie ($15) and Insulated Travel Mug ($18). The follow-up "Order one Merino Wool Scarf" took the write path: Claude found the SKU, showed the order details and waited for approval before it ran `create_order_tool`.
 
 ## What I verified
 
