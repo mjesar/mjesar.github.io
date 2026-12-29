@@ -29,7 +29,7 @@ faq:
 ---
 ## Who it is for
 
-Store owners (merchants) on Shopify or BigCommerce, Shopify app companies, and agencies that build for Shopify stores. You get a developer who has shipped apps to the Shopify App Store.
+Store owners (merchants) on Shopify or BigCommerce, Shopify app companies, and agencies that build for Shopify stores. You get a developer who has worked, as part of a team, on apps published on the Shopify App Store.
 
 ## Problems I solve
 

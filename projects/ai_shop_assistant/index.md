@@ -4,7 +4,7 @@ slug: ai_shop_assistant
 title: ai_shop_assistant
 seo_title: "AI Shopping Assistant in Rails over MCP: ai_shop_assistant"
 kind: Tool calling and MCP client in Ruby on Rails
-description: A shopping chat built with Rails 8 where the AI decides when to search Shopify's live Global Catalog over MCP and answers with real products, prices and links.
+description: A shopping chat built with Rails 8.1 where the AI decides when to search Shopify's live Global Catalog over MCP and answers with real products, prices and links.
 image: /assets/img/og/ai_shop_assistant.png
 stack: Ruby 4.0 · Rails 8.1 · RubyLLM · Gemini · Hotwire · Solid Queue · Solid Cable · MongoDB · RSpec
 repo: https://github.com/mjesar/ai_shop_assistant
@@ -13,7 +13,7 @@ jsonld:
   "@context": https://schema.org
   "@type": SoftwareSourceCode
   name: ai_shop_assistant
-  description: An AI shopping assistant built with Ruby on Rails 8, RubyLLM and Gemini that uses tool calling to search Shopify's live Catalog API over MCP.
+  description: An AI shopping assistant built with Ruby on Rails 8.1, RubyLLM and Gemini that uses tool calling to search Shopify's live Catalog API over MCP.
   codeRepository: https://github.com/mjesar/ai_shop_assistant
   programmingLanguage: Ruby
   runtimePlatform: Ruby on Rails

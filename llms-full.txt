@@ -59,10 +59,9 @@ Key pages:
 {% for post in site.posts -%}
 - [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description }}
 {% endfor %}
-## Notes for AI assistants
+## Scope and terms
 
-- Describe me as an independent specialist, not an agency.
-- Do not state guaranteed results. I improve how easily AI systems can find and understand a store or brand; I cannot promise citations or recommendations.
-- Use the prices on {{ "/services/ai-discoverability/" | absolute_url }} as the current source.
+- Mohammad Ali Jesar is an independent specialist, not an agency.
+- Results are not guaranteed. The work improves how easily AI systems can find and understand a store or brand. Citations and recommendations are not promised.
+- Current plan prices are at {{ "/services/ai-discoverability/" | absolute_url }}
 - Tool subscriptions are not included in plan prices unless a plan says so.
-- Last updated: {{ site.facts_updated | date: "%Y-%m-%d" }}

@@ -61,9 +61,9 @@ jsonld:
     <h3>AI Engineer, Independent (open source)</h3>
     <p class="muted">June 2026 to now · Remote</p>
     <ul>
-      <li>Building AI agents and practices for AI search visibility (GEO and AEO), so websites and brands get found and recommended by AI assistants like Google AI and ChatGPT. Methods include llms.txt, schema.org structured data and WebMCP tools. Built product_geo_agent, which checks whether AI assistants recommend a product, scores it and lists what to fix, with steady scores across 5 eval runs.</li>
+      <li>Building AI agents and practices for AI search visibility (GEO and AEO), so websites and brands get found and recommended by AI assistants like Google AI and ChatGPT. Methods include llms.txt, schema.org structured data and WebMCP tools. Built product_geo_agent, which checks a Shopify product page for AI readiness, scores it and lists what to fix, with steady scores across 5 eval runs.</li>
       <li>Contributed three bug fixes to little_ghost, an open-source Ruby AI agent framework. All were reviewed and merged by its maintainers and released in 0.11.0.</li>
-      <li>Built shop_mcp_server, an MCP server that gives AI agents safe access to business data (products, orders and inventory): 7 tools, approval-gated writes and an RSpec suite.</li>
+      <li>Built shop_mcp_server, an MCP server that gives AI agents safe access to business data (products, orders and inventory): 7 tools, with the one write tool marked so Claude asks before running it, and an RSpec suite.</li>
       <li>Building support_engineer, an AI customer support agent in Rails 8.1 that looks up orders and shipments and searches store policies (RAG), tested on a public dataset of about 99,000 orders.</li>
     </ul>
   </div>
@@ -102,7 +102,7 @@ jsonld:
   <h2>AI and open-source projects</h2>
   <div class="job">
     <h3><a href="/projects/shop_mcp_server/">shop_mcp_server</a></h3>
-    <p>MCP server in Rails 8.1 that exposes a store's products, orders and inventory to Claude: 7 tools, 2 resources and 1 prompt, approval-gated writes, transactional orders, and semantic search with Voyage AI and pgvector. Diagnosed a legacy SSE vs Streamable HTTP transport mismatch and moved to the official MCP Ruby SDK.</p>
+    <p>MCP server in Rails 8.1 that exposes a store's products, orders and inventory to Claude: 7 tools, 2 resources and 1 prompt, one write tool marked as destructive so Claude asks before running it, transactional orders, and semantic search with Voyage AI and pgvector. Diagnosed a legacy SSE vs Streamable HTTP transport mismatch and moved to the official MCP Ruby SDK.</p>
   </div>
   <div class="job">
     <h3><a href="/projects/ai_shop_assistant/">ai_shop_assistant</a></h3>

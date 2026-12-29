@@ -29,6 +29,12 @@ description: The tools, stack and setup Mohammad Ali Jesar uses to build Ruby on
 - **Gemini** on its free tier for experiments, **Claude** as a live MCP client, **Voyage AI** for embeddings.
 - **AI coding assistants:** Claude Code, Cursor and GitHub Copilot, plus Claude and ChatGPT for research, code review and writing. I review, test and own every change they help with.
 
+## Automation
+
+- **n8n**, self-hosted with **Docker Compose**, for workflows with webhooks, retries and Slack alerts.
+- **Cloudflare Tunnel** for a stable public HTTPS address without opening ports, and **Tailscale** to reach a server privately.
+- **Ollama** to run a small embedding model on my own machine, with no API key or rate limit.
+
 ## Shopify and e-commerce
 
 - **Shopify CLI**, the Admin and Storefront GraphQL APIs, Shopify Functions and Checkout UI Extensions.

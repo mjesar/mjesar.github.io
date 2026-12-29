@@ -41,7 +41,7 @@
 - **Tools:** my own tools are included in the price. Optional AI visibility tracking subscriptions are opened in the client's own name and paid to the provider directly, with no markup or commission. The account and data stay with the client.
 - **AI visibility tools:** trackers such as Promptwatch, Peec AI, Trakkr and HubSpot AEO run buyer questions across AI assistants on a schedule and record mentions, citations, competitors and descriptions. They measure but do not fix. I help with choosing a tool (or skipping one), setup, a baseline before fixes, reading the results and re-checks after.
 - **No guarantees:** no plan guarantees rankings, citations, traffic or AI recommendations.
-- **Fiverr:** the same plans are also offered on [Fiverr](https://www.fiverr.com/mjesar).
+- **Platforms:** the same plans are also offered on [Fiverr](https://www.fiverr.com/mjesar), and the Audit is also on [Contra](https://contra.com/alijesar).
 
 ## How an engagement works
 

@@ -2,7 +2,8 @@
 # They are named so the choice is explicit, not assumed:
 # AI search: OAI-SearchBot, Claude-SearchBot, PerplexityBot
 # AI user-triggered visits: ChatGPT-User, Claude-User, Perplexity-User
-# AI training: GPTBot, ClaudeBot, Google-Extended
+# AI training: GPTBot, ClaudeBot
+# Google's AI training and grounding (a robots.txt token, not a crawler): Google-Extended
 
 User-agent: OAI-SearchBot
 User-agent: Claude-SearchBot

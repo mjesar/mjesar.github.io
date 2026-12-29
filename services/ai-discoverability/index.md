@@ -31,7 +31,7 @@ faq:
   - q: "Do you change my store, or only report?"
     a: "The Audit is the report only. Fix and Complete include the changes, done with your approval."
   - q: "What do you need from me?"
-    a: "View access to Google Search Console and Bing Webmaster Tools, store access (a staff or collaborator account) for fixes, your main products or services, and 5 to 10 questions your customers ask."
+    a: "View access to Google Search Console and Bing Webmaster Tools, store access (a staff or collaborator account) for fixes, your main products or services, and 5 to 10 questions your customers ask. For the Complete plan, I build that list up to 20."
   - q: "Do you need access to my Shopify theme code?"
     a: "Not always. Many improvements can be made through the Shopify admin, product content, FAQs or structured data. Theme changes are needed when the issue comes from how your storefront renders content or exposes product information."
   - q: "How long until I see a change?"
@@ -93,6 +93,7 @@ AI SEO is the work that helps AI tools find your store, understand it and mentio
 - What ChatGPT, Perplexity and Google AI say today when buyers ask about products like yours.
 - Whether your business has a verified ChatGPT business profile, and what it says about you.
 - Whether Google has indexed the pages buyers need, and whether your site is included in Google's AI features in Search Console. [Google's AI Overviews only quote indexed pages](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality){:target="_blank" rel="noopener"}.
+- Whether your store and products can appear in ChatGPT through Shopify Catalog (agentic storefronts), and what **Sales channels > Agentic** shows in your Shopify admin.
 - Whether AI agents can use your store, with Chrome's agent-ready check.
 
 <details markdown="1">
@@ -132,7 +133,7 @@ Probably not. Trackers such as Promptwatch, Peec AI, Trakkr and HubSpot AEO ask 
 
 ## Evidence
 
-- **[product_geo_agent](/projects/product_geo_agent/)**: I built an open-source tool that scores a product's AI readiness from 0 to 100. On a test store it scored a complete product 70 and a product with an empty description 10. [How those scores were made](/writing/why-shopify-products-do-not-show-up-in-chatgpt/).
+- **[product_geo_agent](/projects/product_geo_agent/)**: I built an open-source tool that scores a product's AI readiness from 0 to 100. On a test store it scored a complete product 70 and a product with an empty description 10. It is a learning project that checks one product at a time, so I use it next to manual checks. [How those scores were made](/writing/why-shopify-products-do-not-show-up-in-chatgpt/).
 - **[Shopify and BigCommerce apps](/projects/#shopify-apps)**: I worked on apps that add structured data (JSON-LD) to stores.
 - **[This website](https://github.com/mjesar/mjesar.github.io){:target="_blank" rel="noopener"}**: the same practices on my own site, with the source code public on GitHub.
 - **[A sample report](/services/ai-discoverability/sample-report/)**: what the written report looks like, on a demo store.
@@ -149,7 +150,7 @@ Open source: I also fixed three bugs in [little_ghost](/projects/#open-source), 
 
 ## The same practices on this website
 
-This site uses the same approach: structured data for who I am and what I offer, the same facts on every profile, answer-first FAQs, and an `llms.txt` file for AI tools. I am re-testing how AI assistants describe me, and I will publish the before and after. On 2026-11-29 this site's home page passed Chrome's agent-ready check 4 of 4 on mobile and desktop, in a Chrome with WebMCP turned on, where AI agents can use its 5 WebMCP tools.
+This site uses the same approach: structured data for who I am and what I offer, the same facts on every profile, answer-first FAQs, and an `llms.txt` file for AI tools. On 2026-11-29 this site's home page passed Chrome's agent-ready check 4 of 4 on mobile and desktop, in a Chrome with WebMCP turned on, where AI agents can use its 5 WebMCP tools.
 
 ## Not a fit if
 
