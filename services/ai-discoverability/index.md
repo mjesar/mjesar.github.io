@@ -1,11 +1,11 @@
 ---
 layout: service
-ask_ai_question: "Read https://mjesar.github.io/services/ai-discoverability/ and tell me what the AI discoverability (GEO and AEO) plans include and what they cost."
+ask_ai_question: "Read https://mjesar.github.io/services/ai-discoverability/ and tell me what the AI SEO (GEO and AEO) plans include and what they cost."
 slug: ai-discoverability
-title: "AI Discoverability (AI SEO, GEO, AEO) for Stores and Brands"
+title: "AI SEO for Shopify Stores and Brands (GEO, AEO)"
 description: "Independent AI SEO, GEO and AEO specialist. I audit and fix what stops ChatGPT, Perplexity and Google AI from finding your store or brand. Plans from $200."
 image: /assets/img/og/ai-discoverability.png
-role: Independent senior AEO and GEO specialist
+role: Independent AI SEO, GEO and AEO specialist
 promise: "Can ChatGPT find your store? Does it describe your brand correctly? I help online stores and brands get found and described correctly by ChatGPT, Perplexity and Google AI."
 summary:
   - "**For:** Shopify, BigCommerce and other online stores, and brands."
@@ -71,9 +71,9 @@ Questions first? Write to [{{ site.data.ai_contact.email }}]({% include mailto.h
 
 Shopify and BigCommerce stores, other online stores, and brands with or without a store. The checks are the same everywhere: can AI tools read your pages, and do they get clear, correct facts about you.
 
-## What is AI discoverability?
+## What is AI SEO?
 
-GEO and AEO (generative and answer engine optimization) help AI tools find your store, understand it and mention it when buyers ask for a recommendation. For Google's AI answers this is the same work as SEO, because Google picks sources with its normal ranking. ChatGPT and Perplexity need a few extra checks. I call all of it AI discoverability.
+AI SEO is the work that helps AI tools find your store, understand it and mention it when buyers ask for a recommendation. People also call it GEO and AEO (generative and answer engine optimization), or AI discoverability. It does not mean using AI to write SEO articles. For Google's AI answers this is the same work as SEO, because Google picks sources with its normal ranking. ChatGPT and Perplexity need a few extra checks.
 
 ## Problems I solve
 

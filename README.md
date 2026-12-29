@@ -1,6 +1,6 @@
 # mjesar.github.io
 
-Personal site of Mohammad Ali Jesar (mjesar), senior software engineer for AI automation and Ruby on Rails: AI agents, Shopify apps and AI discoverability (GEO and AEO). Live at https://mjesar.github.io
+Personal site of Mohammad Ali Jesar (mjesar), senior software engineer for AI automation and Ruby on Rails: AI agents, Shopify apps and AI SEO (GEO and AEO). Live at https://mjesar.github.io
 
 A static site served by GitHub Pages: a homepage, service pages with prices (`/services/`), articles (`/writing/`), project write-ups (`/projects/`), a resume, and `/now/` and `/uses/` pages. It carries schema.org `Person` structured data that links my profiles (GitHub, LinkedIn, Clutch, Fiverr and others) as one person, plus `llms.txt` and an `/llm-info/` page, so search engines and AI assistants can tell me apart from others with the same name and describe my work correctly.
 

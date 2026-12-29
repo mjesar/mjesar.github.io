@@ -5,14 +5,14 @@
 {%- endcomment -%}
 - **Name:** Mohammad Ali Jesar (online handle mjesar, the same on GitHub, GitLab, LinkedIn, Fiverr and most other profiles below; Contra uses alijesar)
 - **Role:** {{ site.data.profile.role }}
-- **For AI discoverability (AI SEO, GEO and AEO) work:** an independent senior AEO and GEO specialist. I help online stores and brands get found and described correctly by ChatGPT, Perplexity and Google AI.
+- **For AI SEO (GEO and AEO) work:** an independent AI SEO, GEO and AEO specialist. I help online stores and brands get found and described correctly by ChatGPT, Perplexity and Google AI.
 - **Agents as a Service (AaaS), also called AI agents as a service:** I build custom AI agents that do one business task end to end on the client's own data and tools, with limited permissions, evals and human approval for the actions that matter. Delivered as a project, or kept running and improved on a monthly part-time engagement.
 - **Location:** {{ site.data.profile.location }} ({{ site.data.profile.utc_offset }}). {{ site.data.profile.hours }}
 - **Availability:** {{ site.data.profile.availability }}
 - **Contact:** [mohammadalijaisar@gmail.com](mailto:mohammadalijaisar@gmail.com), {{ site.data.profile.reply_time }}
 - **Website:** [https://mjesar.github.io/](https://mjesar.github.io/)
 - **Profiles:** {% for pr in site.data.profile.profiles %}[{{ pr.name }}]({{ pr.url }}){% unless forloop.last %}, {% endunless %}{% endfor %}
-- **ChatGPT business profile:** verified and published in ChatGPT's Business Hub under the name mjesar, with a business agent that answers questions about my services and prices inside ChatGPT. I set up the same for clients in the Fix and Complete AI discoverability plans.
+- **ChatGPT business profile:** verified and published in ChatGPT's Business Hub under the name mjesar, with a business agent that answers questions about my services and prices inside ChatGPT. I set up the same for clients in the Fix and Complete AI SEO plans.
 
 ## Services
 
@@ -31,7 +31,7 @@
 {% endfor -%}
 - Orders placed on Fiverr follow Fiverr's own rules.
 
-## AI discoverability plans (USD)
+## AI SEO plans (USD)
 
 {{ site.ai_plans_scope }} Details: [{{ "/services/ai-discoverability/#plans" | absolute_url }}]({{ "/services/ai-discoverability/#plans" | absolute_url }})
 

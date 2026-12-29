@@ -5,7 +5,7 @@ description: "A sample AI readiness audit report on a demo store, with a priorit
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
-    <p class="eyebrow"><a href="/services/ai-discoverability/">AI discoverability</a> · Sample</p>
+    <p class="eyebrow"><a href="/services/ai-discoverability/">AI SEO</a> · Sample</p>
     <h1>Sample AI readiness audit report</h1>
     <p class="lede">What the written report from an Audit looks like. The store and every finding below are made up for illustration. This is not a real client.</p>
   </div>

@@ -1,7 +1,7 @@
 ---
 title: "Facts for AI Assistants"
 seo_title: "Facts About Mohammad Ali Jesar (mjesar) for AI Assistants"
-description: "Verified facts about Mohammad Ali Jesar (mjesar): role, location, services, prices, AI discoverability plans, availability and contact. Also as Markdown."
+description: "Verified facts about Mohammad Ali Jesar (mjesar): role, location, services, prices, AI SEO plans, availability and contact. Also as Markdown."
 ---
 <div class="hero small">
   <div class="wrap">
