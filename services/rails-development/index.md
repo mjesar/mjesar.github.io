@@ -43,7 +43,7 @@ Startups and founders with an idea to launch, CEOs and product teams with a Rail
 - **APIs and integrations**: REST and GraphQL APIs, and connections to third-party services.
 - **Background jobs** with Sidekiq and Redis, or Solid Queue, so slow work does not hold up your pages. Failed jobs are retried, and you can see them.
 - **Performance and production debugging**: finding slow queries, adding indexes and caching, and tracing errors back to their cause.
-- **Maintenance and upgrades**: Rails and gem upgrades in small, tested steps.
+- **Maintenance and upgrades**: Rails and gem upgrades in small, tested steps. For a recent example, read [what the Rails 8.1.4.1 security update fixes](/writing/rails-security-update-what-it-fixes-and-what-it-cannot/).
 - **Data, tests and deployment**: PostgreSQL or MongoDB, RSpec tests with security checks on every push, and deploys to Heroku, AWS, Google Cloud or Docker.
 
 Want AI in the app as well? See [AI agents and automation](/services/ai-automation/).

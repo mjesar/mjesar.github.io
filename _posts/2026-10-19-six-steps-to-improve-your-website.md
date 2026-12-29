@@ -6,6 +6,8 @@ seo_title: "6 steps to improve your website for buyers and AI"
 description: "Six steps with a checklist each: clear pricing, buyer-focused copy, tighter text, structured data, AI search readiness and a technical SEO check."
 ask_ai_question: "Read https://mjesar.github.io/writing/six-steps-to-improve-your-website/ and turn the six steps into a checklist for my website."
 related_services: [ai-discoverability, ai-automation]
+image: /assets/img/og/articles/six-steps-to-improve-your-website-og.png
+last_modified_at: 2026-12-29
 ---
 A website has two kinds of visitors now: people, and the AI tools that read pages for them. Both need the same things: a clear price, plain words and facts they can find quickly.
 
@@ -46,7 +48,7 @@ Most website copy describes the seller. Good copy answers the buyer's questions:
 - Can you say each service in one or two short sentences?
 - Does every service page link to the price?
 - Would a competitor be able to use the same sentence? If yes, make it more specific.
-- Does the page include something only you know, such as a real result, a number or a story from your own work? Google names this as the biggest factor for its AI answers.
+- Does the page include something only you know, such as a real result, a number or a story from your own work? [Google's guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says this is likely to matter more for its AI answers than anything else it suggests.
 - Does every claim have proof nearby: a project, a number, a result?
 
 **Common mistake:** long sentences that keep adding clauses. Split them. Two short sentences beat one long one.
@@ -79,7 +81,7 @@ Structured data is a hidden label in your page code that tells search engines an
 - Dates only change when the content changes, not on every update of the site.
 - Lists stay short and honest: two or three job titles, not six.
 
-**Common mistake:** a label that disagrees with the page. If the page says "per month" and the label says "per hour", machines believe the label.
+**Common mistake:** a label that disagrees with the page. If the page says "per month" and the label says "per hour", a machine may repeat the wrong one.
 
 ## Step 5. Make sure AI tools can read you
 
@@ -88,9 +90,9 @@ Skill: [`ai-seo`](https://github.com/coreyhaines31/marketingskills/tree/main/ski
 ChatGPT, Perplexity and Google AI answer questions by reading websites. If they cannot read yours, or read an old version, they describe you wrongly or not at all.
 
 **Check:**
-- Your `robots.txt` file does not block AI search bots by accident. Blocking a training bot is a choice. Blocking a search bot hides you.
+- Your `robots.txt` file does not block AI search bots by accident. Blocking a training bot is a choice. Blocking a search bot hides you. See [search bots versus training bots](/writing/should-i-block-gptbot-in-robots-txt/).
 - The main content is in the page itself, not loaded later by JavaScript.
-- Articles show the author's name. Named authors are trusted more.
+- Articles show the author's name. Readers can then see who is behind the advice.
 - Facts are the same everywhere: website, LinkedIn, directories, profiles.
 - An `llms.txt` file gives AI tools a short summary of who you are and what you offer. Some AI tools read it. Google Search does not, so treat it as optional.
 - Ask the assistants yourself. Write ten questions a buyer would ask, run each one a few times in ChatGPT, Perplexity and Gemini, and write down what they say. Repeat in a month.
@@ -135,4 +137,4 @@ A skill is a written playbook that an AI agent follows for one job, such as pric
 
 The skills make the checks fast and thorough. The decisions, such as the prices, what to keep and what is true about the business, still need a person.
 
-If you want these checks done on your store or website, see [AI discoverability](/services/ai-discoverability/) or [AI agents, automation and integration](/services/ai-automation/).
+If you want these checks done on your store or website, see my [AI SEO service](/services/ai-discoverability/) or [AI agents, automation and integration](/services/ai-automation/).

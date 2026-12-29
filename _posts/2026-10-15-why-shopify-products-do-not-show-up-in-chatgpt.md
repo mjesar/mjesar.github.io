@@ -2,14 +2,15 @@
 title: "Why your Shopify store is not showing up in ChatGPT"
 card_title: "Why your Shopify store is not showing up in ChatGPT"
 card_subtitle: "What my audit agent found, and how to check yours"
-description: "Shopify store not showing up in ChatGPT? Often AI cannot read enough about your products. What my audit agent found on three, and how to check yours."
+description: "Shopify store not showing up in ChatGPT? Often AI cannot read enough about your products. What my audit found on three products, and how to check yours."
 ask_ai_question: "Read https://mjesar.github.io/writing/why-shopify-products-do-not-show-up-in-chatgpt/ and explain why my Shopify products may not show up in ChatGPT, and how I can check my store."
 related_projects: [product_geo_agent]
 related_services: [ai-discoverability, shopify-development]
-last_modified_at: 2026-11-29
+image: /assets/img/og/articles/why-shopify-products-do-not-show-up-in-chatgpt-og.png
+last_modified_at: 2026-12-29
 faq:
   - q: "Do I need to install a ChatGPT app on Shopify?"
-    a: "No. Shopify's agentic storefronts are on by default for eligible stores, and there is no separate ChatGPT sales channel to install. You manage them in your Shopify admin under Sales channels > Agentic. To be eligible, the store must sell to customers in the United States (it can be based anywhere), its products must qualify for Shopify Catalog, and its terms of service, privacy policy and refund policy must be filled in."
+    a: "No. Shopify's agentic storefronts are on by default for eligible stores, and there is no separate ChatGPT sales channel to install. You manage them in your Shopify admin under Sales channels > Agentic. For ChatGPT, the store must sell to customers in the United States (it can be based anywhere), its products must qualify for Shopify Catalog, and its terms of service, privacy policy and refund policy must be filled in."
   - q: "Does Shopify add product structured data automatically?"
     a: "On the development store I tested, the theme added a Product block to every product page, even when the product description was empty. So a block being there is not enough. Check that it has a real description and offer details."
   - q: "Can I make ChatGPT recommend my product?"
@@ -23,15 +24,15 @@ I built an AI agent, [product_geo_agent](/projects/product_geo_agent/), that che
 
 ## First, check Shopify's own route into ChatGPT
 
-*Added 25 November 2026.* Shopify now sends product data to ChatGPT and other AI channels directly, through Shopify Catalog. The feature is called agentic storefronts, and it is on by default for eligible stores, with nothing to install. A store is eligible when it sells to customers in the United States (the store itself can be based anywhere), its products qualify for Shopify Catalog, and its terms of service, privacy policy and refund policy are filled in. A buyer who picks a product in ChatGPT is sent to the store's own checkout.
+*Added 25 November 2026.* Shopify now sends product data to ChatGPT and other AI channels directly, through Shopify Catalog. The feature is called agentic storefronts, and [Shopify's help page](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts) says it is on by default for eligible stores, with nothing to install. For ChatGPT, a store is eligible when it [sells](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt) to customers in the United States (the store itself can be based anywhere), its products qualify for Shopify Catalog, and its terms of service, privacy policy and refund policy are filled in. A buyer who picks a product in ChatGPT is sent to the store's own checkout.
 
-You can see it in your Shopify admin under **Sales channels > Agentic**, with sales, orders and sessions for each AI channel. If your store does not sell to US customers, this route does not apply, and the product page is what AI assistants read.
+You can see it in your Shopify admin under **Sales channels > Agentic**, with sales, orders and sessions for each AI channel. If your store does not sell to US customers, this route into ChatGPT does not apply, and the product page is what AI assistants read.
 
 Either way, the catalog carries the same product details as your store. A thin description is thin there too, so the checks below still matter.
 
 ## What an AI assistant needs from a product page
 
-Before anything else, the page has to be reachable. If a store's robots.txt blocks OAI-SearchBot, the crawler OpenAI uses for ChatGPT search, that crawler will not read those pages. [My post on GPTBot and robots.txt](/writing/should-i-block-gptbot-in-robots-txt/) covers which bots do what.
+Before anything else, the page has to be reachable. If a store's robots.txt blocks OAI-SearchBot, [the crawler OpenAI uses for ChatGPT search](https://developers.openai.com/api/docs/bots), that crawler will not read those pages. [My post on GPTBot and robots.txt](/writing/should-i-block-gptbot-in-robots-txt/) covers which bots do what.
 
 After that, my AI agent looks at seven things. The weights are my own choice, not a published standard:
 
@@ -51,7 +52,7 @@ The AI model judges the writing. Plain Ruby code does the math, so the score is 
 
 These are single runs on a Shopify development store with Shopify's sample snowboard products, recorded on 2 October 2026.
 
-| Product | Score | Where it lost points |
+| Product | Score | Where it lost the most points |
 |---|---|---|
 | The Complete Snowboard | **70 / 100** | Complete `Product` schema. No FAQ (15) and not recommended by the AI model (15). |
 | The Videographer Snowboard | **33 / 100** | `Product` schema present, but the text left out buyer details like sizing and binding compatibility (20). No FAQ (15), not recommended (15). |
@@ -82,4 +83,6 @@ Fixing these does not guarantee that ChatGPT, Perplexity or Google AI will recom
 4. **Run the product URL through Google's Rich Results Test** and check that the `Product` data has a description and an offer.
 5. **Ask ChatGPT or Perplexity** the question your buyer would ask, and note whether your store appears and how it is described.
 
-If you want this done for you, see [AI discoverability](/services/ai-discoverability/) and a [sample report](/services/ai-discoverability/sample-report/).
+Shopify and OpenAI documentation checked on 29 December 2026.
+
+If you want this done for you, see my [AI SEO service (GEO and AEO)](/services/ai-discoverability/) and a [sample report](/services/ai-discoverability/sample-report/).

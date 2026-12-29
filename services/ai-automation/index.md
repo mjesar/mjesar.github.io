@@ -66,7 +66,7 @@ Business owners and managers whose team loses hours each week to repetitive work
 
 ## What I build
 
-- **AI agents that use your tools**: each tool does one job, checks its inputs and only has the permissions it needs, and important actions wait for approval.
+- **AI agents that use your tools**: each tool does one job, checks its inputs and only has the permissions it needs, and important actions wait for approval. My article explains [how to treat what an AI model writes and chooses](/writing/rails-security-update-what-it-fixes-and-what-it-cannot/#ai-apps-need-one-more-rule).
 - **Workflow automation** in n8n or in code, connected to your systems through APIs and webhooks.
 - **AI assistants grounded in your data**: answers from your orders, products, documents and database records, with sources shown. This is called RAG (retrieval-augmented generation).
 - **Search by meaning instead of exact words**, often in the database you already have.

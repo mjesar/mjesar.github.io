@@ -86,4 +86,4 @@ Each reply appears without a page reload, sent to the browser as a Turbo Stream.
 
 ## Status
 
-Works end to end: chat, live catalog search and streamed replies. It is a learning and portfolio project. It only searches (no cart or checkout) and returns at most three products per search. AI replies are escaped before they reach the browser, a Content Security Policy blocks inline scripts, each chat is tied to the browser that started it, and new chats and messages are rate limited per IP.
+Works end to end: chat, live catalog search and streamed replies. It is a learning and portfolio project. It only searches (no cart or checkout) and returns at most three products per search. AI replies are escaped before they reach the browser, a Content Security Policy blocks inline scripts, each chat is tied to the browser that started it, and new chats and messages are rate limited per IP. I wrote about [the Rails security fixes this app needed](/writing/rails-security-update-what-it-fixes-and-what-it-cannot/).

@@ -187,7 +187,7 @@ Five things I learned:
 
 ## What to do now
 
-- **If you run a Shopify store on a standard Liquid theme:** you already have WebMCP tools. Hydrogen stores can turn them on. The best thing you can do is make the data behind them good: clear product titles and descriptions, correct variants and stock, and written return and shipping policies. My [AI discoverability](/services/ai-discoverability/) work covers exactly that.
+- **If you run a Shopify store on a standard Liquid theme:** you already have WebMCP tools. Hydrogen stores can turn them on. The best thing you can do is make the data behind them good: clear product titles and descriptions, correct variants and stock, and written return and shipping policies. My [AI SEO](/services/ai-discoverability/) work covers exactly that, and this article explains [why a store may not show up in ChatGPT](/writing/why-shopify-products-do-not-show-up-in-chatgpt/).
 - **If you run another kind of website:** start small. A few read-only tools, like your services, prices and contact options, are a safe first step. Add actions later, with confirmation for anything important.
 - **If you are hiring or planning:** expect AI agents to become a normal kind of visitor. Treat the actions you offer them as part of your product.
 

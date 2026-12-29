@@ -85,7 +85,7 @@ AI SEO is the work that helps AI tools find your store, understand it and mentio
 
 ## What I check
 
-- Whether AI tools are allowed to read your store.
+- Whether AI tools are allowed to read your store, and [which AI bots to block and which to allow](/writing/should-i-block-gptbot-in-robots-txt/).
 - Whether your product pages answer the questions buyers ask.
 - Whether your pages say something only you can say, such as real specs, how the product is used or your own photos, instead of the manufacturer's copied text.
 - Whether your store gives AI tools clean product facts, like price, brand and availability.
@@ -94,7 +94,9 @@ AI SEO is the work that helps AI tools find your store, understand it and mentio
 - Whether your business has a verified ChatGPT business profile, and what it says about you.
 - Whether Google has indexed the pages buyers need, and whether your site is included in Google's AI features in Search Console. [Google's AI Overviews only quote indexed pages](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality){:target="_blank" rel="noopener"}.
 - Whether your store and products can appear in ChatGPT through Shopify Catalog (agentic storefronts), and what **Sales channels > Agentic** shows in your Shopify admin.
-- Whether AI agents can use your store, with Chrome's agent-ready check.
+- Whether AI agents can use your store, with Chrome's agent-ready check. Read [what WebMCP lets an AI agent do on a site](/writing/what-is-webmcp/).
+
+To check the basics yourself first, use [the six steps I follow for a website](/writing/six-steps-to-improve-your-website/).
 
 <details markdown="1">
 <summary>Technical details</summary>

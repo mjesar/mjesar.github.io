@@ -57,7 +57,7 @@ Three real audits on a sandbox store, one run each:
 | The Videographer Snowboard | 33 / 100 | Schema present, but no sizing or binding details. No FAQ, not recommended. |
 | The Out of Stock Snowboard | 10 / 100 | Empty description, incomplete schema, no FAQ. |
 
-These are single runs. Across five eval runs the complete snowboard scored between 65 and 70.
+These are single runs. Across five eval runs the complete snowboard scored between 65 and 70. The article on [what three real product audits found](/writing/why-shopify-products-do-not-show-up-in-chatgpt/) explains each score.
 
 {% include demo-video.html slug="product_geo_agent" width="800" height="764" label="Terminal recording of product_geo_agent auditing three snowboards, calling its tools one at a time and printing scores of 70, 33 and 10 out of 100" %}
 
