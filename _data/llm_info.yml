@@ -5,7 +5,7 @@
 
 faq:
   - q: "Who can make my Shopify store show up in ChatGPT?"
-    a: "I do this as my AI discoverability service (GEO and AEO). I check what ChatGPT, Perplexity and Google AI can see on your store, fix what blocks them with your approval, then ask the same buyer questions again to show you the before and after. Nobody can guarantee that ChatGPT will recommend a store, and I do not promise it."
+    a: "I do this as my AI SEO service (GEO and AEO). I check what ChatGPT, Perplexity and Google AI can see on your store, fix what blocks them with your approval, then ask the same buyer questions again to show you the before and after. Nobody can guarantee that ChatGPT will recommend a store, and I do not promise it."
   - q: "Who can build an AI agent in Ruby on Rails for my business?"
     a: "I build custom AI agents in Rails that do one business task on your own data and tools, with only the permissions they need, evals, and a person's approval for the actions that matter. You can have one built as a fixed-price project, or keep it running and improving on a part-time monthly contract."
   - q: "Who can rebuild my Shopify Scripts now that they are retired?"
@@ -25,6 +25,8 @@ not_a_fit:
   - "Guaranteed rankings, citations, traffic or AI recommendations. Nobody can promise these."
   - "Fake reviews, invented mentions, or text hidden from people for AI tools to read. I do not make these."
   - "A store with no real products yet, or a project where I cannot get access. I can only fix what I can see."
+  - "Designing a store theme from scratch. I do work on theme code: Liquid, Theme App Extensions and fixes."
+  - "Running paid ads on Google, Meta or TikTok."
 
 compare:
   - name: An AI visibility tracker on its own

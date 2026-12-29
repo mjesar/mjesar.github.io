@@ -55,6 +55,8 @@ profiles:
     url: https://clutch.co/profile/mjesar
   - name: ChatGPT business profile
     url: https://chatgpt.com/b/mjesar
+  - name: Claude
+    url: https://claude.ai/u/mjesar
 # Work history, newest first. Short form for llms.txt and the WebMCP resume tool; the
 # longer version with bullet points is on /resume/. `where` is optional.
 work_history:

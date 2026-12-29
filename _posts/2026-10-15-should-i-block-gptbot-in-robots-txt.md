@@ -5,12 +5,14 @@ card_subtitle: "Search bots versus training bots"
 seo_title: "Should I block GPTBot? Search bots vs training bots"
 description: "Blocking GPTBot stops OpenAI training on your pages, not ChatGPT search. Which AI bots train, which search, which follow robots.txt, and which may not."
 ask_ai_question: "Read https://mjesar.github.io/writing/should-i-block-gptbot-in-robots-txt/ and explain whether I should block GPTBot in robots.txt, and which AI bots I should allow."
-related_services: [ai-discoverability]
+related_services: [ai-seo]
+image: /assets/img/og/articles/should-i-block-gptbot-in-robots-txt-og.png
+last_modified_at: 2026-12-29
 faq:
   - q: "Does blocking GPTBot remove my store from ChatGPT search?"
     a: "No. GPTBot is OpenAI's training crawler. ChatGPT search uses a different crawler, OAI-SearchBot, with its own robots.txt rules."
   - q: "Does blocking Google-Extended hurt my Google rankings?"
-    a: "No. Google-Extended is a robots.txt control token, not a separate crawler. It controls whether Gemini can use your pages for training and grounding. It does not affect inclusion or ranking in Google Search."
+    a: "No. Google-Extended is a robots.txt control token, not a separate crawler. It controls whether Google can use your pages to train and ground its generative AI products, such as Gemini. It does not affect inclusion or ranking in Google Search."
   - q: "Can robots.txt stop every AI visit?"
     a: "No. Some user-triggered visits, where a person asks an assistant to open your page, may not follow robots.txt. Perplexity-User generally ignores it, and OpenAI says robots.txt may not apply to ChatGPT-User."
   - q: "How long does a robots.txt change take?"
@@ -39,7 +41,9 @@ AI companies run different bots for different jobs:
 | PerplexityBot | Perplexity | Search results (not training) | Yes |
 | Perplexity-User | Perplexity | User-triggered | Generally ignores it |
 
-Google works differently. **Google-Extended** is not a crawler. It is a token you can use in robots.txt to control whether Gemini can use your pages for training and grounding. It does not change whether your pages appear or rank in Google Search.
+Sources: [OpenAI](https://developers.openai.com/api/docs/bots), [Anthropic](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) and [Perplexity](https://docs.perplexity.ai/guides/bots). Vendor documentation checked on 29 December 2026.
+
+Google works differently. **Google-Extended** is not a crawler. It is a token you can use in robots.txt to control whether Google can use your pages to train and ground its generative AI products, such as Gemini. [Google says](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers) it does not change whether your pages appear or rank in Google Search.
 
 ## What robots.txt can and cannot control
 
@@ -70,4 +74,4 @@ Think twice before adding Google-Extended to that list. It also covers grounding
 
 This site's robots.txt allows every crawler and points to the sitemap. I want AI assistants to find and describe my work correctly, so I do not block any of them. A store might decide differently about training, and that is a fair choice. Just do not block the search bots by accident.
 
-To see what AI tools can and cannot read on your own store, see [AI discoverability](/services/ai-discoverability/) or [why Shopify products do not show up in ChatGPT](/writing/why-shopify-products-do-not-show-up-in-chatgpt/).
+To see what AI tools can and cannot read on your own store, see my [AI SEO service](/services/ai-seo/) or [why Shopify products do not show up in ChatGPT](/writing/why-shopify-products-do-not-show-up-in-chatgpt/).

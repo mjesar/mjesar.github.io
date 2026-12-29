@@ -5,9 +5,9 @@ permalink: /.well-known/services.json
 ---
 {%- assign hourly = site.data.pricing | where: "id", "hourly" | first -%}
 {%- assign updated = site.facts_updated | date: "%Y-%m-%d" -%}
-{%- assign contact = "/services/ai-discoverability/#contact" | absolute_url -%}
+{%- assign contact = "/services/ai-seo/#contact" | absolute_url -%}
 {
-  "canonicalSource": {{ "/services/ai-discoverability/" | absolute_url | jsonify }},
+  "canonicalSource": {{ "/services/ai-seo/" | absolute_url | jsonify }},
   "provider": { "name": "Mohammad Ali Jesar", "url": {{ "/" | absolute_url | jsonify }}, "email": "mohammadalijaisar@gmail.com" },
   "version": {{ updated | jsonify }},
   "lastUpdated": {{ updated | jsonify }},
@@ -28,7 +28,7 @@ permalink: /.well-known/services.json
       "summary": {{ p.summary | jsonify }},
       "deliverables": {{ p.deliverables | jsonify }},
       "note": {{ p.note | jsonify }},
-      "url": {{ "/services/ai-discoverability/#plan-" | append: p.id | absolute_url | jsonify }},
+      "url": {{ "/services/ai-seo/#plan-" | append: p.id | absolute_url | jsonify }},
       "contactUrl": {{ contact | jsonify }}
     }{% unless forloop.last %},{% endunless %}
 {%- endfor %}

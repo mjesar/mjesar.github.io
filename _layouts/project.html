@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+<main>
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
@@ -14,7 +15,7 @@ layout: default
     </ul>
   </div>
 </div>
-<main class="wrap prose">
+<div class="wrap prose">
 {{ content }}
 {%- if page.services %}
 <h2>Related services</h2>
@@ -28,12 +29,13 @@ layout: default
   <div class="grid">
   {%- for p in site.data.projects -%}
     {%- unless p.slug == page.slug %}
-    <article class="card card-link">
+    <div class="card card-link">
       <h3><a href="/projects/{{ p.slug }}/">{{ p.name }}</a></h3>
       <p class="muted">{{ p.summary }}</p>
-    </article>
+    </div>
     {%- endunless -%}
   {%- endfor %}
   </div>
 </section>
+</div>
 </main>

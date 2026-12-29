@@ -4,7 +4,7 @@ slug: ai_shop_assistant
 title: ai_shop_assistant
 seo_title: "AI Shopping Assistant in Rails over MCP: ai_shop_assistant"
 kind: Tool calling and MCP client in Ruby on Rails
-description: A shopping chat built with Rails 8 where the AI decides when to search Shopify's live Global Catalog over MCP and answers with real products, prices and links.
+description: A shopping chat built with Rails 8.1 where the AI decides when to search Shopify's live Global Catalog over MCP and answers with real products, prices and links.
 image: /assets/img/og/ai_shop_assistant.png
 stack: Ruby 4.0 · Rails 8.1 · RubyLLM · Gemini · Hotwire · Solid Queue · Solid Cable · MongoDB · RSpec
 repo: https://github.com/mjesar/ai_shop_assistant
@@ -13,7 +13,7 @@ jsonld:
   "@context": https://schema.org
   "@type": SoftwareSourceCode
   name: ai_shop_assistant
-  description: An AI shopping assistant built with Ruby on Rails 8, RubyLLM and Gemini that uses tool calling to search Shopify's live Catalog API over MCP.
+  description: An AI shopping assistant built with Ruby on Rails 8.1, RubyLLM and Gemini that uses tool calling to search Shopify's live Catalog API over MCP.
   codeRepository: https://github.com/mjesar/ai_shop_assistant
   programmingLanguage: Ruby
   runtimePlatform: Ruby on Rails
@@ -25,6 +25,7 @@ jsonld:
     "@id": https://mjesar.github.io/#person
     name: Mohammad Ali Jesar
     url: https://mjesar.github.io/
+last_modified_at: 2026-12-29
 ---
 
 ## The problem
@@ -86,4 +87,4 @@ Each reply appears without a page reload, sent to the browser as a Turbo Stream.
 
 ## Status
 
-Works end to end: chat, live catalog search and streamed replies. It is a learning and portfolio project. It only searches (no cart or checkout) and returns at most three products per search. AI replies are escaped before they reach the browser, a Content Security Policy blocks inline scripts, each chat is tied to the browser that started it, and new chats and messages are rate limited per IP.
+Works end to end: chat, live catalog search and streamed replies. It is a learning and portfolio project. It only searches (no cart or checkout) and returns at most three products per search. AI replies are escaped before they reach the browser, a Content Security Policy blocks inline scripts, each chat is tied to the browser that started it, and new chats and messages are rate limited per IP. I wrote about [the Rails security fixes this app needed](/writing/rails-security-update-what-it-fixes-and-what-it-cannot/).

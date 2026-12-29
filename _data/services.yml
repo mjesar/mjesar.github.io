@@ -15,9 +15,9 @@
 - slug: rails-development
   name: Full-stack Ruby on Rails development
   for: startups, founders, CEOs, product teams and agencies.
-  summary: Helping startups launch a full first version in the time an MVP used to take, plus new applications, full projects and work on existing codebases, with Hotwire or React frontends and tests.
+  summary: Helping startups launch a full first version, built in small, tested steps, plus new applications, full projects and work on existing codebases, with Hotwire or React frontends and tests.
   card_headline: Build new products. Improve existing applications.
-  card_intro: I help startups launch a full first version on Rails in the time an MVP used to take. For apps already in production, I add features, connect APIs, fix slow pages and handle upgrades.
+  card_intro: I help startups launch a full first version on Rails, built in small, tested steps. For apps already in production, I add features, connect APIs, fix slow pages and handle upgrades.
   card_tools: Ruby on Rails · PostgreSQL · Hotwire · React · APIs · Background jobs · Automated tests
   card_proof: "7+ years of production Rails for clients in the US and Germany. [See my projects](/projects/)."
   card_cta: Explore Rails development
@@ -30,16 +30,16 @@
   card_tools: Shopify apps · Shopify Functions · Checkout UI Extensions · Liquid · BigCommerce · Amazon SP-API · Product, inventory and order sync
   card_proof: "Contributed to [five published Shopify apps](/projects/#shopify-apps) as part of a team, three still on the App Store."
   card_cta: Explore e-commerce development
-- slug: ai-discoverability
-  name: AI discoverability for brands and online stores (GEO and AEO)
+- slug: ai-seo
+  name: AI SEO for online stores and brands
   for: Shopify stores, BigCommerce stores, other online stores and brands.
   service_type: AI SEO, generative engine optimization (GEO) and answer engine optimization (AEO)
   plans: ai_plans
   summary: Helping online stores and brands get found and described correctly by ChatGPT, Perplexity and Google AI. Audits of AI crawler access, product content, FAQs, schema.org structured data and brand facts, tests of how AI assistants answer defined buyer questions, fixes in order of impact, and re-checks of the same questions.
-  card_title: AI discoverability for brands and online stores
+  card_title: AI SEO for brands and online stores
   card_headline: Help AI assistants understand your products.
   card_intro: I check the product and brand information AI assistants rely on when they answer shopping questions, then fix the gaps in order of impact. No one can guarantee a recommendation, but missing information can be fixed.
   card_tools_label: What I assess
   card_tools: Product content · Buyer questions · FAQ coverage · Schema.org structured data · Brand mentions · AI search testing
-  card_proof: "I built [product_geo_agent](/projects/product_geo_agent/), an AI agent that runs these checks and was tested on a Shopify development store, and I apply the same practices to [this website](/services/ai-discoverability/#the-same-practices-on-this-website)."
-  card_cta: Explore AI discoverability
+  card_proof: "I built [product_geo_agent](/projects/product_geo_agent/), an AI agent that runs these checks and was tested on a Shopify development store, and I apply the same practices to [this website](/services/ai-seo/#the-same-practices-on-this-website)."
+  card_cta: Explore AI SEO

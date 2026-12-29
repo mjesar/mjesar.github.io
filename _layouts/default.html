@@ -5,6 +5,10 @@
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
+{%- comment -%} The cookie banner comes first so keyboard users reach it before the rest of the page. {%- endcomment %}
+{%- if site.ga4_id and jekyll.environment == "production" and page.no_analytics != true %}
+{% include analytics.html %}
+{%- endif %}
 {% include header.html %}
 <div id="content">
 {{ content }}
@@ -14,8 +18,5 @@
 <script src="/assets/js/llama.js?v={{ site.time | date: '%s' }}" defer></script>
 {%- comment -%} Experimental read-only WebMCP tools; does nothing in browsers without WebMCP. The slugs feed the get_service_details input schema. {%- endcomment %}
 <script src="/assets/js/webmcp.js?v={{ site.time | date: '%s' }}" defer data-service-slugs="{{ site.data.services | map: 'slug' | join: ',' }}"></script>
-{%- if site.ga4_id and jekyll.environment == "production" and page.no_analytics != true %}
-{% include analytics.html %}
-{%- endif %}
 </body>
 </html>

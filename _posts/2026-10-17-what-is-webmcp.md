@@ -8,7 +8,7 @@ ask_ai_question: "Read https://mjesar.github.io/writing/what-is-webmcp/ and expl
 image: /assets/img/og/what-is-webmcp.png
 image_alt: "Preview card for the article What is WebMCP? Websites are starting to give AI agents a menu of actions, with a list of example actions: search_products, get_price and add_to_cart. @mjesar, mjesar.github.io"
 related_projects: [shop_mcp_server]
-related_services: [ai-discoverability, ai-automation, shopify-development]
+related_services: [ai-seo, ai-automation, shopify-development]
 faq:
   - q: "What is WebMCP in simple words?"
     a: "It is a way for a website to tell AI agents which actions it offers, such as search products, check the cart or answer a policy question. The agent can then call those actions directly instead of reading the page and guessing which buttons to click."
@@ -187,7 +187,7 @@ Five things I learned:
 
 ## What to do now
 
-- **If you run a Shopify store on a standard Liquid theme:** you already have WebMCP tools. Hydrogen stores can turn them on. The best thing you can do is make the data behind them good: clear product titles and descriptions, correct variants and stock, and written return and shipping policies. My [AI discoverability](/services/ai-discoverability/) work covers exactly that.
+- **If you run a Shopify store on a standard Liquid theme:** you already have WebMCP tools. Hydrogen stores can turn them on. The best thing you can do is make the data behind them good: clear product titles and descriptions, correct variants and stock, and written return and shipping policies. My [AI SEO](/services/ai-seo/) work covers exactly that, and this article explains [why a store may not show up in ChatGPT](/writing/why-shopify-products-do-not-show-up-in-chatgpt/).
 - **If you run another kind of website:** start small. A few read-only tools, like your services, prices and contact options, are a safe first step. Add actions later, with confirmation for anything important.
 - **If you are hiring or planning:** expect AI agents to become a normal kind of visitor. Treat the actions you offer them as part of your product.
 

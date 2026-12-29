@@ -80,8 +80,8 @@
     },
     {
       name: "get_ai_discoverability_plans",
-      title: "Get AI discoverability plans",
-      description: "Returns every AI discoverability (GEO and AEO) plan with its price in USD, delivery time, what is included, any badge and the page URL.",
+      title: "Get AI SEO plans",
+      description: "Returns every AI SEO (GEO and AEO) plan with its price in USD, delivery time, what is included, any badge and the page URL.",
       inputSchema: noInput,
       execute: withData(function (data) { return data.plans; })
     },

@@ -6,20 +6,21 @@ contact_template: project_contact
 secondary_cta:
   label: See pricing
   url: "#pricing"
-title: "Ruby on Rails Developer for Apps & APIs, Built in MVP Time"
-description: "Ruby on Rails developer: a full first version in the time an MVP used to take, plus APIs and production Rails apps for international clients."
+title: "Ruby on Rails Developer for New Apps, APIs and Upgrades"
+description: "Ruby on Rails developer for new apps, APIs, integrations and upgrades. 7+ years of production Rails for clients in the US and Germany."
 image: /assets/img/og/rails-development.png
-promise: I help startups launch a full first version on Rails in the time an MVP used to take, and add features and fixes to the Rails app you already run.
+promise: I help startups launch a full first version on Rails, built in small, tested steps, and add features and fixes to the Rails app you already run.
 contact_ask: whether this is a new product or an app you already run
 faq:
   - q: "How do you plan an MVP?"
-    a: "With AI coding agents, a full first version now takes about the time an MVP used to. We still start with the main problem the product needs to solve and agree on the scope before development begins, but that scope can cover the whole first version, not only the smallest set of features."
+    a: "We start with the main problem the product needs to solve and agree on the scope before development begins. The scope can be the smallest version that proves the idea, or a full first version. I use AI coding agents to work faster, and I review and test every change."
   - q: "Should we use Hotwire or React for our Rails application?"
     a: "I generally use Hotwire when server-rendered interactions fit the application. React is a better choice for some highly interactive interfaces, or when your product and team already use it. The choice depends on the application, not a fixed preference."
   - q: "Do you write automated tests?"
     a: "Yes. I use RSpec to test application behavior and add or update tests as part of feature development and bug fixes. External services can be stubbed in tests, with integration checks where appropriate."
   - q: "Can you join our existing engineering team?"
     a: "Yes. I work inside your existing process, contributing features and fixes through branches, pull requests, automated tests and code review. I have delivered production software remotely for clients in the US and Germany."
+last_modified_at: 2026-12-29
 ---
 ## Who it is for
 
@@ -43,7 +44,7 @@ Startups and founders with an idea to launch, CEOs and product teams with a Rail
 - **APIs and integrations**: REST and GraphQL APIs, and connections to third-party services.
 - **Background jobs** with Sidekiq and Redis, or Solid Queue, so slow work does not hold up your pages. Failed jobs are retried, and you can see them.
 - **Performance and production debugging**: finding slow queries, adding indexes and caching, and tracing errors back to their cause.
-- **Maintenance and upgrades**: Rails and gem upgrades in small, tested steps.
+- **Maintenance and upgrades**: Rails and gem upgrades in small, tested steps. For a recent example, read [what the Rails 8.1.4.1 security update fixes](/writing/rails-security-update-what-it-fixes-and-what-it-cannot/).
 - **Data, tests and deployment**: PostgreSQL or MongoDB, RSpec tests with security checks on every push, and deploys to Heroku, AWS, Google Cloud or Docker.
 
 Want AI in the app as well? See [AI agents and automation](/services/ai-automation/).

@@ -1,4 +1,4 @@
-# Renders each article's structured-data images (16:9, 4:3 and 1:1) from _og/article-card.html.
+# Renders each article's structured-data images (16:9, 4:3 and 1:1) and its 1200x630 social card (og) from _og/article-card.html.
 # Google recommends several aspect ratios for an Article image; head.html lists these
 # next to the 1200x630 social card when the files exist.
 #
@@ -8,7 +8,7 @@ require "yaml"
 require "date"
 require "uri"
 
-SIZES = { "16x9" => [1200, 675], "4x3" => [1200, 900], "1x1" => [1200, 1200] }.freeze
+SIZES = { "og" => [1200, 630], "16x9" => [1200, 675], "4x3" => [1200, 900], "1x1" => [1200, 1200] }.freeze
 OUT = "assets/img/og/articles"
 TEMPLATE = File.expand_path("article-card.html", __dir__)
 CHROME = ENV.fetch("CHROME", "google-chrome")

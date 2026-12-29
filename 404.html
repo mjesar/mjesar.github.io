@@ -1,0 +1,32 @@
+---
+title: "Page not found"
+description: "This page does not exist on mjesar.github.io. Links to the main pages."
+permalink: /404.html
+sitemap: false
+noindex: true
+---
+<main>
+<div class="hero small">
+  <div class="wrap">
+    <div class="bar" aria-hidden="true"></div>
+    <h1>Page not found</h1>
+    <p class="lede">This page does not exist, or it has moved.</p>
+    <ul class="links">
+      <li><a class="btn primary" href="/">Go to the homepage</a></li>
+    </ul>
+  </div>
+</div>
+<div class="wrap prose">
+<h2>You may be looking for</h2>
+<ul>
+{%- for s in site.data.services %}
+  <li><a href="/services/{{ s.slug }}/">{{ s.name }}</a></li>
+{%- endfor %}
+  <li><a href="/services/#pricing">Prices</a></li>
+  <li><a href="/projects/">Projects</a></li>
+  <li><a href="/writing/">Articles</a></li>
+  <li><a href="/resume/">Resume</a></li>
+</ul>
+<p>If a link brought you here, please tell me at <a href="mailto:mohammadalijaisar@gmail.com">mohammadalijaisar@gmail.com</a> so I can fix it.</p>
+</div>
+</main>

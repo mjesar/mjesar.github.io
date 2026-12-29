@@ -1,8 +1,10 @@
 ---
 title: "Now: Open to Remote Rails and AI Work"
 description: "What Mohammad Ali Jesar is working on right now: open to remote Rails and AI roles and freelance projects, plus current open-source builds."
-updated: 2026-12-06
+updated: 2026-12-29
+last_modified_at: 2026-12-29
 ---
+<main>
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
@@ -12,7 +14,7 @@ updated: 2026-12-06
   </div>
 </div>
 
-<main class="wrap prose" markdown="1">
+<div class="wrap prose" markdown="1">
 
 ## Software, AI and independent work
 
@@ -22,8 +24,8 @@ I am currently open to client projects, freelance work and remote full-time role
 
 ## Building
 
-- **[store_ai_crew](/projects/store_ai_crew/):** my main project. An AI team for a Shopify store that finds where it is losing sales, drafts the fix and waits for the owner's approval. Self-hosted n8n is the backbone and Rails agents do the AI work. Phase 1, the n8n workflow backbone (Shopify webhooks, signature checks, alerts on Slack, failure handling), is nearly done. It already ran on a hardened server in a rehearsal, the move to a free cloud machine is waiting for capacity, and I am recording the demo.
-- **[support_engineer](/projects/support_engineer/):** a Rails AI support agent I am building from scratch and documenting across 14 lessons. Lessons 1 to 5 are complete, including a hand-written agent loop and an MCP server that lets Claude use the agent's order tools. Lesson 6, search over policy documents, is next.
+- **[store_ai_crew](/projects/store_ai_crew/):** my main project. The goal is an AI team for a Shopify store that finds where it is losing sales, drafts the fix and waits for the owner's approval. There is no AI in it yet: the Rails agents come in phases 2 to 4. Phase 1, the n8n workflow backbone (Shopify webhooks, signature checks, alerts on Slack, failure handling), is nearly done. It already ran on a hardened server in a rehearsal, the move to a free cloud machine is waiting for capacity, and I am recording the demo.
+- **[support_engineer](/projects/support_engineer/):** a Rails AI support agent I am building from scratch and documenting across 14 lessons. Lessons 1 to 6 are complete, including an MCP server that lets Claude use the agent's order tools and a search over the store's policies (RAG). Lesson 7, choosing between order data and policies, is in progress.
 
 ## Research and learning
 
@@ -37,4 +39,5 @@ I contribute to Ruby AI projects, including three [merged pull requests](/projec
 
 <p class="muted">This is my <a href="https://nownownow.com/about" target="_blank" rel="noopener">now page</a>: a snapshot of what I am working on and exploring right now.</p>
 
+</div>
 </main>

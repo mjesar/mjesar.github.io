@@ -9,6 +9,7 @@ image: /assets/img/og/rails-security-update.png
 image_alt: "Preview card for the article Rails 8.1.4.1 security update: what it fixes, and what it cannot. A panel shows that the update fixes Rails itself, while the app's own code still needs a login, users seeing only their own data, and escaped AI output. mjesar, mjesar.github.io"
 related_projects: [shop_mcp_server, ai_shop_assistant, product_geo_agent]
 related_services: [rails-development, ai-automation]
+last_modified_at: 2026-12-29
 faq:
   - q: "What is Rails 8.1.4.1?"
     a: "It is a security release of Ruby on Rails, published on 4 November 2026 together with Rails 8.0.5.2. It fixes 21 security issues: 1 critical, 4 high, 13 medium and 3 low. It adds no new features."
@@ -37,7 +38,7 @@ The fix is public, and so is the list of problems it fixes. That helps everyone 
 
 The [official announcement](https://rubyonrails.org/2026/11/4/Rails-8.0.5.2-and-8.1.4.1-have-been-released) lists 21 issues: 1 critical, 4 high, 13 medium and 3 low.
 
-**The critical one** is in Active Storage, the part of Rails that handles file uploads. According to the [Rails advisory](https://github.com/rails/rails/security/advisories/GHSA-f3w6-w445-fwh9), an attacker who does not need to log in can upload a crafted file and write files on the server. If the app stores uploads on its own disk, the attacker may also be able to read files such as the app's secret keys, which can lead to taking over the server. Just attaching the upload is enough to trigger it. It is scored 9.8 out of 10.
+**The critical one** is in Active Storage, the part of Rails that handles file uploads. According to the [Rails advisory](https://github.com/rails/rails/security/advisories/GHSA-f3w6-w445-fwh9), an attacker who does not need to log in can upload a crafted file and write files on the server. If the app stores uploads on its own disk, the attacker may also be able to read files such as the app's secret keys. The advisory says this may lead to remote code execution, which means the attacker can run their own code on the server. Just attaching the upload is enough to trigger it. It is scored 9.8 out of 10.
 
 An app is only affected if all three of these are true:
 
@@ -71,6 +72,8 @@ PHP2Shell is a PHP problem, not a Rails one. It is here because it shows the pat
 4. Run Brakeman, a tool that scans the app's own code for common security mistakes.
 5. Run the tests, and read the release notes for behavior changes. This release changes some HTML output and blocks PDF rendering through ImageMagick, for example.
 
+If nobody on your team has time for this, I also do [Rails upgrades and maintenance](/services/rails-development/).
+
 ## What a Rails update cannot fix
 
 An update fixes Rails, not the app built on it. These problems sit in the app's own code and need their own review:
@@ -91,6 +94,8 @@ The safe habit is to treat everything the model reads, writes and chooses like i
 **What the model writes.** Browsers read HTML as instructions. If an AI reply contains a script and the page shows the reply as it is, the browser runs the script with the visitor's access. This attack is called XSS (cross-site scripting). The fix is escaping: turning characters like `<` into harmless codes, so the browser shows them as text. A Content Security Policy adds a second layer: a rule that tells the browser which scripts it may run, so a script that gets through can still be blocked.
 
 **What the model chooses.** AI agents pick values and pass them to tools, such as a product name that ends up in a web address. Text the agent read earlier can change that choice. A value like `../admin` could send the request somewhere it should not go. Every value the model picks should be checked before the app uses it.
+
+These checks are part of how I build [AI agents for business data](/services/ai-automation/).
 
 ## Questions for your team
 

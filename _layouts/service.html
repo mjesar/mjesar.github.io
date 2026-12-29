@@ -10,6 +10,7 @@ layout: default
 {%- capture mail_href -%}mailto:mohammadalijaisar@gmail.com?subject={{ svc.name | uri_escape }}{%- endcapture -%}
 {%- assign mail_address = "mohammadalijaisar@gmail.com" -%}
 {%- endif -%}
+<main>
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
@@ -26,6 +27,13 @@ layout: default
       {%- endif %}
     </ul>
     {%- endif %}
+    {%- unless svc.plans %}
+    {%- assign hourly = site.data.pricing | where: "id", "hourly" | first -%}
+    {%- assign project = site.data.pricing | where: "id", "project" | first %}
+    <ul class="summary">
+      <li><strong>Price:</strong> fixed-price projects from ${{ project.min }}, agreed before I start, or {{ hourly.price }}.</li>
+    </ul>
+    {%- endunless %}
     {%- if page.about %}
     <p class="about">{{ page.about }}</p>
     {%- endif %}
@@ -40,7 +48,7 @@ layout: default
     {%- endif %}
   </div>
 </div>
-<main class="wrap prose">
+<div class="wrap prose">
 {{ content }}
 {%- unless svc.plans %}
 <h2 id="pricing">Pricing</h2>
@@ -49,7 +57,7 @@ layout: default
   <li><strong>{{ r.name }}:</strong> {{ r.price }}. {{ r.terms }}</li>
 {%- endfor %}
 </ul>
-<p>All prices are in USD. Every project starts with a short call about your work. Full details are in the <a href="/services/#pricing">pricing table</a>.</p>
+<p>All prices are in USD. Every project starts with a short call about your work. See also <a href="/services/#payment">how payment works</a>.</p>
 {%- endunless %}
 {%- if page.faq %}{% include faq.html items=page.faq %}{% endif %}
 {% include ask-ai.html kind="service" %}
@@ -60,11 +68,12 @@ layout: default
   <div class="grid">
   {%- for s in site.data.services -%}
     {%- unless s.slug == page.slug %}
-    <article class="card card-link">
+    <div class="card card-link">
       <h3><a href="/services/{{ s.slug }}/">{{ s.name }}</a></h3>
-    </article>
+    </div>
     {%- endunless -%}
   {%- endfor %}
   </div>
 </section>
+</div>
 </main>

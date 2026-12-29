@@ -22,8 +22,8 @@ bing_site_verification:
 ga4_id: "G-HF9CFGP3C3"
 # Date shown as "last updated" on /llm-info/, llms-full.txt and /.well-known/services.json.
 # Change it whenever a fact, price or plan in _data/ changes.
-facts_updated: 2026-12-05
-# How far one AI discoverability plan reaches. Shown on the plans, llms.txt, llms-full.txt,
+facts_updated: 2026-12-29
+# How far one AI SEO plan reaches. Shown on the plans, llms.txt, llms-full.txt,
 # /llm-info/, webmcp.json and services.json, so a quote can be traced back to the public page.
 ai_plans_scope: "Each plan covers one store or brand in one language. Brands selling in several languages pay per language."
 plugins:
@@ -43,6 +43,11 @@ defaults:
       path: ""
     values:
       layout: default
+  # The resume page is the version search engines should list, not the PDF copy.
+  - scope:
+      path: resume/mohammad-ali-jesar-resume.pdf
+    values:
+      sitemap: false
   - scope:
       path: ""
       type: posts

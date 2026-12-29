@@ -1,6 +1,6 @@
 - slug: store_ai_crew
   name: store_ai_crew
-  summary: An AI team for a Shopify store, in progress, on self-hosted n8n. It finds where the store is losing sales, drafts the fix and waits for the owner's approval.
+  summary: Shopify automation on self-hosted n8n, in progress. It sends low-stock alerts to the owner's phone today. AI agents that draft fixes for the owner to approve are planned.
   stack: n8n · Docker · Shopify webhooks and Admin API · Cloudflare Tunnel · Slack · Rails agents (planned)
 - slug: shop_mcp_server
   name: shop_mcp_server
@@ -16,5 +16,5 @@
   stack: Rails 8.1 · little_ghost · Gemini · Shopify Storefront API · RSpec
 - slug: support_engineer
   name: support_engineer
-  summary: A Rails AI support agent, in progress, that looks up real order data with tools, shares them with Claude over MCP and is designed to ask a human before any risky action.
-  stack: Rails 8.1 · PostgreSQL · RubyLLM · Groq · MCP Ruby SDK · RSpec
+  summary: A Rails AI support agent, in progress, that looks up real order data, searches the store's policies and shares the same tools with Claude over MCP. Actions with human approval are planned.
+  stack: Rails 8.1 · PostgreSQL · pgvector · RubyLLM · Groq · MCP Ruby SDK · RSpec

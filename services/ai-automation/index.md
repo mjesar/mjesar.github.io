@@ -31,6 +31,7 @@ faq:
     a: "Yes. I can join your team or your customer's team remotely, learn how the work is done, build the agent or workflow into their systems and stay through the first weeks of real use, when real cases show what needs fixing. This works as a contract or a monthly part-time engagement."
   - q: "Which AI models and providers do you work with?"
     a: "I work with Claude, OpenAI and Gemini, and with Voyage AI for embeddings. The best choice depends on your task, your data, test results, cost and speed."
+last_modified_at: 2026-12-29
 ---
 ## Who it is for
 
@@ -66,7 +67,7 @@ Business owners and managers whose team loses hours each week to repetitive work
 
 ## What I build
 
-- **AI agents that use your tools**: each tool does one job, checks its inputs and only has the permissions it needs, and important actions wait for approval.
+- **AI agents that use your tools**: each tool does one job, checks its inputs and only has the permissions it needs, and important actions wait for approval. My article explains [how to treat what an AI model writes and chooses](/writing/rails-security-update-what-it-fixes-and-what-it-cannot/#ai-apps-need-one-more-rule).
 - **Workflow automation** in n8n or in code, connected to your systems through APIs and webhooks.
 - **AI assistants grounded in your data**: answers from your orders, products, documents and database records, with sources shown. This is called RAG (retrieval-augmented generation).
 - **Search by meaning instead of exact words**, often in the database you already have.
@@ -82,11 +83,19 @@ Every workflow I build plans for the usual failures. A service that times out is
 ## Evidence
 
 - **[store_ai_crew](/projects/store_ai_crew/)** (in progress): I am building an n8n and Shopify automation project, with n8n self-hosted. Shopify webhooks are signature-checked, repeat deliveries are dropped, failures retry and alert on Slack, and the workflows can be rebuilt from the repo. AI agents that draft fixes for the owner to approve come next.
-- **[support_engineer](/projects/support_engineer/)** (in progress): an AI support agent built around human approval for refunds, returns and cancellations, with planted test cases that have known correct answers. Its order tools already work in Claude through an MCP server.
-- **[shop_mcp_server](/projects/shop_mcp_server/)**: an MCP server that gives Claude a store's products, orders and inventory. Six read-only tools, one write that needs approval, and search by meaning with pgvector. Tested with Claude as a live custom connector.
+- **[support_engineer](/projects/support_engineer/)** (in progress): an AI support agent that looks up orders and searches the store's policies, with planted test cases that have known correct answers. The same tools work in Claude through an MCP server. Human approval for refunds, returns and cancellations is planned.
+- **[shop_mcp_server](/projects/shop_mcp_server/)**: an MCP server that gives Claude a store's products, orders and inventory. Six read-only tools, one write tool that Claude asks about before running it, and search by meaning with pgvector. Tested with Claude as a live custom connector.
 - **[ai_shop_assistant](/projects/ai_shop_assistant/)**: a shopping chat where the model decides when to search Shopify's live catalog over MCP, so it answers with real products and prices.
 - **[product_geo_agent](/projects/product_geo_agent/)**: an AI agent with five tools that it chooses between. The model judges and code computes the score, so the same facts always give the same number. It has evals and a live trace.
 - **[little_ghost](/projects/#open-source)**: three merged pull requests fixing bugs in this open-source Ruby AI agent framework.
+
+A real run of the store_ai_crew workflow in n8n, from the Shopify webhook to the Slack alert in 2.7 seconds:
+
+<figure class="diagram shot"><a href="/assets/img/projects/store_ai_crew-n8n-run.webp" aria-label="Open this image at full size"><img src="/assets/img/projects/store_ai_crew-n8n-run.webp" width="1406" height="533" loading="lazy" alt="Screenshot of the Low stock alert workflow in n8n, run 36, succeeded in 2.692 seconds, with steps from the Shopify inventory webhook through the signature check and product lookup to the low stock alert."></a></figure>
+
+Claude answering from a test store's data through shop_mcp_server:
+
+<figure class="diagram shot"><a href="/assets/img/projects/shop_mcp_server-claude-catalog.webp" aria-label="Open this image at full size"><img src="/assets/img/projects/shop_mcp_server-claude-catalog.webp" width="730" height="370" loading="lazy" alt="Screenshot of a Claude chat. The user asks to list the products in the store catalog. Claude uses the Shop MCP Test integration and answers with a table: Classic Canvas Tote, $28.00, 37 in stock, and Merino Wool Beanie, $22.00, out of stock."></a></figure>
 
 ## Tools I work with
 

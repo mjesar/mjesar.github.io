@@ -26,10 +26,11 @@ faq:
     a: "Yes. I build BigCommerce apps and integrations on the Catalog, Orders and Checkout APIs, with webhooks for event-driven updates, through to publishing on the BigCommerce App Marketplace. Three Shopify apps I have worked on are also available on BigCommerce, so I have built commerce features across both platforms."
   - q: "Can you customize BigCommerce Multi-Storefront?"
     a: "Yes. BigCommerce Multi-Storefront lets one store run several storefronts, for example for different brands, regions or currencies, each with its own catalog, pricing and settings. I build features and integrations that work per storefront through the BigCommerce APIs, and customize each storefront's theme and behavior."
+last_modified_at: 2026-12-29
 ---
 ## Who it is for
 
-Store owners (merchants) on Shopify or BigCommerce, Shopify app companies, and agencies that build for Shopify stores. You get a developer who has shipped apps to the Shopify App Store.
+Store owners (merchants) on Shopify or BigCommerce, Shopify app companies, and agencies that build for Shopify stores. You get a developer who has worked, as part of a team, on apps published on the Shopify App Store.
 
 ## Problems I solve
 
@@ -63,9 +64,9 @@ Store owners (merchants) on Shopify or BigCommerce, Shopify app companies, and a
 - **Shopify Plus B2B** features for wholesale buyers.
 - **Rebuilding retired Shopify Scripts** as Shopify Functions, tested against how your store behaved before.
 - **Shopify API version updates** for public and custom apps, including REST to GraphQL migrations.
-- **Shopify Catalog and agentic storefronts**: checking whether your store and products qualify to appear in ChatGPT and other AI channels, and fixing the product data that holds them back. See [AI discoverability](/services/ai-discoverability/).
+- **Shopify Catalog and agentic storefronts**: checking whether your store and products qualify to appear in ChatGPT and other AI channels, and fixing the product data that holds them back. See [AI SEO](/services/ai-seo/), or read [why a Shopify store does not show up in ChatGPT](/writing/why-shopify-products-do-not-show-up-in-chatgpt/).
 - **AI shopping features** on top of a store's catalog, see [AI agents and automation](/services/ai-automation/).
-- **WebMCP for stores**: checking which tools your store offers to AI agents, and adding tools for features that Shopify's built-in ones do not cover, including on Hydrogen storefronts.
+- **WebMCP for stores**: checking which tools your store offers to AI agents, and adding tools for features that Shopify's built-in ones do not cover, including on Hydrogen storefronts. Read [what WebMCP means for your store](/writing/what-is-webmcp/).
 
 ## Evidence
 
@@ -74,6 +75,14 @@ Store owners (merchants) on Shopify or BigCommerce, Shopify app companies, and a
 - **4+ years building Shopify and BigCommerce apps** in Rails and React for US clients (MGLogics, 2021 to 2026).
 - **[ai_shop_assistant](/projects/ai_shop_assistant/)**: a shopping chat that answers from Shopify's live Catalog API over MCP, with real products, prices and links.
 - **[store_ai_crew](/projects/store_ai_crew/)** (in progress): Shopify inventory webhooks into self-hosted n8n, with signature checks, no duplicate alerts, an Admin API product lookup and a low-stock alert on Slack.
+
+ai_shop_assistant finding a real product, and saying so when a request is outside its job:
+
+<figure class="diagram shot"><a href="/assets/img/projects/ai_shop_assistant-chat.webp" aria-label="Open this image at full size"><img src="/assets/img/projects/ai_shop_assistant-chat.webp" width="1210" height="360" loading="lazy" alt="Screenshot of the ai_shop_assistant chat. Asked for a snowboard under $500, it answers with a linked product, Salomon Pulse Snowboard Mens 2026, $279.95. Asked to check an order, it says it can only search for products in the catalog."></a></figure>
+
+Low-stock alerts from store_ai_crew in Slack, sent from my Shopify development store:
+
+<figure class="diagram shot"><a href="/assets/img/projects/store_ai_crew-slack-alerts.webp" aria-label="Open this image at full size"><img src="/assets/img/projects/store_ai_crew-slack-alerts.webp" width="1105" height="400" loading="lazy" alt="Screenshot of five Store AI Crew messages in Slack, each reading Low stock: The Collection Snowboard: Hydrogen, with 2 to 4 left, and an Open in Shopify link."></a></figure>
 
 ## How a project runs
 

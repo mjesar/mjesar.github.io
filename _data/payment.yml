@@ -1,0 +1,14 @@
+# Payment, refund and access terms. Shown on /services/ (_includes/payment.html) and in the
+# facts files (_includes/facts.md), so every page states the same terms.
+- name: Fixed-price work
+  text: 50% to start, 50% when the work is delivered and you have checked it.
+- name: Hourly work
+  text: billed every week, with a list of the hours.
+- name: Monthly contract (part-time or full-time)
+  text: I send an invoice at the end of each month, and it is due within 7 days.
+- name: Monthly Monitor
+  text: paid at the start of each month. Cancel any time before the next month.
+- name: Refunds
+  text: if I have not started, you get your full deposit back. If I have started, you pay only for the work done and I return the rest. If something does not work as agreed, I fix it free for 14 days after delivery.
+- name: Your access
+  text: I ask only for the access the work needs. When the work ends, I tell you what to remove, and I delete any keys or passwords I still have.

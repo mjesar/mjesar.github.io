@@ -2,7 +2,9 @@
 title: Uses
 seo_title: "Uses: My Rails, AI and Shopify Stack"
 description: The tools, stack and setup Mohammad Ali Jesar uses to build Ruby on Rails, Shopify and AI applications.
+last_modified_at: 2026-12-29
 ---
+<main>
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
@@ -11,7 +13,7 @@ description: The tools, stack and setup Mohammad Ali Jesar uses to build Ruby on
   </div>
 </div>
 
-<main class="wrap prose" markdown="1">
+<div class="wrap prose" markdown="1">
 
 ## Stack
 
@@ -29,6 +31,12 @@ description: The tools, stack and setup Mohammad Ali Jesar uses to build Ruby on
 - **Gemini** on its free tier for experiments, **Claude** as a live MCP client, **Voyage AI** for embeddings.
 - **AI coding assistants:** Claude Code, Cursor and GitHub Copilot, plus Claude and ChatGPT for research, code review and writing. I review, test and own every change they help with.
 
+## Automation
+
+- **n8n**, self-hosted with **Docker Compose**, for workflows with webhooks, retries and Slack alerts.
+- **Cloudflare Tunnel** for a stable public HTTPS address without opening ports, and **Tailscale** to reach a server privately.
+- **Ollama** to run a small embedding model on my own machine, with no API key or rate limit.
+
 ## Shopify and e-commerce
 
 - **Shopify CLI**, the Admin and Storefront GraphQL APIs, Shopify Functions and Checkout UI Extensions.
@@ -42,4 +50,5 @@ description: The tools, stack and setup Mohammad Ali Jesar uses to build Ruby on
 - **ngrok** to expose a local MCP server to Claude.
 - **Heroku, AWS, Google Cloud and Docker** for deployment.
 
+</div>
 </main>
