@@ -1,0 +1,8 @@
+{%- comment -%} Payment, refund and access terms from _data/payment.yml. {%- endcomment -%}
+<h2 id="payment">How payment works</h2>
+<ul>
+{%- for t in site.data.payment %}
+  <li><strong>{{ t.name }}:</strong> {{ t.text }}</li>
+{%- endfor %}
+</ul>
+<p>Orders placed on Fiverr follow Fiverr's own rules.</p>

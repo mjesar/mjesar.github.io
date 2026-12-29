@@ -56,6 +56,8 @@ I focus on results, not hours: a working product, less manual work, and processe
 
 {% include pricing.html %}
 
+{% include payment.html %}
+
 {% include faq.html items=site.data.faq %}
 
 {% include ask-ai.html kind="service" %}

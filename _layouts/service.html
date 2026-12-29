@@ -26,6 +26,13 @@ layout: default
       {%- endif %}
     </ul>
     {%- endif %}
+    {%- unless svc.plans %}
+    {%- assign hourly = site.data.pricing | where: "id", "hourly" | first -%}
+    {%- assign project = site.data.pricing | where: "id", "project" | first %}
+    <ul class="summary">
+      <li><strong>Price:</strong> fixed-price projects from ${{ project.min }}, agreed before I start, or {{ hourly.price }}.</li>
+    </ul>
+    {%- endunless %}
     {%- if page.about %}
     <p class="about">{{ page.about }}</p>
     {%- endif %}
@@ -49,7 +56,7 @@ layout: default
   <li><strong>{{ r.name }}:</strong> {{ r.price }}. {{ r.terms }}</li>
 {%- endfor %}
 </ul>
-<p>All prices are in USD. Every project starts with a short call about your work. Full details are in the <a href="/services/#pricing">pricing table</a>.</p>
+<p>All prices are in USD. Every project starts with a short call about your work. See also <a href="/services/#payment">how payment works</a>.</p>
 {%- endunless %}
 {%- if page.faq %}{% include faq.html items=page.faq %}{% endif %}
 {% include ask-ai.html kind="service" %}

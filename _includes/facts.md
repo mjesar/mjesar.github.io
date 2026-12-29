@@ -24,6 +24,13 @@
 {% for r in site.data.pricing -%}
 - **{{ r.name }}:** {{ r.price }}.{% if r.terms %} {{ r.terms }}{% endif %}
 {% endfor %}
+## How payment works
+
+{% for t in site.data.payment -%}
+- **{{ t.name }}:** {{ t.text }}
+{% endfor -%}
+- Orders placed on Fiverr follow Fiverr's own rules.
+
 ## AI discoverability plans (USD)
 
 {{ site.ai_plans_scope }} Details: [{{ "/services/ai-discoverability/#plans" | absolute_url }}]({{ "/services/ai-discoverability/#plans" | absolute_url }})

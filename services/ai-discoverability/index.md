@@ -37,7 +37,7 @@ faq:
   - q: "How long until I see a change?"
     a: "Fixes can go live within days. AI tools discover and update information on their own schedule, so I cannot give a date. The Complete plan includes a re-check of the same buyer questions."
   - q: "Do I have to buy a tool?"
-    a: "No. The one-time plans need nothing from you."
+    a: "No. No plan needs you to buy a tool. I use my own, and an AI visibility tracker is optional."
   - q: "Can you set up my business profile in ChatGPT?"
     a: "Yes, it is part of the Fix and Complete plans. I verify your domain, fill in your business details and photos so they pass review, and set up or improve your ChatGPT business agent: its description, its instructions and what it knows about your business. In Complete, I also test the agent's answers and fix anything wrong or missing. The identity check is done by you with your own ID, and I guide you through it. ChatGPT decides when to show a profile, so this makes your business clear to ChatGPT but cannot guarantee it is recommended."
   - q: "Can AI agents search my store directly?"
@@ -55,7 +55,7 @@ faq:
 
 {% include ai-plans.html %}
 
-Delivery time starts once I have access to your store.
+Delivery time starts once I have access to your store. See [how payment works](/services/#payment).
 
 **Bigger catalogs.** The Fix plan covers up to 50 products. For a larger catalog, I start with your best sellers or one category, and quote the rest after the audit, once I know how many products need the same fix.
 
