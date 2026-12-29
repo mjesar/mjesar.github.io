@@ -89,6 +89,14 @@ Every workflow I build plans for the usual failures. A service that times out is
 - **[product_geo_agent](/projects/product_geo_agent/)**: an AI agent with five tools that it chooses between. The model judges and code computes the score, so the same facts always give the same number. It has evals and a live trace.
 - **[little_ghost](/projects/#open-source)**: three merged pull requests fixing bugs in this open-source Ruby AI agent framework.
 
+A real run of the store_ai_crew workflow in n8n, from the Shopify webhook to the Slack alert in 2.7 seconds:
+
+<figure class="diagram shot"><a href="/assets/img/projects/store_ai_crew-n8n-run.webp" aria-label="Open this image at full size"><img src="/assets/img/projects/store_ai_crew-n8n-run.webp" width="1406" height="533" loading="lazy" alt="Screenshot of the Low stock alert workflow in n8n, run 36, succeeded in 2.692 seconds, with steps from the Shopify inventory webhook through the signature check and product lookup to the low stock alert."></a></figure>
+
+Claude answering from a test store's data through shop_mcp_server:
+
+<figure class="diagram shot"><a href="/assets/img/projects/shop_mcp_server-claude-catalog.webp" aria-label="Open this image at full size"><img src="/assets/img/projects/shop_mcp_server-claude-catalog.webp" width="730" height="370" loading="lazy" alt="Screenshot of a Claude chat. The user asks to list the products in the store catalog. Claude uses the Shop MCP Test integration and answers with a table: Classic Canvas Tote, $28.00, 37 in stock, and Merino Wool Beanie, $22.00, out of stock."></a></figure>
+
 ## Tools I work with
 
 Claude, OpenAI and Gemini for the models, n8n for visual workflows, MCP for connecting AI tools to your data, RAG with pgvector for search by meaning, and evals and tracing to check the results. I write the custom parts in Ruby on Rails, and connect to systems in other languages through APIs, webhooks and MCP instead of rebuilding them.

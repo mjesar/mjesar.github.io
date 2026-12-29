@@ -145,6 +145,10 @@ Probably not. Trackers such as Promptwatch, Peec AI, Trakkr and HubSpot AEO ask 
 Open source: I also fixed three bugs in [little_ghost](/projects/#open-source), the Ruby AI agent framework product_geo_agent runs on.
 {: .muted}
 
+A real product_geo_agent run on a test store, showing what it checked and where the product lost points:
+
+<figure class="diagram shot"><a href="/assets/img/projects/product_geo_agent-audit-run.webp" aria-label="Open this image at full size"><img src="/assets/img/projects/product_geo_agent-audit-run.webp" width="832" height="722" loading="lazy" alt="Terminal screenshot of product_geo_agent auditing The Complete Snowboard. It finds product schema but no FAQ page, FAQ metafield or FAQ schema, and no AI recommendation, then gives a score of 70 out of 100 and explains the lost points."></a></figure>
+
 {% if page.show_results %}
 ## Results from a real store
 

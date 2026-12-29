@@ -65,6 +65,8 @@ a:hover { text-decoration-thickness: 2px; }
 img { max-width: 100%; height: auto; }
 figure.diagram { margin: 20px 0 24px; }
 figure.diagram img { display: block; width: 100%; }
+/* Real screenshots: never scaled above their own size, with an edge so light ones stand out */
+figure.shot img { width: auto; max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: 10px; }
 figure.demo { margin: 20px 0 8px; }
 figure.demo video { display: block; width: 100%; height: auto; border-radius: 10px; background: #051230; }
 code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--surface); padding: 1px 5px; border-radius: 4px; }
@@ -493,7 +495,7 @@ html { scroll-padding-top: 84px; }
 .ask-ai .btn { color: var(--text); border-color: var(--border); }
 .ask-ai .btn:hover { border-color: var(--accent); }
 
-/* AI tool groups on /services/ai-discoverability/ ("Tools and costs") */
+/* AI tool groups on /services/ai-seo/ ("Tools and costs") */
 .tool-groups { margin: 16px 0; }
 .tool-groups h4 { margin: 0 0 4px; font-family: var(--serif); font-size: var(--fs-body); }
 .tool-groups ul { margin: 8px 0 0; padding-left: 20px; font-size: var(--fs-small); }

@@ -76,6 +76,14 @@ Store owners (merchants) on Shopify or BigCommerce, Shopify app companies, and a
 - **[ai_shop_assistant](/projects/ai_shop_assistant/)**: a shopping chat that answers from Shopify's live Catalog API over MCP, with real products, prices and links.
 - **[store_ai_crew](/projects/store_ai_crew/)** (in progress): Shopify inventory webhooks into self-hosted n8n, with signature checks, no duplicate alerts, an Admin API product lookup and a low-stock alert on Slack.
 
+ai_shop_assistant finding a real product, and saying so when a request is outside its job:
+
+<figure class="diagram shot"><a href="/assets/img/projects/ai_shop_assistant-chat.webp" aria-label="Open this image at full size"><img src="/assets/img/projects/ai_shop_assistant-chat.webp" width="1210" height="360" loading="lazy" alt="Screenshot of the ai_shop_assistant chat. Asked for a snowboard under $500, it answers with a linked product, Salomon Pulse Snowboard Mens 2026, $279.95. Asked to check an order, it says it can only search for products in the catalog."></a></figure>
+
+Low-stock alerts from store_ai_crew in Slack, sent from my Shopify development store:
+
+<figure class="diagram shot"><a href="/assets/img/projects/store_ai_crew-slack-alerts.webp" aria-label="Open this image at full size"><img src="/assets/img/projects/store_ai_crew-slack-alerts.webp" width="1105" height="400" loading="lazy" alt="Screenshot of five Store AI Crew messages in Slack, each reading Low stock: The Collection Snowboard: Hydrogen, with 2 to 4 left, and an Open in Shopify link."></a></figure>
+
 ## How a project runs
 
 1. **Understand the gap.** What the store or app needs, and whether a Shopify setting or an existing app already covers it, so you do not pay for code you do not need.
