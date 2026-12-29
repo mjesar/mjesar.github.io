@@ -15,7 +15,7 @@
       if (wrapper) collect(child); else items.push(child);
     }
   }
-  var main = document.querySelector("main");
+  var main = document.querySelector("main > .wrap");
   if (!main) return;
   collect(main);
 

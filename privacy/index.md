@@ -2,6 +2,7 @@
 title: Privacy
 description: "What this site collects, why, and how to change your choice. Google Analytics runs only after you click Accept. Nothing is sold or used for ads."
 ---
+<main>
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
@@ -10,7 +11,7 @@ description: "What this site collects, why, and how to change your choice. Googl
   </div>
 </div>
 
-<main class="wrap prose" markdown="1">
+<div class="wrap prose" markdown="1">
 
 ## What I collect
 
@@ -45,4 +46,5 @@ Questions about this page: [mohammadalijaisar@gmail.com](mailto:mohammadalijaisa
 
 Last updated: 16 October 2026.
 
+</div>
 </main>

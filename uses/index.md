@@ -3,6 +3,7 @@ title: Uses
 seo_title: "Uses: My Rails, AI and Shopify Stack"
 description: The tools, stack and setup Mohammad Ali Jesar uses to build Ruby on Rails, Shopify and AI applications.
 ---
+<main>
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
@@ -11,7 +12,7 @@ description: The tools, stack and setup Mohammad Ali Jesar uses to build Ruby on
   </div>
 </div>
 
-<main class="wrap prose" markdown="1">
+<div class="wrap prose" markdown="1">
 
 ## Stack
 
@@ -48,4 +49,5 @@ description: The tools, stack and setup Mohammad Ali Jesar uses to build Ruby on
 - **ngrok** to expose a local MCP server to Claude.
 - **Heroku, AWS, Google Cloud and Docker** for deployment.
 
+</div>
 </main>

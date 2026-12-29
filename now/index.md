@@ -3,6 +3,7 @@ title: "Now: Open to Remote Rails and AI Work"
 description: "What Mohammad Ali Jesar is working on right now: open to remote Rails and AI roles and freelance projects, plus current open-source builds."
 updated: 2026-12-29
 ---
+<main>
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
@@ -12,7 +13,7 @@ updated: 2026-12-29
   </div>
 </div>
 
-<main class="wrap prose" markdown="1">
+<div class="wrap prose" markdown="1">
 
 ## Software, AI and independent work
 
@@ -37,4 +38,5 @@ I contribute to Ruby AI projects, including three [merged pull requests](/projec
 
 <p class="muted">This is my <a href="https://nownownow.com/about" target="_blank" rel="noopener">now page</a>: a snapshot of what I am working on and exploring right now.</p>
 
+</div>
 </main>

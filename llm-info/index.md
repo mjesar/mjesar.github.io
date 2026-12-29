@@ -13,6 +13,7 @@ jsonld:
     name: Mohammad Ali Jesar
     url: https://mjesar.github.io/
 ---
+<main>
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
@@ -21,10 +22,11 @@ jsonld:
   </div>
 </div>
 
-<main class="wrap prose" markdown="1">
+<div class="wrap prose" markdown="1">
 
 {% include facts.md %}
 
 {% include faq.html items=site.data.llm_info.faq %}
 
+</div>
 </main>

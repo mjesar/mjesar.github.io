@@ -5,6 +5,7 @@ description: "Hire a Ruby on Rails and AI automation engineer for apps, AI agent
 image: /assets/img/og/services.png
 image_alt: "Preview card for Services: Hire a Ruby on Rails and AI automation engineer. AI automation, Rails apps, Shopify and AI SEO. Mohammad Ali Jesar, mjesar.github.io"
 ---
+<main>
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
@@ -19,7 +20,7 @@ image_alt: "Preview card for Services: Hire a Ruby on Rails and AI automation en
   </div>
 </div>
 
-<main class="wrap prose" markdown="1">
+<div class="wrap prose" markdown="1">
 
 With 7+ years of experience building software for international clients, I build AI automation, AI agents, LLM integrations, MCP servers and RAG on top of real business data, along with full-stack Ruby on Rails applications and Shopify and e-commerce integrations. I can help you connect AI to the data and processes you already have, build a new product, improve an existing Rails application, or solve complex Shopify and e-commerce problems.
 
@@ -70,4 +71,5 @@ Available now, and I usually reply within a few hours. The fastest way is email:
 
 Experimental: this site exposes read-only tools to browser AI agents (WebMCP).
 
+</div>
 </main>

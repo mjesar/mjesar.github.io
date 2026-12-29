@@ -9,7 +9,7 @@
   - "Cookie settings" in the footer (data-consent-open) reopens the banner.
 {%- endcomment -%}
 <div class="consent" id="consent" role="region" aria-label="Cookie consent" hidden>
-  <p>I use Google Analytics cookies to see which pages are read. No ads, no personal details. <a href="/privacy/">Privacy</a></p>
+  <p><span class="consent-long">I use Google Analytics cookies to see which pages are read. No ads, no personal details.</span><span class="consent-short">Allow analytics cookies?</span> <a href="/privacy/">Privacy</a></p>
   <div class="consent-actions">
     <button type="button" class="consent-btn" data-consent="granted">Accept</button>
     <button type="button" class="consent-btn" data-consent="denied">Decline</button>
@@ -52,8 +52,13 @@
       });
     }
 
-    // Keep the end of the page reachable above the banner, so it never hides a button.
-    function pad() { document.body.style.paddingBottom = banner.hidden ? "" : banner.offsetHeight + 24 + "px"; }
+    // Keep the end of the page reachable above the banner, and scroll keyboard-focused
+    // links clear of it, so it never hides a button.
+    function pad() {
+      var space = banner.hidden ? "" : banner.offsetHeight + 24 + "px";
+      document.body.style.paddingBottom = space;
+      document.documentElement.style.scrollPaddingBottom = space;
+    }
 
     function show(from) {
       opener = from || null;

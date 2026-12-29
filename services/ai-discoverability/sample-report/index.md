@@ -2,6 +2,7 @@
 title: "Sample AI Readiness Audit Report"
 description: "A sample AI readiness audit report on a demo store, with a prioritized fix list. Illustrative data only."
 ---
+<main>
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
@@ -11,7 +12,7 @@ description: "A sample AI readiness audit report on a demo store, with a priorit
   </div>
 </div>
 
-<main class="wrap prose" markdown="1">
+<div class="wrap prose" markdown="1">
 
 <div class="callout" markdown="1">
 **SAMPLE, illustrative data only.** "Demo Outdoor Co." is a fictional Shopify store. A real report uses your store, your products and your buyer questions.
@@ -55,4 +56,5 @@ A real report lists 5 to 10 buyer questions, the AI assistants they were asked i
 
 On the Audit plan, you get this report and a 30-minute call to walk through it. On the Fix and Complete plans, I make the changes with your approval. See the [plans and pricing](/services/ai-discoverability/#plans).
 
+</div>
 </main>
