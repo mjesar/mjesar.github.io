@@ -13,7 +13,7 @@ no_analytics: true
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
-    <p class="eyebrow"><a href="/services/ai-discoverability/">AI SEO</a> · Case study</p>
+    <p class="eyebrow"><a href="/services/ai-seo/">AI SEO</a> · Case study</p>
     <h1>Self-audit of mjesar.github.io</h1>
     <p class="lede">The same audit I run for clients, on my own site: what AI tools could see before, what I changed, and the result.</p>
   </div>

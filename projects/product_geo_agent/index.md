@@ -8,7 +8,7 @@ description: A Rails command-line AI agent that checks a Shopify product page fo
 image: /assets/img/og/product_geo_agent.png
 stack: Ruby 4.0 · Rails 8.1 · little_ghost · Gemini · Shopify Storefront GraphQL API · PostgreSQL · RSpec
 repo: https://github.com/mjesar/product_geo_agent
-services: [ai-discoverability, ai-automation]
+services: [ai-seo, ai-automation]
 jsonld:
   "@context": https://schema.org
   "@type": SoftwareSourceCode

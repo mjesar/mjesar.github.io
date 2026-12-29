@@ -70,7 +70,7 @@ permalink: /webmcp.json
     "currency": "USD",
     "scope": {{ site.ai_plans_scope | jsonify }},
     "guarantee": "No plan guarantees rankings, citations, traffic or AI recommendations.",
-    "url": {{ "/services/ai-discoverability/#plans" | absolute_url | jsonify }},
+    "url": {{ "/services/ai-seo/#plans" | absolute_url | jsonify }},
     "items": [
 {%- for p in site.data.ai_plans %}{% capture price_label %}{% include price-label.html plan=p %}{% endcapture %}
       {
@@ -85,7 +85,7 @@ permalink: /webmcp.json
         "summary": {{ p.summary | jsonify }},
         "includes": {{ p.deliverables | jsonify }},
         "note": {{ p.note | jsonify }},
-        "url": {{ "/services/ai-discoverability/#plan-" | append: p.id | absolute_url | jsonify }}
+        "url": {{ "/services/ai-seo/#plan-" | append: p.id | absolute_url | jsonify }}
       }{% unless forloop.last %},{% endunless %}
 {%- endfor %}
     ]

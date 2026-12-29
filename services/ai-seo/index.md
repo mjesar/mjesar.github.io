@@ -1,11 +1,11 @@
 ---
 layout: service
-ask_ai_question: "Read https://mjesar.github.io/services/ai-discoverability/ and tell me what the AI SEO (GEO and AEO) plans include and what they cost."
-slug: ai-discoverability
+ask_ai_question: "Read https://mjesar.github.io/services/ai-seo/ and tell me what the AI SEO (GEO and AEO) plans include and what they cost."
+slug: ai-seo
 title: "AI SEO for Shopify Stores and Brands (GEO, AEO)"
 description: "Independent AI SEO, GEO and AEO specialist. I audit and fix what stops ChatGPT, Perplexity and Google AI from finding your store or brand. Plans from $200."
 image: /assets/img/og/ai-discoverability.png
-role: Independent AI SEO, GEO and AEO specialist
+role: Independent AI SEO specialist
 promise: "Can ChatGPT find your store? Does it describe your brand correctly? I help online stores and brands get found and described correctly by ChatGPT, Perplexity and Google AI."
 summary:
   - "**For:** Shopify, BigCommerce and other online stores, and brands."
@@ -139,7 +139,7 @@ Probably not. Trackers such as Promptwatch, Peec AI, Trakkr and HubSpot AEO ask 
 - **[product_geo_agent](/projects/product_geo_agent/)**: I built an open-source tool that scores a product's AI readiness from 0 to 100. On a test store it scored a complete product 70 and a product with an empty description 10. It is a learning project that checks one product at a time, so I use it next to manual checks. [How those scores were made](/writing/why-shopify-products-do-not-show-up-in-chatgpt/).
 - **[Shopify and BigCommerce apps](/projects/#shopify-apps)**: I worked on apps that add structured data (JSON-LD) to stores.
 - **[This website](https://github.com/mjesar/mjesar.github.io){:target="_blank" rel="noopener"}**: the same practices on my own site, with the source code public on GitHub.
-- **[A sample report](/services/ai-discoverability/sample-report/)**: what the written report looks like, on a demo store.
+- **[A sample report](/services/ai-seo/sample-report/)**: what the written report looks like, on a demo store.
 - **My own ChatGPT business profile**: verified, with its business agent published. When I first set it up, ChatGPT had read only three pages of this site and missed my prices for these plans, my experience and my email. I corrected the agent, and I am updating this site from what it missed.
 
 Open source: I also fixed three bugs in [little_ghost](/projects/#open-source), the Ruby AI agent framework product_geo_agent runs on.

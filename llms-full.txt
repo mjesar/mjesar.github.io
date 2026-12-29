@@ -3,7 +3,7 @@ layout: null
 sitemap: false
 permalink: /llms-full.txt
 ---
-{%- assign ai = site.pages | where: "url", "/services/ai-discoverability/" | first -%}
+{%- assign ai = site.pages | where: "url", "/services/ai-seo/" | first -%}
 # Mohammad Ali Jesar (mjesar), full facts
 
 > Senior software engineer specializing in AI automation (Ruby on Rails), and an independent AI SEO, GEO and AEO specialist. I help online stores and brands get found and described correctly by ChatGPT, Perplexity and Google AI.
@@ -33,8 +33,8 @@ Not a fit for anyone who wants guaranteed rankings or AI recommendations. Not of
 
 Key pages:
 
-- [AI SEO service and plans]({{ "/services/ai-discoverability/" | absolute_url }})
-- [Sample audit report (illustrative data)]({{ "/services/ai-discoverability/sample-report/" | absolute_url }})
+- [AI SEO service and plans]({{ "/services/ai-seo/" | absolute_url }})
+- [Sample audit report (illustrative data)]({{ "/services/ai-seo/sample-report/" | absolute_url }})
 - [product_geo_agent, the AI audit agent I built]({{ "/projects/product_geo_agent/" | absolute_url }})
 - [Plans as JSON]({{ "/.well-known/services.json" | absolute_url }})
 
@@ -63,5 +63,5 @@ Key pages:
 
 - Mohammad Ali Jesar is an independent specialist, not an agency.
 - Results are not guaranteed. The work improves how easily AI systems can find and understand a store or brand. Citations and recommendations are not promised.
-- Current plan prices are at {{ "/services/ai-discoverability/" | absolute_url }}
+- Current plan prices are at {{ "/services/ai-seo/" | absolute_url }}
 - Tool subscriptions are not included in plan prices unless a plan says so.

@@ -5,7 +5,7 @@ card_subtitle: "Search bots versus training bots"
 seo_title: "Should I block GPTBot? Search bots vs training bots"
 description: "Blocking GPTBot stops OpenAI training on your pages, not ChatGPT search. Which AI bots train, which search, which follow robots.txt, and which may not."
 ask_ai_question: "Read https://mjesar.github.io/writing/should-i-block-gptbot-in-robots-txt/ and explain whether I should block GPTBot in robots.txt, and which AI bots I should allow."
-related_services: [ai-discoverability]
+related_services: [ai-seo]
 image: /assets/img/og/articles/should-i-block-gptbot-in-robots-txt-og.png
 last_modified_at: 2026-12-29
 faq:
@@ -74,4 +74,4 @@ Think twice before adding Google-Extended to that list. It also covers grounding
 
 This site's robots.txt allows every crawler and points to the sitemap. I want AI assistants to find and describe my work correctly, so I do not block any of them. A store might decide differently about training, and that is a fair choice. Just do not block the search bots by accident.
 
-To see what AI tools can and cannot read on your own store, see my [AI SEO service (GEO and AEO)](/services/ai-discoverability/) or [why Shopify products do not show up in ChatGPT](/writing/why-shopify-products-do-not-show-up-in-chatgpt/).
+To see what AI tools can and cannot read on your own store, see my [AI SEO service](/services/ai-seo/) or [why Shopify products do not show up in ChatGPT](/writing/why-shopify-products-do-not-show-up-in-chatgpt/).

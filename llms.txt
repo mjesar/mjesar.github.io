@@ -81,9 +81,9 @@ Pricing is monthly, hourly or fixed price (see below).
 One-off plans with no long contract. {{ site.ai_plans_scope }} No plan guarantees rankings, citations or AI recommendations. My own tools are included; optional tracking subscriptions stay in the client's own account, with no markup.
 
 {% for p in site.data.ai_plans -%}
-- [{{ p.name }}]({{ "/services/ai-discoverability/#plan-" | append: p.id | absolute_url }}): {% include price-label.html plan=p %}. {{ p.summary }}
+- [{{ p.name }}]({{ "/services/ai-seo/#plan-" | append: p.id | absolute_url }}): {% include price-label.html plan=p %}. {{ p.summary }}
 {% endfor %}
-- [Sample audit report]({{ "/services/ai-discoverability/sample-report/" | absolute_url }}): what the written report looks like, on a demo store with illustrative data.
+- [Sample audit report]({{ "/services/ai-seo/sample-report/" | absolute_url }}): what the written report looks like, on a demo store with illustrative data.
 
 ## Projects
 
@@ -99,7 +99,7 @@ One-off plans with no long contract. {{ site.ai_plans_scope }} No plan guarantee
 {% endif -%}
 ## This website as an AI visibility example
 
-This site applies the same AI SEO practices offered as a service: Person, Service, FAQPage, SoftwareSourceCode and BreadcrumbList structured data, consistent identity facts linked across the website and GitHub profile, answer-first FAQ content, and this llms.txt file generated from the same data as the site. Mohammad also has a verified, published ChatGPT business profile (name: mjesar) with a business agent that answers questions about his services and prices inside ChatGPT. Details: https://mjesar.github.io/services/ai-discoverability/#the-same-practices-on-this-website
+This site applies the same AI SEO practices offered as a service: Person, Service, FAQPage, SoftwareSourceCode and BreadcrumbList structured data, consistent identity facts linked across the website and GitHub profile, answer-first FAQ content, and this llms.txt file generated from the same data as the site. Mohammad also has a verified, published ChatGPT business profile (name: mjesar) with a business agent that answers questions about his services and prices inside ChatGPT. Details: https://mjesar.github.io/services/ai-seo/#the-same-practices-on-this-website
 
 ## Machine-readable facts
 

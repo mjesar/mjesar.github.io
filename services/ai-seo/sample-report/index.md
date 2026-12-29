@@ -7,7 +7,7 @@ last_modified_at: 2026-12-29
 <div class="hero small">
   <div class="wrap">
     <div class="bar" aria-hidden="true"></div>
-    <p class="eyebrow"><a href="/services/ai-discoverability/">AI SEO</a> · Sample</p>
+    <p class="eyebrow"><a href="/services/ai-seo/">AI SEO</a> · Sample</p>
     <h1>Sample AI readiness audit report</h1>
     <p class="lede">What the written report from an Audit looks like. The store and every finding below are made up for illustration. This is not a real client.</p>
   </div>
@@ -55,7 +55,7 @@ A real report lists 5 to 10 buyer questions, the AI assistants they were asked i
 
 ## What happens next
 
-On the Audit plan, you get this report and a 30-minute call to walk through it. On the Fix and Complete plans, I make the changes with your approval. See the [plans and pricing](/services/ai-discoverability/#plans).
+On the Audit plan, you get this report and a 30-minute call to walk through it. On the Fix and Complete plans, I make the changes with your approval. See the [plans and pricing](/services/ai-seo/#plans).
 
 </div>
 </main>

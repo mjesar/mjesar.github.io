@@ -5,7 +5,7 @@ card_subtitle: "What my audit agent found, and how to check yours"
 description: "Shopify store not showing up in ChatGPT? Often AI cannot read enough about your products. What my audit found on three products, and how to check yours."
 ask_ai_question: "Read https://mjesar.github.io/writing/why-shopify-products-do-not-show-up-in-chatgpt/ and explain why my Shopify products may not show up in ChatGPT, and how I can check my store."
 related_projects: [product_geo_agent]
-related_services: [ai-discoverability, shopify-development]
+related_services: [ai-seo, shopify-development]
 image: /assets/img/og/articles/why-shopify-products-do-not-show-up-in-chatgpt-og.png
 last_modified_at: 2026-12-29
 faq:
@@ -85,4 +85,4 @@ Fixing these does not guarantee that ChatGPT, Perplexity or Google AI will recom
 
 Shopify and OpenAI documentation checked on 29 December 2026.
 
-If you want this done for you, see my [AI SEO service (GEO and AEO)](/services/ai-discoverability/) and a [sample report](/services/ai-discoverability/sample-report/).
+If you want this done for you, see my [AI SEO service](/services/ai-seo/) and a [sample report](/services/ai-seo/sample-report/).

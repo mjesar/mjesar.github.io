@@ -43,7 +43,7 @@ I focus on results, not hours: a working product, less manual work, and processe
 </div>
 
 {%- assign cheapest_plan = site.data.ai_plans | sort: "price" | first -%}
-<p><a href="/services/ai-discoverability/">AI SEO audits from ${{ cheapest_plan.price }}</a>: find out what ChatGPT, Perplexity and Google AI can and cannot see about your store or brand.</p>
+<p><a href="/services/ai-seo/">AI SEO audits from ${{ cheapest_plan.price }}</a>: find out what ChatGPT, Perplexity and Google AI can and cannot see about your store or brand.</p>
 
 <div class="callout" markdown="1">
 **For agencies:** I join your team as a Rails, AI or Shopify developer on client projects, including white-label work, under your process and tools.

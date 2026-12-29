@@ -1,4 +1,4 @@
-# Prefilled email for every "Email me" button on /services/ai-discoverability/
+# Prefilled email for every "Email me" button on /services/ai-seo/
 # (see _includes/mailto.html). Nothing is sent or stored by the site: the link only
 # opens the visitor's own email app. [plan] is replaced with the plan name. On buttons
 # not tied to one plan, the subject uses `general_plan` and the body line is left blank
