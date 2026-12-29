@@ -65,7 +65,7 @@ last_modified_at: 2026-12-29
     <ul>
       <li>Building AI agents and practices for AI search visibility (GEO and AEO), so websites and brands get found and recommended by AI assistants like Google AI and ChatGPT. Methods include llms.txt, schema.org structured data and WebMCP tools. Built product_geo_agent, which checks a Shopify product page for AI readiness, scores it and lists what to fix, with steady scores across 5 eval runs.</li>
       <li>Contributed three bug fixes to little_ghost, an open-source Ruby AI agent framework. All were reviewed and merged by its maintainers and released in 0.11.0.</li>
-      <li>Built shop_mcp_server, an MCP server that gives AI agents safe access to business data (products, orders and inventory): 7 tools, with the one write tool marked so Claude asks before running it, and an RSpec suite.</li>
+      <li>Built shop_mcp_server, an MCP server that gives AI agents safe access to business data (products, orders and inventory): 7 tools, one write tool flagged for user approval, and an RSpec suite.</li>
       <li>Building support_engineer, an AI customer support agent in Rails 8.1 that looks up orders and shipments and searches store policies (RAG), tested on a public dataset of about 99,000 orders.</li>
     </ul>
   </div>
@@ -104,7 +104,7 @@ last_modified_at: 2026-12-29
   <h2>AI and open-source projects</h2>
   <div class="job">
     <h3><a href="/projects/shop_mcp_server/">shop_mcp_server</a></h3>
-    <p>MCP server in Rails 8.1 that exposes a store's products, orders and inventory to Claude: 7 tools, 2 resources and 1 prompt, one write tool marked as destructive so Claude asks before running it, transactional orders, and semantic search with Voyage AI and pgvector. Diagnosed a legacy SSE vs Streamable HTTP transport mismatch and moved to the official MCP Ruby SDK.</p>
+    <p>MCP server in Rails 8.1 that exposes a store's products, orders and inventory to Claude: 7 tools (one write, flagged for user approval), 2 resources and 1 prompt, transactional orders, and semantic search with Voyage AI and pgvector. Diagnosed an SSE vs Streamable HTTP transport mismatch and moved to the official MCP SDK.</p>
   </div>
   <div class="job">
     <h3><a href="/projects/ai_shop_assistant/">ai_shop_assistant</a></h3>
@@ -120,7 +120,7 @@ last_modified_at: 2026-12-29
   </div>
   <div class="job">
     <h3><a href="/projects/support_engineer/">support_engineer</a> (in progress)</h3>
-    <p>Production-style AI support agent in Rails 8.1, built in 14 lessons. Done so far: import of a public dataset of about 99,000 orders with planted test scenarios, a RubyLLM agent, four read tools with specs and a recorded tool-calling run, an agent loop written by hand, an MCP server that lets Claude use the same tools, and a policy search (RAG) on pgvector. Human approval for refunds, returns and cancellations is planned.</p>
+    <p>Production-style AI support agent in Rails 8.1, built in 14 lessons. Done so far: a dataset of about 99,000 orders with planted test cases, a RubyLLM agent with five read tools, a hand-written agent loop, an MCP server that shares the tools with Claude, and policy search (RAG) on pgvector. Human approval for refunds and returns is planned.</p>
   </div>
   <div class="job">
     <h3><a href="/projects/#open-source">little_ghost</a> (upstream contributions)</h3>
