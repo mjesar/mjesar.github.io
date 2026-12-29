@@ -2,6 +2,7 @@
 title: Uses
 seo_title: "Uses: My Rails, AI and Shopify Stack"
 description: The tools, stack and setup Mohammad Ali Jesar uses to build Ruby on Rails, Shopify and AI applications.
+last_modified_at: 2026-12-29
 ---
 <main>
 <div class="hero small">

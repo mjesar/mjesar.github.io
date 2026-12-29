@@ -24,6 +24,7 @@ jsonld:
     "@id": https://mjesar.github.io/#person
     name: Mohammad Ali Jesar
     url: https://mjesar.github.io/
+last_modified_at: 2026-12-29
 ---
 
 <div class="callout"><p><strong>In progress.</strong> Phase 1 of 4, the workflow backbone, is nearly done: Shopify events reach a self-hosted n8n safely and turn into alerts on the owner's phone. It has no AI yet, on purpose. The AI agents come in phases 2 to 4. This page marks what works today and what is planned.</p></div>

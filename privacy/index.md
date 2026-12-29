@@ -1,6 +1,7 @@
 ---
 title: Privacy
 description: "What this site collects, why, and how to change your choice. Google Analytics runs only after you click Accept. Nothing is sold or used for ads."
+last_modified_at: 2026-10-16
 ---
 <main>
 <div class="hero small">

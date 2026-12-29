@@ -26,6 +26,7 @@ faq:
     a: "Yes. I build BigCommerce apps and integrations on the Catalog, Orders and Checkout APIs, with webhooks for event-driven updates, through to publishing on the BigCommerce App Marketplace. Three Shopify apps I have worked on are also available on BigCommerce, so I have built commerce features across both platforms."
   - q: "Can you customize BigCommerce Multi-Storefront?"
     a: "Yes. BigCommerce Multi-Storefront lets one store run several storefronts, for example for different brands, regions or currencies, each with its own catalog, pricing and settings. I build features and integrations that work per storefront through the BigCommerce APIs, and customize each storefront's theme and behavior."
+last_modified_at: 2026-12-29
 ---
 ## Who it is for
 

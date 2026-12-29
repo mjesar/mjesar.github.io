@@ -20,6 +20,7 @@ faq:
     a: "Yes. I use RSpec to test application behavior and add or update tests as part of feature development and bug fixes. External services can be stubbed in tests, with integration checks where appropriate."
   - q: "Can you join our existing engineering team?"
     a: "Yes. I work inside your existing process, contributing features and fixes through branches, pull requests, automated tests and code review. I have delivered production software remotely for clients in the US and Germany."
+last_modified_at: 2026-12-29
 ---
 ## Who it is for
 

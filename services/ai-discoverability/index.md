@@ -44,6 +44,7 @@ faq:
     a: "If your domain runs through Cloudflare, they can. Cloudflare's Search for Agents (in beta since November 2026) indexes your site and answers agents at /.well-known/search on your own domain, with passages from your pages and links back to them. I switch it on with your OK and test it with your buyer questions. Cloudflare charges for use above a free monthly allowance, and you see its price notice before it goes live. No major AI assistant has said it uses this yet, so treat it as a cheap way to be ready, not a source of traffic."
   - q: "Can you help a brand that has no online store?"
     a: "Yes. I check how assistants such as ChatGPT, Gemini and Perplexity describe your brand today and which sources they rely on, fix unclear or conflicting facts across your site and profiles, and give you a prioritized list of what is left."
+last_modified_at: 2026-12-29
 ---
 ## How it works: Audit, Fix, Re-check
 

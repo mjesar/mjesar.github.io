@@ -25,6 +25,7 @@ jsonld:
     "@id": https://mjesar.github.io/#person
     name: Mohammad Ali Jesar
     url: https://mjesar.github.io/
+last_modified_at: 2026-12-29
 ---
 
 <div class="callout"><p><strong>In progress.</strong> Lessons 1 to 6 of 14 are done: real and planted data, the first LLM call, four read tools the model chooses between, the agent loop written by hand, an MCP server that lets Claude use the same tools, and a search over the store's policies (RAG). Lesson 7, choosing between order data and policies, is in progress. The agent only reads today: it cannot change an order, and the approval step comes in lesson 9. This page marks what works today and what is planned.</p></div>

@@ -31,6 +31,7 @@ faq:
     a: "Yes. I can join your team or your customer's team remotely, learn how the work is done, build the agent or workflow into their systems and stay through the first weeks of real use, when real cases show what needs fixing. This works as a contract or a monthly part-time engagement."
   - q: "Which AI models and providers do you work with?"
     a: "I work with Claude, OpenAI and Gemini, and with Voyage AI for embeddings. The best choice depends on your task, your data, test results, cost and speed."
+last_modified_at: 2026-12-29
 ---
 ## Who it is for
 

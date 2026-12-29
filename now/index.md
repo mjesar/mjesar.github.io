@@ -2,6 +2,7 @@
 title: "Now: Open to Remote Rails and AI Work"
 description: "What Mohammad Ali Jesar is working on right now: open to remote Rails and AI roles and freelance projects, plus current open-source builds."
 updated: 2026-12-29
+last_modified_at: 2026-12-29
 ---
 <main>
 <div class="hero small">

@@ -1,6 +1,7 @@
 ---
 title: "Sample AI Readiness Audit Report"
 description: "A sample AI readiness audit report on a demo store, with a prioritized fix list. Illustrative data only."
+last_modified_at: 2026-12-29
 ---
 <main>
 <div class="hero small">

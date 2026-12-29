@@ -4,6 +4,7 @@ ask_ai_question: "Read https://mjesar.github.io/services/ and tell me what servi
 description: "Hire a Ruby on Rails and AI automation engineer for apps, AI agents and Shopify: $45 to $60 per hour, projects from $400, monthly from $3,000."
 image: /assets/img/og/services.png
 image_alt: "Preview card for Services: Hire a Ruby on Rails and AI automation engineer. AI automation, Rails apps, Shopify and AI SEO. Mohammad Ali Jesar, mjesar.github.io"
+last_modified_at: 2026-12-29
 ---
 <main>
 <div class="hero small">
