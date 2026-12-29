@@ -16,7 +16,7 @@
 <text x="314.0" y="174" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">calls get_order</text>
 <text x="314.0" y="192" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">and get_shipment</text>
 <text x="314.0" y="210" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">Claude too, via MCP</text>
-<rect x="424" y="118" width="164" height="100" rx="10" fill="#f2ece2" stroke="#051230" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="424" y="118" width="164" height="100" rx="10" fill="#f2ece2" stroke="#051230" stroke-width="2"/>
 <text x="506.0" y="150" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#051230">3. Retrieve</text>
 <text x="506.0" y="174" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">searches the policy</text>
 <text x="506.0" y="192" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#4a5470">for the rule</text>

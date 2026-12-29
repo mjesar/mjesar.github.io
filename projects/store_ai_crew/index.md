@@ -4,7 +4,7 @@ slug: store_ai_crew
 title: store_ai_crew
 seo_title: "n8n and AI Workflow Automation for Shopify: store_ai_crew"
 kind: AI team for a Shopify store, on n8n and Ruby on Rails (in progress)
-description: An AI team that finds where a Shopify store is quietly losing sales, drafts the fix and waits for the owner's approval. Self-hosted n8n runs the workflows, Rails agents do the AI work.
+description: Self-hosted n8n turns Shopify stock changes into Slack alerts today. AI agents that draft fixes for the store owner to approve are planned.
 image: /assets/img/og/store_ai_crew.png
 stack: n8n (self-hosted) · Docker Compose · Shopify Admin API (GraphQL) and webhooks · Cloudflare Tunnel · Slack · Ruby on Rails agents (planned)
 repo: https://github.com/mjesar/store_ai_crew
@@ -13,7 +13,7 @@ jsonld:
   "@context": https://schema.org
   "@type": SoftwareSourceCode
   name: store_ai_crew
-  description: An AI team for a Shopify store that finds where it is losing sales, drafts the fix and waits for the owner's approval. Self-hosted n8n is the workflow backbone; Ruby on Rails agents do the AI work. Built in four phases.
+  description: A workflow automation project for a Shopify store, in progress. Self-hosted n8n receives Shopify webhooks and sends low-stock alerts to Slack. Ruby on Rails agents that draft fixes for the owner to approve are planned. Built in four phases.
   codeRepository: https://github.com/mjesar/store_ai_crew
   programmingLanguage: Ruby
   keywords: n8n, workflow automation, AI agents, Shopify webhooks, human in the loop, Ruby on Rails, Slack
@@ -36,12 +36,12 @@ None of these show up as an error. They are sales the owner never knew were lost
 
 ## The idea
 
-A small crew of AI agents watches for those moments. Each one drafts a fix, such as a reorder email, a reply to the review or a corrected product description. Then it stops and asks. The owner gets a message on their phone and approves or rejects it. Nothing changes in the store without that approval.
+The plan is a small crew of AI agents that watches for those moments. Each one will draft a fix, such as a reorder email, a reply to the review or a corrected product description. Then it will stop and ask. The owner gets a message on their phone and approves or rejects it. Nothing will change in the store without that approval.
 
-Two parts share the work:
+Two parts will share the work:
 
-- **n8n is the backbone.** It listens for store events, makes sure each one is handled once, retries what fails, waits for the owner and carries out the approved action.
-- **Ruby on Rails agents do the thinking.** They read the store data, work out what matters and write the draft.
+- **n8n is the backbone (running today).** It listens for store events, makes sure each one is handled once and retries what fails. Later it will also wait for the owner and carry out the approved action.
+- **Ruby on Rails agents do the thinking (planned).** They will read the store data, work out what matters and write the draft.
 
 ## What works today
 
